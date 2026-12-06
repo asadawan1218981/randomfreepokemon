@@ -1,0 +1,2108 @@
+[
+  {
+    "slug": "mike-modano",
+    "name": "Mike Modano",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "jeremy-roenick",
+    "name": "Jeremy Roenick",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "brian-leetch",
+    "name": "Brian Leetch",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "chris-chelios",
+    "name": "Chris Chelios",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "brett-hull",
+    "name": "Brett Hull",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "pat-lafontaine",
+    "name": "Pat LaFontaine",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "mike-richter",
+    "name": "Mike Richter",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "keith-tkachuk",
+    "name": "Keith Tkachuk",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "bill-guerin",
+    "name": "Bill Guerin",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "doug-weight",
+    "name": "Doug Weight",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "tony-amonte",
+    "name": "Tony Amonte",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "john-leclair",
+    "name": "John LeClair",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "phil-housley",
+    "name": "Phil Housley",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "neal-broten",
+    "name": "Neal Broten",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "mark-johnson",
+    "name": "Mark Johnson",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "mike-eruzione",
+    "name": "Mike Eruzione",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "jim-craig",
+    "name": "Jim Craig",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "ken-morrow",
+    "name": "Ken Morrow",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "dave-christian",
+    "name": "Dave Christian",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "jack-o-callahan",
+    "name": "Jack O'Callahan",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "ryan-miller",
+    "name": "Ryan Miller",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "brian-rafalski",
+    "name": "Brian Rafalski",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "scott-gomez",
+    "name": "Scott Gomez",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "zach-parise",
+    "name": "Zach Parise",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "joe-pavelski",
+    "name": "Joe Pavelski",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "auston-matthews",
+    "name": "Auston Matthews",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "patrick-kane",
+    "name": "Patrick Kane",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "jack-eichel",
+    "name": "Jack Eichel",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "matthew-tkachuk",
+    "name": "Matthew Tkachuk",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "brady-tkachuk",
+    "name": "Brady Tkachuk",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "quinn-hughes",
+    "name": "Quinn Hughes",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "jack-hughes",
+    "name": "Jack Hughes",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "adam-fox",
+    "name": "Adam Fox",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "charlie-mcavoy",
+    "name": "Charlie McAvoy",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "dylan-larkin",
+    "name": "Dylan Larkin",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "j-t-miller",
+    "name": "J.T. Miller",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "brock-nelson",
+    "name": "Brock Nelson",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "vincent-trocheck",
+    "name": "Vincent Trocheck",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "alex-debrincat",
+    "name": "Alex DeBrincat",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "cole-caufield",
+    "name": "Cole Caufield",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "jake-guentzel",
+    "name": "Jake Guentzel",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "clayton-keller",
+    "name": "Clayton Keller",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "tage-thompson",
+    "name": "Tage Thompson",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "connor-hellebuyck",
+    "name": "Connor Hellebuyck",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "thatcher-demko",
+    "name": "Thatcher Demko",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "jake-oettinger",
+    "name": "Jake Oettinger",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "jeremy-swayman",
+    "name": "Jeremy Swayman",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "seth-jones",
+    "name": "Seth Jones",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "jacob-trouba",
+    "name": "Jacob Trouba",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "john-carlson",
+    "name": "John Carlson",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "kyle-connor",
+    "name": "Kyle Connor",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "wayne-gretzky",
+    "name": "Wayne Gretzky",
+    "team": "Edmonton Oilers",
+    "era": "Legend"
+  },
+  {
+    "slug": "mario-lemieux",
+    "name": "Mario Lemieux",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend"
+  },
+  {
+    "slug": "gordie-howe",
+    "name": "Gordie Howe",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "bobby-orr",
+    "name": "Bobby Orr",
+    "team": "Boston Bruins",
+    "era": "Legend"
+  },
+  {
+    "slug": "mark-messier",
+    "name": "Mark Messier",
+    "team": "Edmonton Oilers",
+    "era": "Legend"
+  },
+  {
+    "slug": "ray-bourque",
+    "name": "Ray Bourque",
+    "team": "Boston Bruins",
+    "era": "Legend"
+  },
+  {
+    "slug": "patrick-roy",
+    "name": "Patrick Roy",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "martin-brodeur",
+    "name": "Martin Brodeur",
+    "team": "New Jersey Devils",
+    "era": "Legend"
+  },
+  {
+    "slug": "joe-sakic",
+    "name": "Joe Sakic",
+    "team": "Colorado Avalanche",
+    "era": "Legend"
+  },
+  {
+    "slug": "steve-yzerman",
+    "name": "Steve Yzerman",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "jean-beliveau",
+    "name": "Jean Beliveau",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "maurice-richard",
+    "name": "Maurice Richard",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "doug-harvey",
+    "name": "Doug Harvey",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "howie-morenz",
+    "name": "Howie Morenz",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "ted-lindsay",
+    "name": "Ted Lindsay",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "red-kelly",
+    "name": "Red Kelly",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "alex-delvecchio",
+    "name": "Alex Delvecchio",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "norm-ullman",
+    "name": "Norm Ullman",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "frank-mahovlich",
+    "name": "Frank Mahovlich",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend"
+  },
+  {
+    "slug": "guy-lafleur",
+    "name": "Guy Lafleur",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "mike-bossy",
+    "name": "Mike Bossy",
+    "team": "New York Islanders",
+    "era": "Legend"
+  },
+  {
+    "slug": "denis-potvin",
+    "name": "Denis Potvin",
+    "team": "New York Islanders",
+    "era": "Legend"
+  },
+  {
+    "slug": "bryan-trottier",
+    "name": "Bryan Trottier",
+    "team": "New York Islanders",
+    "era": "Legend"
+  },
+  {
+    "slug": "marcel-dionne",
+    "name": "Marcel Dionne",
+    "team": "Los Angeles Kings",
+    "era": "Legend"
+  },
+  {
+    "slug": "phil-esposito",
+    "name": "Phil Esposito",
+    "team": "Boston Bruins",
+    "era": "Legend"
+  },
+  {
+    "slug": "tony-esposito",
+    "name": "Tony Esposito",
+    "team": "Chicago Blackhawks",
+    "era": "Legend"
+  },
+  {
+    "slug": "bobby-clarke",
+    "name": "Bobby Clarke",
+    "team": "Philadelphia Flyers",
+    "era": "Legend"
+  },
+  {
+    "slug": "bernie-parent",
+    "name": "Bernie Parent",
+    "team": "Philadelphia Flyers",
+    "era": "Legend"
+  },
+  {
+    "slug": "ken-dryden",
+    "name": "Ken Dryden",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "larry-robinson",
+    "name": "Larry Robinson",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "serge-savard",
+    "name": "Serge Savard",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "paul-coffey",
+    "name": "Paul Coffey",
+    "team": "Edmonton Oilers",
+    "era": "Legend"
+  },
+  {
+    "slug": "ron-francis",
+    "name": "Ron Francis",
+    "team": "Hartford Whalers",
+    "era": "Legend"
+  },
+  {
+    "slug": "adam-oates",
+    "name": "Adam Oates",
+    "team": "Boston Bruins",
+    "era": "Legend"
+  },
+  {
+    "slug": "doug-gilmour",
+    "name": "Doug Gilmour",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend"
+  },
+  {
+    "slug": "dave-keon",
+    "name": "Dave Keon",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend"
+  },
+  {
+    "slug": "johnny-bower",
+    "name": "Johnny Bower",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend"
+  },
+  {
+    "slug": "tim-horton",
+    "name": "Tim Horton",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend"
+  },
+  {
+    "slug": "darryl-sittler",
+    "name": "Darryl Sittler",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend"
+  },
+  {
+    "slug": "lanny-mcdonald",
+    "name": "Lanny McDonald",
+    "team": "Calgary Flames",
+    "era": "Legend"
+  },
+  {
+    "slug": "al-macinnis",
+    "name": "Al MacInnis",
+    "team": "Calgary Flames",
+    "era": "Legend"
+  },
+  {
+    "slug": "joe-nieuwendyk",
+    "name": "Joe Nieuwendyk",
+    "team": "Calgary Flames",
+    "era": "Legend"
+  },
+  {
+    "slug": "theoren-fleury",
+    "name": "Theoren Fleury",
+    "team": "Calgary Flames",
+    "era": "Legend"
+  },
+  {
+    "slug": "glenn-anderson",
+    "name": "Glenn Anderson",
+    "team": "Edmonton Oilers",
+    "era": "Legend"
+  },
+  {
+    "slug": "grant-fuhr",
+    "name": "Grant Fuhr",
+    "team": "Edmonton Oilers",
+    "era": "Legend"
+  },
+  {
+    "slug": "glenn-hall",
+    "name": "Glenn Hall",
+    "team": "Chicago Blackhawks",
+    "era": "Legend"
+  },
+  {
+    "slug": "mark-recchi",
+    "name": "Mark Recchi",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend"
+  },
+  {
+    "slug": "brendan-shanahan",
+    "name": "Brendan Shanahan",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "luc-robitaille",
+    "name": "Luc Robitaille",
+    "team": "Los Angeles Kings",
+    "era": "Legend"
+  },
+  {
+    "slug": "dale-hawerchuk",
+    "name": "Dale Hawerchuk",
+    "team": "Winnipeg Jets",
+    "era": "Legend"
+  },
+  {
+    "slug": "gilbert-perreault",
+    "name": "Gilbert Perreault",
+    "team": "Buffalo Sabres",
+    "era": "Legend"
+  },
+  {
+    "slug": "rick-martin",
+    "name": "Rick Martin",
+    "team": "Buffalo Sabres",
+    "era": "Legend"
+  },
+  {
+    "slug": "mike-gartner",
+    "name": "Mike Gartner",
+    "team": "Washington Capitals",
+    "era": "Legend"
+  },
+  {
+    "slug": "michel-goulet",
+    "name": "Michel Goulet",
+    "team": "Quebec Nordiques",
+    "era": "Legend"
+  },
+  {
+    "slug": "peter-stastny",
+    "name": "Peter Stastny",
+    "team": "Quebec Nordiques",
+    "era": "Legend"
+  },
+  {
+    "slug": "bob-gainey",
+    "name": "Bob Gainey",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "yvan-cournoyer",
+    "name": "Yvan Cournoyer",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "henri-richard",
+    "name": "Henri Richard",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "jacques-lemaire",
+    "name": "Jacques Lemaire",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "guy-lapointe",
+    "name": "Guy Lapointe",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "jacques-plante",
+    "name": "Jacques Plante",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "terry-sawchuk",
+    "name": "Terry Sawchuk",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "johnny-bucyk",
+    "name": "Johnny Bucyk",
+    "team": "Boston Bruins",
+    "era": "Legend"
+  },
+  {
+    "slug": "cam-neely",
+    "name": "Cam Neely",
+    "team": "Boston Bruins",
+    "era": "Legend"
+  },
+  {
+    "slug": "jean-ratelle",
+    "name": "Jean Ratelle",
+    "team": "New York Rangers",
+    "era": "Legend"
+  },
+  {
+    "slug": "rod-gilbert",
+    "name": "Rod Gilbert",
+    "team": "New York Rangers",
+    "era": "Legend"
+  },
+  {
+    "slug": "brad-park",
+    "name": "Brad Park",
+    "team": "New York Rangers",
+    "era": "Legend"
+  },
+  {
+    "slug": "denis-savard",
+    "name": "Denis Savard",
+    "team": "Chicago Blackhawks",
+    "era": "Legend"
+  },
+  {
+    "slug": "stan-mikita",
+    "name": "Stan Mikita",
+    "team": "Chicago Blackhawks",
+    "era": "Legend"
+  },
+  {
+    "slug": "bobby-hull",
+    "name": "Bobby Hull",
+    "team": "Chicago Blackhawks",
+    "era": "Legend"
+  },
+  {
+    "slug": "vladislav-tretiak",
+    "name": "Vladislav Tretiak",
+    "team": "Soviet Union",
+    "era": "Legend"
+  },
+  {
+    "slug": "valeri-kharlamov",
+    "name": "Valeri Kharlamov",
+    "team": "Soviet Union",
+    "era": "Legend"
+  },
+  {
+    "slug": "boris-mikhailov",
+    "name": "Boris Mikhailov",
+    "team": "Soviet Union",
+    "era": "Legend"
+  },
+  {
+    "slug": "vladimir-petrov",
+    "name": "Vladimir Petrov",
+    "team": "Soviet Union",
+    "era": "Legend"
+  },
+  {
+    "slug": "alexander-maltsev",
+    "name": "Alexander Maltsev",
+    "team": "Soviet Union",
+    "era": "Legend"
+  },
+  {
+    "slug": "vyacheslav-fetisov",
+    "name": "Vyacheslav Fetisov",
+    "team": "Soviet Union",
+    "era": "Legend"
+  },
+  {
+    "slug": "igor-larionov",
+    "name": "Igor Larionov",
+    "team": "Soviet Union",
+    "era": "Legend"
+  },
+  {
+    "slug": "sergei-makarov",
+    "name": "Sergei Makarov",
+    "team": "Soviet Union",
+    "era": "Legend"
+  },
+  {
+    "slug": "vladimir-krutov",
+    "name": "Vladimir Krutov",
+    "team": "Soviet Union",
+    "era": "Legend"
+  },
+  {
+    "slug": "alexei-kasatonov",
+    "name": "Alexei Kasatonov",
+    "team": "Soviet Union",
+    "era": "Legend"
+  },
+  {
+    "slug": "sergei-fedorov",
+    "name": "Sergei Fedorov",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "pavel-bure",
+    "name": "Pavel Bure",
+    "team": "Vancouver Canucks",
+    "era": "Legend"
+  },
+  {
+    "slug": "alexander-mogilny",
+    "name": "Alexander Mogilny",
+    "team": "Buffalo Sabres",
+    "era": "Legend"
+  },
+  {
+    "slug": "valeri-kamensky",
+    "name": "Valeri Kamensky",
+    "team": "Colorado Avalanche",
+    "era": "Legend"
+  },
+  {
+    "slug": "sergei-zubov",
+    "name": "Sergei Zubov",
+    "team": "Dallas Stars",
+    "era": "Legend"
+  },
+  {
+    "slug": "nicklas-lidstrom",
+    "name": "Nicklas Lidstrom",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "peter-forsberg",
+    "name": "Peter Forsberg",
+    "team": "Colorado Avalanche",
+    "era": "Legend"
+  },
+  {
+    "slug": "mats-sundin",
+    "name": "Mats Sundin",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend"
+  },
+  {
+    "slug": "borje-salming",
+    "name": "Borje Salming",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend"
+  },
+  {
+    "slug": "daniel-alfredsson",
+    "name": "Daniel Alfredsson",
+    "team": "Ottawa Senators",
+    "era": "Legend"
+  },
+  {
+    "slug": "henrik-lundqvist",
+    "name": "Henrik Lundqvist",
+    "team": "New York Rangers",
+    "era": "Legend"
+  },
+  {
+    "slug": "mats-naslund",
+    "name": "Mats Naslund",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "pelle-lindbergh",
+    "name": "Pelle Lindbergh",
+    "team": "Philadelphia Flyers",
+    "era": "Legend"
+  },
+  {
+    "slug": "hakan-loob",
+    "name": "Hakan Loob",
+    "team": "Calgary Flames",
+    "era": "Legend"
+  },
+  {
+    "slug": "thomas-steen",
+    "name": "Thomas Steen",
+    "team": "Winnipeg Jets",
+    "era": "Legend"
+  },
+  {
+    "slug": "kent-nilsson",
+    "name": "Kent Nilsson",
+    "team": "Calgary Flames",
+    "era": "Legend"
+  },
+  {
+    "slug": "ulf-samuelsson",
+    "name": "Ulf Samuelsson",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend"
+  },
+  {
+    "slug": "jari-kurri",
+    "name": "Jari Kurri",
+    "team": "Edmonton Oilers",
+    "era": "Legend"
+  },
+  {
+    "slug": "teemu-selanne",
+    "name": "Teemu Selanne",
+    "team": "Anaheim Ducks",
+    "era": "Legend"
+  },
+  {
+    "slug": "saku-koivu",
+    "name": "Saku Koivu",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "mikko-koivu",
+    "name": "Mikko Koivu",
+    "team": "Minnesota Wild",
+    "era": "Legend"
+  },
+  {
+    "slug": "jere-lehtinen",
+    "name": "Jere Lehtinen",
+    "team": "Dallas Stars",
+    "era": "Legend"
+  },
+  {
+    "slug": "kimmo-timonen",
+    "name": "Kimmo Timonen",
+    "team": "Philadelphia Flyers",
+    "era": "Legend"
+  },
+  {
+    "slug": "teppo-numminen",
+    "name": "Teppo Numminen",
+    "team": "Winnipeg Jets",
+    "era": "Legend"
+  },
+  {
+    "slug": "miikka-kiprusoff",
+    "name": "Miikka Kiprusoff",
+    "team": "Calgary Flames",
+    "era": "Legend"
+  },
+  {
+    "slug": "dominik-hasek",
+    "name": "Dominik Hasek",
+    "team": "Buffalo Sabres",
+    "era": "Legend"
+  },
+  {
+    "slug": "jaromir-jagr",
+    "name": "Jaromir Jagr",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend"
+  },
+  {
+    "slug": "patrik-elias",
+    "name": "Patrik Elias",
+    "team": "New Jersey Devils",
+    "era": "Legend"
+  },
+  {
+    "slug": "milan-hejduk",
+    "name": "Milan Hejduk",
+    "team": "Colorado Avalanche",
+    "era": "Legend"
+  },
+  {
+    "slug": "petr-nedved",
+    "name": "Petr Nedved",
+    "team": "New York Rangers",
+    "era": "Legend"
+  },
+  {
+    "slug": "martin-straka",
+    "name": "Martin Straka",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend"
+  },
+  {
+    "slug": "robert-lang",
+    "name": "Robert Lang",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend"
+  },
+  {
+    "slug": "tomas-kaberle",
+    "name": "Tomas Kaberle",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend"
+  },
+  {
+    "slug": "petr-svoboda",
+    "name": "Petr Svoboda",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "bobby-holik",
+    "name": "Bobby Holik",
+    "team": "New Jersey Devils",
+    "era": "Legend"
+  },
+  {
+    "slug": "peter-bondra",
+    "name": "Peter Bondra",
+    "team": "Washington Capitals",
+    "era": "Legend"
+  },
+  {
+    "slug": "pavol-demitra",
+    "name": "Pavol Demitra",
+    "team": "St. Louis Blues",
+    "era": "Legend"
+  },
+  {
+    "slug": "miroslav-satan",
+    "name": "Miroslav Satan",
+    "team": "Buffalo Sabres",
+    "era": "Legend"
+  },
+  {
+    "slug": "zigmund-palffy",
+    "name": "Zigmund Palffy",
+    "team": "New York Islanders",
+    "era": "Legend"
+  },
+  {
+    "slug": "lubomir-visnovsky",
+    "name": "Lubomir Visnovsky",
+    "team": "Los Angeles Kings",
+    "era": "Legend"
+  },
+  {
+    "slug": "sidney-crosby",
+    "name": "Sidney Crosby",
+    "team": "Pittsburgh Penguins",
+    "era": "Current"
+  },
+  {
+    "slug": "jonathan-toews",
+    "name": "Jonathan Toews",
+    "team": "Chicago Blackhawks",
+    "era": "Current"
+  },
+  {
+    "slug": "duncan-keith",
+    "name": "Duncan Keith",
+    "team": "Chicago Blackhawks",
+    "era": "Legend"
+  },
+  {
+    "slug": "drew-doughty",
+    "name": "Drew Doughty",
+    "team": "Los Angeles Kings",
+    "era": "Current"
+  },
+  {
+    "slug": "p-k-subban",
+    "name": "P.K. Subban",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "carey-price",
+    "name": "Carey Price",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "patrice-bergeron",
+    "name": "Patrice Bergeron",
+    "team": "Boston Bruins",
+    "era": "Legend"
+  },
+  {
+    "slug": "ryan-getzlaf",
+    "name": "Ryan Getzlaf",
+    "team": "Anaheim Ducks",
+    "era": "Legend"
+  },
+  {
+    "slug": "corey-perry",
+    "name": "Corey Perry",
+    "team": "Anaheim Ducks",
+    "era": "Current"
+  },
+  {
+    "slug": "brent-burns",
+    "name": "Brent Burns",
+    "team": "San Jose Sharks",
+    "era": "Current"
+  },
+  {
+    "slug": "kris-letang",
+    "name": "Kris Letang",
+    "team": "Pittsburgh Penguins",
+    "era": "Current"
+  },
+  {
+    "slug": "alex-pietrangelo",
+    "name": "Alex Pietrangelo",
+    "team": "St. Louis Blues",
+    "era": "Current"
+  },
+  {
+    "slug": "shea-weber",
+    "name": "Shea Weber",
+    "team": "Nashville Predators",
+    "era": "Legend"
+  },
+  {
+    "slug": "steven-stamkos",
+    "name": "Steven Stamkos",
+    "team": "Tampa Bay Lightning",
+    "era": "Current"
+  },
+  {
+    "slug": "john-tavares",
+    "name": "John Tavares",
+    "team": "Toronto Maple Leafs",
+    "era": "Current"
+  },
+  {
+    "slug": "claude-giroux",
+    "name": "Claude Giroux",
+    "team": "Philadelphia Flyers",
+    "era": "Current"
+  },
+  {
+    "slug": "mark-scheifele",
+    "name": "Mark Scheifele",
+    "team": "Winnipeg Jets",
+    "era": "Current"
+  },
+  {
+    "slug": "ryan-o-reilly",
+    "name": "Ryan O'Reilly",
+    "team": "St. Louis Blues",
+    "era": "Current"
+  },
+  {
+    "slug": "sean-couturier",
+    "name": "Sean Couturier",
+    "team": "Philadelphia Flyers",
+    "era": "Current"
+  },
+  {
+    "slug": "mark-stone",
+    "name": "Mark Stone",
+    "team": "Vegas Golden Knights",
+    "era": "Current"
+  },
+  {
+    "slug": "brad-marchand",
+    "name": "Brad Marchand",
+    "team": "Boston Bruins",
+    "era": "Current"
+  },
+  {
+    "slug": "tyler-seguin",
+    "name": "Tyler Seguin",
+    "team": "Dallas Stars",
+    "era": "Current"
+  },
+  {
+    "slug": "jamie-benn",
+    "name": "Jamie Benn",
+    "team": "Dallas Stars",
+    "era": "Current"
+  },
+  {
+    "slug": "eric-staal",
+    "name": "Eric Staal",
+    "team": "Carolina Hurricanes",
+    "era": "Legend"
+  },
+  {
+    "slug": "jordan-staal",
+    "name": "Jordan Staal",
+    "team": "Carolina Hurricanes",
+    "era": "Current"
+  },
+  {
+    "slug": "marc-staal",
+    "name": "Marc Staal",
+    "team": "New York Rangers",
+    "era": "Legend"
+  },
+  {
+    "slug": "dion-phaneuf",
+    "name": "Dion Phaneuf",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend"
+  },
+  {
+    "slug": "jay-bouwmeester",
+    "name": "Jay Bouwmeester",
+    "team": "St. Louis Blues",
+    "era": "Legend"
+  },
+  {
+    "slug": "dan-hamhuis",
+    "name": "Dan Hamhuis",
+    "team": "Vancouver Canucks",
+    "era": "Legend"
+  },
+  {
+    "slug": "jason-spezza",
+    "name": "Jason Spezza",
+    "team": "Ottawa Senators",
+    "era": "Legend"
+  },
+  {
+    "slug": "daniel-briere",
+    "name": "Daniel Briere",
+    "team": "Philadelphia Flyers",
+    "era": "Legend"
+  },
+  {
+    "slug": "vincent-lecavalier",
+    "name": "Vincent Lecavalier",
+    "team": "Tampa Bay Lightning",
+    "era": "Legend"
+  },
+  {
+    "slug": "martin-st-louis",
+    "name": "Martin St. Louis",
+    "team": "Tampa Bay Lightning",
+    "era": "Legend"
+  },
+  {
+    "slug": "brad-richards",
+    "name": "Brad Richards",
+    "team": "Tampa Bay Lightning",
+    "era": "Legend"
+  },
+  {
+    "slug": "simon-gagne",
+    "name": "Simon Gagne",
+    "team": "Philadelphia Flyers",
+    "era": "Legend"
+  },
+  {
+    "slug": "rick-nash",
+    "name": "Rick Nash",
+    "team": "Columbus Blue Jackets",
+    "era": "Legend"
+  },
+  {
+    "slug": "jarome-iginla",
+    "name": "Jarome Iginla",
+    "team": "Calgary Flames",
+    "era": "Legend"
+  },
+  {
+    "slug": "shane-doan",
+    "name": "Shane Doan",
+    "team": "Arizona Coyotes",
+    "era": "Legend"
+  },
+  {
+    "slug": "roberto-luongo",
+    "name": "Roberto Luongo",
+    "team": "Vancouver Canucks",
+    "era": "Legend"
+  },
+  {
+    "slug": "marc-andre-fleury",
+    "name": "Marc-Andre Fleury",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend"
+  },
+  {
+    "slug": "braden-holtby",
+    "name": "Braden Holtby",
+    "team": "Washington Capitals",
+    "era": "Legend"
+  },
+  {
+    "slug": "cam-ward",
+    "name": "Cam Ward",
+    "team": "Carolina Hurricanes",
+    "era": "Legend"
+  },
+  {
+    "slug": "ryan-smyth",
+    "name": "Ryan Smyth",
+    "team": "Edmonton Oilers",
+    "era": "Legend"
+  },
+  {
+    "slug": "brendan-morrison",
+    "name": "Brendan Morrison",
+    "team": "Vancouver Canucks",
+    "era": "Legend"
+  },
+  {
+    "slug": "kris-versteeg",
+    "name": "Kris Versteeg",
+    "team": "Chicago Blackhawks",
+    "era": "Legend"
+  },
+  {
+    "slug": "alex-ovechkin",
+    "name": "Alex Ovechkin",
+    "team": "Washington Capitals",
+    "era": "Current"
+  },
+  {
+    "slug": "evgeni-malkin",
+    "name": "Evgeni Malkin",
+    "team": "Pittsburgh Penguins",
+    "era": "Current"
+  },
+  {
+    "slug": "pavel-datsyuk",
+    "name": "Pavel Datsyuk",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "ilya-kovalchuk",
+    "name": "Ilya Kovalchuk",
+    "team": "Atlanta Thrashers",
+    "era": "Legend"
+  },
+  {
+    "slug": "nikita-kucherov",
+    "name": "Nikita Kucherov",
+    "team": "Tampa Bay Lightning",
+    "era": "Current"
+  },
+  {
+    "slug": "artemi-panarin",
+    "name": "Artemi Panarin",
+    "team": "New York Rangers",
+    "era": "Current"
+  },
+  {
+    "slug": "andrei-vasilevskiy",
+    "name": "Andrei Vasilevskiy",
+    "team": "Tampa Bay Lightning",
+    "era": "Current"
+  },
+  {
+    "slug": "igor-shesterkin",
+    "name": "Igor Shesterkin",
+    "team": "New York Rangers",
+    "era": "Current"
+  },
+  {
+    "slug": "kirill-kaprizov",
+    "name": "Kirill Kaprizov",
+    "team": "Minnesota Wild",
+    "era": "Current"
+  },
+  {
+    "slug": "vladimir-tarasenko",
+    "name": "Vladimir Tarasenko",
+    "team": "St. Louis Blues",
+    "era": "Current"
+  },
+  {
+    "slug": "evgeny-kuznetsov",
+    "name": "Evgeny Kuznetsov",
+    "team": "Washington Capitals",
+    "era": "Current"
+  },
+  {
+    "slug": "sergei-bobrovsky",
+    "name": "Sergei Bobrovsky",
+    "team": "Florida Panthers",
+    "era": "Current"
+  },
+  {
+    "slug": "alexander-semin",
+    "name": "Alexander Semin",
+    "team": "Washington Capitals",
+    "era": "Legend"
+  },
+  {
+    "slug": "nikolai-khabibulin",
+    "name": "Nikolai Khabibulin",
+    "team": "Tampa Bay Lightning",
+    "era": "Legend"
+  },
+  {
+    "slug": "pavel-buchnevich",
+    "name": "Pavel Buchnevich",
+    "team": "St. Louis Blues",
+    "era": "Current"
+  },
+  {
+    "slug": "erik-karlsson",
+    "name": "Erik Karlsson",
+    "team": "Ottawa Senators",
+    "era": "Current"
+  },
+  {
+    "slug": "victor-hedman",
+    "name": "Victor Hedman",
+    "team": "Tampa Bay Lightning",
+    "era": "Current"
+  },
+  {
+    "slug": "nicklas-backstrom",
+    "name": "Nicklas Backstrom",
+    "team": "Washington Capitals",
+    "era": "Legend"
+  },
+  {
+    "slug": "henrik-zetterberg",
+    "name": "Henrik Zetterberg",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "daniel-sedin",
+    "name": "Daniel Sedin",
+    "team": "Vancouver Canucks",
+    "era": "Legend"
+  },
+  {
+    "slug": "henrik-sedin",
+    "name": "Henrik Sedin",
+    "team": "Vancouver Canucks",
+    "era": "Legend"
+  },
+  {
+    "slug": "gabriel-landeskog",
+    "name": "Gabriel Landeskog",
+    "team": "Colorado Avalanche",
+    "era": "Current"
+  },
+  {
+    "slug": "william-nylander",
+    "name": "William Nylander",
+    "team": "Toronto Maple Leafs",
+    "era": "Current"
+  },
+  {
+    "slug": "oliver-ekman-larsson",
+    "name": "Oliver Ekman-Larsson",
+    "team": "Arizona Coyotes",
+    "era": "Current"
+  },
+  {
+    "slug": "john-klingberg",
+    "name": "John Klingberg",
+    "team": "Dallas Stars",
+    "era": "Current"
+  },
+  {
+    "slug": "niklas-kronwall",
+    "name": "Niklas Kronwall",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "alexander-edler",
+    "name": "Alexander Edler",
+    "team": "Vancouver Canucks",
+    "era": "Legend"
+  },
+  {
+    "slug": "mikko-rantanen",
+    "name": "Mikko Rantanen",
+    "team": "Colorado Avalanche",
+    "era": "Current"
+  },
+  {
+    "slug": "aleksander-barkov",
+    "name": "Aleksander Barkov",
+    "team": "Florida Panthers",
+    "era": "Current"
+  },
+  {
+    "slug": "sebastian-aho",
+    "name": "Sebastian Aho",
+    "team": "Carolina Hurricanes",
+    "era": "Current"
+  },
+  {
+    "slug": "miro-heiskanen",
+    "name": "Miro Heiskanen",
+    "team": "Dallas Stars",
+    "era": "Current"
+  },
+  {
+    "slug": "juuse-saros",
+    "name": "Juuse Saros",
+    "team": "Nashville Predators",
+    "era": "Current"
+  },
+  {
+    "slug": "pekka-rinne",
+    "name": "Pekka Rinne",
+    "team": "Nashville Predators",
+    "era": "Legend"
+  },
+  {
+    "slug": "tuukka-rask",
+    "name": "Tuukka Rask",
+    "team": "Boston Bruins",
+    "era": "Legend"
+  },
+  {
+    "slug": "valtteri-filppula",
+    "name": "Valtteri Filppula",
+    "team": "Detroit Red Wings",
+    "era": "Legend"
+  },
+  {
+    "slug": "david-pastrnak",
+    "name": "David Pastrnak",
+    "team": "Boston Bruins",
+    "era": "Current"
+  },
+  {
+    "slug": "tomas-hertl",
+    "name": "Tomas Hertl",
+    "team": "San Jose Sharks",
+    "era": "Current"
+  },
+  {
+    "slug": "jakub-voracek",
+    "name": "Jakub Voracek",
+    "team": "Philadelphia Flyers",
+    "era": "Legend"
+  },
+  {
+    "slug": "david-krejci",
+    "name": "David Krejci",
+    "team": "Boston Bruins",
+    "era": "Legend"
+  },
+  {
+    "slug": "tomas-plekanec",
+    "name": "Tomas Plekanec",
+    "team": "Montreal Canadiens",
+    "era": "Legend"
+  },
+  {
+    "slug": "martin-hanzal",
+    "name": "Martin Hanzal",
+    "team": "Arizona Coyotes",
+    "era": "Legend"
+  },
+  {
+    "slug": "ondrej-palat",
+    "name": "Ondrej Palat",
+    "team": "Tampa Bay Lightning",
+    "era": "Current"
+  },
+  {
+    "slug": "filip-hronek",
+    "name": "Filip Hronek",
+    "team": "Vancouver Canucks",
+    "era": "Current"
+  },
+  {
+    "slug": "zdeno-chara",
+    "name": "Zdeno Chara",
+    "team": "Boston Bruins",
+    "era": "Legend"
+  },
+  {
+    "slug": "marian-hossa",
+    "name": "Marian Hossa",
+    "team": "Chicago Blackhawks",
+    "era": "Legend"
+  },
+  {
+    "slug": "marian-gaborik",
+    "name": "Marian Gaborik",
+    "team": "Minnesota Wild",
+    "era": "Legend"
+  },
+  {
+    "slug": "tomas-tatar",
+    "name": "Tomas Tatar",
+    "team": "New Jersey Devils",
+    "era": "Current"
+  },
+  {
+    "slug": "juraj-slafkovsky",
+    "name": "Juraj Slafkovsky",
+    "team": "Montreal Canadiens",
+    "era": "Current"
+  },
+  {
+    "slug": "roman-josi",
+    "name": "Roman Josi",
+    "team": "Nashville Predators",
+    "era": "Current"
+  },
+  {
+    "slug": "nico-hischier",
+    "name": "Nico Hischier",
+    "team": "New Jersey Devils",
+    "era": "Current"
+  },
+  {
+    "slug": "kevin-fiala",
+    "name": "Kevin Fiala",
+    "team": "Los Angeles Kings",
+    "era": "Current"
+  },
+  {
+    "slug": "leon-draisaitl",
+    "name": "Leon Draisaitl",
+    "team": "Edmonton Oilers",
+    "era": "Current"
+  },
+  {
+    "slug": "philipp-grubauer",
+    "name": "Philipp Grubauer",
+    "team": "Colorado Avalanche",
+    "era": "Current"
+  },
+  {
+    "slug": "anze-kopitar",
+    "name": "Anze Kopitar",
+    "team": "Los Angeles Kings",
+    "era": "Current"
+  },
+  {
+    "slug": "frans-nielsen",
+    "name": "Frans Nielsen",
+    "team": "New York Islanders",
+    "era": "Legend"
+  },
+  {
+    "slug": "connor-mcdavid",
+    "name": "Connor McDavid",
+    "team": "Edmonton Oilers",
+    "era": "Current"
+  },
+  {
+    "slug": "nathan-mackinnon",
+    "name": "Nathan MacKinnon",
+    "team": "Colorado Avalanche",
+    "era": "Current"
+  },
+  {
+    "slug": "cale-makar",
+    "name": "Cale Makar",
+    "team": "Colorado Avalanche",
+    "era": "Current"
+  },
+  {
+    "slug": "mitch-marner",
+    "name": "Mitch Marner",
+    "team": "Toronto Maple Leafs",
+    "era": "Current"
+  },
+  {
+    "slug": "sam-reinhart",
+    "name": "Sam Reinhart",
+    "team": "Florida Panthers",
+    "era": "Current"
+  },
+  {
+    "slug": "brayden-point",
+    "name": "Brayden Point",
+    "team": "Tampa Bay Lightning",
+    "era": "Current"
+  },
+  {
+    "slug": "brandon-hagel",
+    "name": "Brandon Hagel",
+    "team": "Tampa Bay Lightning",
+    "era": "Current"
+  },
+  {
+    "slug": "nick-suzuki",
+    "name": "Nick Suzuki",
+    "team": "Montreal Canadiens",
+    "era": "Current"
+  },
+  {
+    "slug": "connor-bedard",
+    "name": "Connor Bedard",
+    "team": "Chicago Blackhawks",
+    "era": "Current"
+  },
+  {
+    "slug": "macklin-celebrini",
+    "name": "Macklin Celebrini",
+    "team": "San Jose Sharks",
+    "era": "Current"
+  },
+  {
+    "slug": "adam-fantilli",
+    "name": "Adam Fantilli",
+    "team": "Columbus Blue Jackets",
+    "era": "Current"
+  },
+  {
+    "slug": "wyatt-johnston",
+    "name": "Wyatt Johnston",
+    "team": "Dallas Stars",
+    "era": "Current"
+  },
+  {
+    "slug": "quinton-byfield",
+    "name": "Quinton Byfield",
+    "team": "Los Angeles Kings",
+    "era": "Current"
+  },
+  {
+    "slug": "alexis-lafreniere",
+    "name": "Alexis Lafreniere",
+    "team": "New York Rangers",
+    "era": "Current"
+  },
+  {
+    "slug": "devon-toews",
+    "name": "Devon Toews",
+    "team": "Colorado Avalanche",
+    "era": "Current"
+  },
+  {
+    "slug": "josh-morrissey",
+    "name": "Josh Morrissey",
+    "team": "Winnipeg Jets",
+    "era": "Current"
+  },
+  {
+    "slug": "thomas-harley",
+    "name": "Thomas Harley",
+    "team": "Dallas Stars",
+    "era": "Current"
+  },
+  {
+    "slug": "owen-power",
+    "name": "Owen Power",
+    "team": "Buffalo Sabres",
+    "era": "Current"
+  },
+  {
+    "slug": "bowen-byram",
+    "name": "Bowen Byram",
+    "team": "Buffalo Sabres",
+    "era": "Current"
+  },
+  {
+    "slug": "dylan-cozens",
+    "name": "Dylan Cozens",
+    "team": "Buffalo Sabres",
+    "era": "Current"
+  },
+  {
+    "slug": "dawson-mercer",
+    "name": "Dawson Mercer",
+    "team": "New Jersey Devils",
+    "era": "Current"
+  },
+  {
+    "slug": "seth-jarvis",
+    "name": "Seth Jarvis",
+    "team": "Carolina Hurricanes",
+    "era": "Current"
+  },
+  {
+    "slug": "cole-perfetti",
+    "name": "Cole Perfetti",
+    "team": "Winnipeg Jets",
+    "era": "Current"
+  },
+  {
+    "slug": "connor-zary",
+    "name": "Connor Zary",
+    "team": "Calgary Flames",
+    "era": "Current"
+  },
+  {
+    "slug": "mason-mctavish",
+    "name": "Mason McTavish",
+    "team": "Anaheim Ducks",
+    "era": "Current"
+  },
+  {
+    "slug": "philip-tomasino",
+    "name": "Philip Tomasino",
+    "team": "Nashville Predators",
+    "era": "Current"
+  },
+  {
+    "slug": "jack-quinn",
+    "name": "Jack Quinn",
+    "team": "Buffalo Sabres",
+    "era": "Current"
+  },
+  {
+    "slug": "kent-johnson",
+    "name": "Kent Johnson",
+    "team": "Columbus Blue Jackets",
+    "era": "Current"
+  },
+  {
+    "slug": "shane-wright",
+    "name": "Shane Wright",
+    "team": "Seattle Kraken",
+    "era": "Current"
+  },
+  {
+    "slug": "dylan-guenther",
+    "name": "Dylan Guenther",
+    "team": "Utah Mammoth",
+    "era": "Current"
+  },
+  {
+    "slug": "matvei-michkov",
+    "name": "Matvei Michkov",
+    "team": "Philadelphia Flyers",
+    "era": "Current"
+  },
+  {
+    "slug": "ivan-demidov",
+    "name": "Ivan Demidov",
+    "team": "Montreal Canadiens",
+    "era": "Current"
+  },
+  {
+    "slug": "alexander-nikishin",
+    "name": "Alexander Nikishin",
+    "team": "Carolina Hurricanes",
+    "era": "Current"
+  },
+  {
+    "slug": "yaroslav-askarov",
+    "name": "Yaroslav Askarov",
+    "team": "San Jose Sharks",
+    "era": "Current"
+  },
+  {
+    "slug": "daniil-but",
+    "name": "Daniil But",
+    "team": "Utah Mammoth",
+    "era": "Current"
+  },
+  {
+    "slug": "maxim-tsyplakov",
+    "name": "Maxim Tsyplakov",
+    "team": "New York Islanders",
+    "era": "Current"
+  },
+  {
+    "slug": "dmitri-voronkov",
+    "name": "Dmitri Voronkov",
+    "team": "Columbus Blue Jackets",
+    "era": "Current"
+  },
+  {
+    "slug": "kirill-marchenko",
+    "name": "Kirill Marchenko",
+    "team": "Columbus Blue Jackets",
+    "era": "Current"
+  },
+  {
+    "slug": "vasily-podkolzin",
+    "name": "Vasily Podkolzin",
+    "team": "Edmonton Oilers",
+    "era": "Current"
+  },
+  {
+    "slug": "andrei-svechnikov",
+    "name": "Andrei Svechnikov",
+    "team": "Carolina Hurricanes",
+    "era": "Current"
+  },
+  {
+    "slug": "valeri-nichushkin",
+    "name": "Valeri Nichushkin",
+    "team": "Colorado Avalanche",
+    "era": "Current"
+  },
+  {
+    "slug": "yegor-chinakhov",
+    "name": "Yegor Chinakhov",
+    "team": "Columbus Blue Jackets",
+    "era": "Current"
+  },
+  {
+    "slug": "elias-pettersson",
+    "name": "Elias Pettersson",
+    "team": "Vancouver Canucks",
+    "era": "Current"
+  },
+  {
+    "slug": "lucas-raymond",
+    "name": "Lucas Raymond",
+    "team": "Detroit Red Wings",
+    "era": "Current"
+  },
+  {
+    "slug": "rasmus-dahlin",
+    "name": "Rasmus Dahlin",
+    "team": "Buffalo Sabres",
+    "era": "Current"
+  },
+  {
+    "slug": "adrian-kempe",
+    "name": "Adrian Kempe",
+    "team": "Los Angeles Kings",
+    "era": "Current"
+  },
+  {
+    "slug": "william-eklund",
+    "name": "William Eklund",
+    "team": "San Jose Sharks",
+    "era": "Current"
+  },
+  {
+    "slug": "leo-carlsson",
+    "name": "Leo Carlsson",
+    "team": "Anaheim Ducks",
+    "era": "Current"
+  },
+  {
+    "slug": "filip-forsberg",
+    "name": "Filip Forsberg",
+    "team": "Nashville Predators",
+    "era": "Current"
+  },
+  {
+    "slug": "jesper-bratt",
+    "name": "Jesper Bratt",
+    "team": "New Jersey Devils",
+    "era": "Current"
+  },
+  {
+    "slug": "mika-zibanejad",
+    "name": "Mika Zibanejad",
+    "team": "New York Rangers",
+    "era": "Current"
+  },
+  {
+    "slug": "elias-lindholm",
+    "name": "Elias Lindholm",
+    "team": "Boston Bruins",
+    "era": "Current"
+  },
+  {
+    "slug": "roope-hintz",
+    "name": "Roope Hintz",
+    "team": "Dallas Stars",
+    "era": "Current"
+  },
+  {
+    "slug": "patrik-laine",
+    "name": "Patrik Laine",
+    "team": "Montreal Canadiens",
+    "era": "Current"
+  },
+  {
+    "slug": "kaapo-kakko",
+    "name": "Kaapo Kakko",
+    "team": "New York Rangers",
+    "era": "Current"
+  },
+  {
+    "slug": "anton-lundell",
+    "name": "Anton Lundell",
+    "team": "Florida Panthers",
+    "era": "Current"
+  },
+  {
+    "slug": "eeli-tolvanen",
+    "name": "Eeli Tolvanen",
+    "team": "Seattle Kraken",
+    "era": "Current"
+  },
+  {
+    "slug": "joel-armia",
+    "name": "Joel Armia",
+    "team": "Montreal Canadiens",
+    "era": "Current"
+  },
+  {
+    "slug": "artturi-lehkonen",
+    "name": "Artturi Lehkonen",
+    "team": "Colorado Avalanche",
+    "era": "Current"
+  },
+  {
+    "slug": "kevin-lankinen",
+    "name": "Kevin Lankinen",
+    "team": "Vancouver Canucks",
+    "era": "Current"
+  },
+  {
+    "slug": "ukko-pekka-luukkonen",
+    "name": "Ukko-Pekka Luukkonen",
+    "team": "Buffalo Sabres",
+    "era": "Current"
+  },
+  {
+    "slug": "jesperi-kotkaniemi",
+    "name": "Jesperi Kotkaniemi",
+    "team": "Carolina Hurricanes",
+    "era": "Current"
+  },
+  {
+    "slug": "martin-necas",
+    "name": "Martin Necas",
+    "team": "Carolina Hurricanes",
+    "era": "Current"
+  },
+  {
+    "slug": "pavel-zacha",
+    "name": "Pavel Zacha",
+    "team": "Boston Bruins",
+    "era": "Current"
+  },
+  {
+    "slug": "filip-chytil",
+    "name": "Filip Chytil",
+    "team": "New York Rangers",
+    "era": "Current"
+  },
+  {
+    "slug": "radko-gudas",
+    "name": "Radko Gudas",
+    "team": "Anaheim Ducks",
+    "era": "Current"
+  },
+  {
+    "slug": "petr-mrazek",
+    "name": "Petr Mrazek",
+    "team": "Chicago Blackhawks",
+    "era": "Current"
+  },
+  {
+    "slug": "lukas-dostal",
+    "name": "Lukas Dostal",
+    "team": "Anaheim Ducks",
+    "era": "Current"
+  },
+  {
+    "slug": "simon-nemec",
+    "name": "Simon Nemec",
+    "team": "New Jersey Devils",
+    "era": "Current"
+  },
+  {
+    "slug": "dalibor-dvorsky",
+    "name": "Dalibor Dvorsky",
+    "team": "St. Louis Blues",
+    "era": "Current"
+  },
+  {
+    "slug": "martin-pospisil",
+    "name": "Martin Pospisil",
+    "team": "Calgary Flames",
+    "era": "Current"
+  },
+  {
+    "slug": "timo-meier",
+    "name": "Timo Meier",
+    "team": "New Jersey Devils",
+    "era": "Current"
+  },
+  {
+    "slug": "nino-niederreiter",
+    "name": "Nino Niederreiter",
+    "team": "Winnipeg Jets",
+    "era": "Current"
+  },
+  {
+    "slug": "jonas-siegenthaler",
+    "name": "Jonas Siegenthaler",
+    "team": "New Jersey Devils",
+    "era": "Current"
+  },
+  {
+    "slug": "pius-suter",
+    "name": "Pius Suter",
+    "team": "Vancouver Canucks",
+    "era": "Current"
+  },
+  {
+    "slug": "moritz-seider",
+    "name": "Moritz Seider",
+    "team": "Detroit Red Wings",
+    "era": "Current"
+  },
+  {
+    "slug": "tim-stutzle",
+    "name": "Tim Stutzle",
+    "team": "Ottawa Senators",
+    "era": "Current"
+  },
+  {
+    "slug": "jj-peterka",
+    "name": "JJ Peterka",
+    "team": "Buffalo Sabres",
+    "era": "Current"
+  },
+  {
+    "slug": "lukas-reichel",
+    "name": "Lukas Reichel",
+    "team": "Chicago Blackhawks",
+    "era": "Current"
+  },
+  {
+    "slug": "marco-rossi",
+    "name": "Marco Rossi",
+    "team": "Minnesota Wild",
+    "era": "Current"
+  }
+]

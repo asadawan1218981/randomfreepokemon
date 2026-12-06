@@ -1,0 +1,502 @@
+[
+  {
+    "slug": "cat",
+    "name": "Cat",
+    "image": "/animal-pokemon/media-generation-cat-0-93b4484f-e127-4b5c-bab1-ac07c9abff67.webp"
+  },
+  {
+    "slug": "dog",
+    "name": "Dog",
+    "image": "/animal-pokemon/media-generation-dog-0-84fd2ddb-2f2c-4fd3-9532-09c21b99fb7d.webp"
+  },
+  {
+    "slug": "lion",
+    "name": "Lion",
+    "image": "/animal-pokemon/media-generation-lion-0-ea22e24c-83f6-4ac0-98a4-bb663e4ff185.webp"
+  },
+  {
+    "slug": "tiger",
+    "name": "Tiger",
+    "image": "/animal-pokemon/media-generation-tiger-0-816efa2d-da6f-46ae-a4a2-1d00a4c05438.webp"
+  },
+  {
+    "slug": "elephant",
+    "name": "Elephant",
+    "image": "/animal-pokemon/media-generation-elephant-0-b73d1e37-1807-415d-8b0a-34f585e03a72.webp"
+  },
+  {
+    "slug": "panda",
+    "name": "Panda",
+    "image": "/animal-pokemon/media-generation-panda-0-1f1006fe-1005-4a95-980e-9b852139c387.webp"
+  },
+  {
+    "slug": "monkey",
+    "name": "Monkey",
+    "image": "/animal-pokemon/media-generation-monkey-0-a4ffd672-3545-46e8-8f4f-1df6c7e1ab2d.webp"
+  },
+  {
+    "slug": "rabbit",
+    "name": "Rabbit",
+    "image": "/animal-pokemon/media-generation-rabbit-0-89ca2d6b-af1e-4f7e-967b-719fcb85deea.webp"
+  },
+  {
+    "slug": "fox",
+    "name": "Fox",
+    "image": "/animal-pokemon/media-generation-fox-0-1b2f4bd8-84aa-4ca0-bdc6-64f737430887.webp"
+  },
+  {
+    "slug": "bear",
+    "name": "Bear",
+    "image": "/animal-pokemon/media-generation-bear-0-07d98843-8c06-4f73-af88-9f9912d4b2bd.webp"
+  },
+  {
+    "slug": "penguin",
+    "name": "Penguin",
+    "image": "/animal-pokemon/media-generation-penguin-0-aa2dbcd1-8710-4910-ad9b-65de4c1635c5.webp"
+  },
+  {
+    "slug": "owl",
+    "name": "Owl",
+    "image": "/animal-pokemon/media-generation-owl-0-1f9a1c3c-c91f-464a-a965-ef3911bb8044.webp"
+  },
+  {
+    "slug": "frog",
+    "name": "Frog",
+    "image": "/animal-pokemon/media-generation-frog-0-b526fa48-3b84-424e-aced-0a396b974dc5.webp"
+  },
+  {
+    "slug": "duck",
+    "name": "Duck",
+    "image": "/animal-pokemon/media-generation-duck-0-e4f9d28e-d6ae-4d79-b9d4-80a3d558806c.webp"
+  },
+  {
+    "slug": "horse",
+    "name": "Horse",
+    "image": "/animal-pokemon/media-generation-horse-0-ee96aa91-fad3-4300-92fa-7df410ed6fe7.webp"
+  },
+  {
+    "slug": "cow",
+    "name": "Cow",
+    "image": "/animal-pokemon/media-generation-cow-0-c0e38324-fe60-4d96-88e4-827d2b09d25e.webp"
+  },
+  {
+    "slug": "pig",
+    "name": "Pig",
+    "image": "/animal-pokemon/media-generation-pig-0-e3c0bb50-4062-4862-9f22-98a9ff084e89.webp"
+  },
+  {
+    "slug": "sheep",
+    "name": "Sheep",
+    "image": "/animal-pokemon/media-generation-sheep-0-3321b2ce-1308-49f0-baf0-77e71e7fa861.webp"
+  },
+  {
+    "slug": "goat",
+    "name": "Goat",
+    "image": "/animal-pokemon/media-generation-goat-0-abe29e5d-5c7e-4f5c-b320-3998c81b0f45.webp"
+  },
+  {
+    "slug": "chicken",
+    "name": "Chicken",
+    "image": "/animal-pokemon/media-generation-chicken-0-c5380987-86a3-4c29-8cd6-d43d8013309c.webp"
+  },
+  {
+    "slug": "mouse",
+    "name": "Mouse",
+    "image": "/animal-pokemon/media-generation-mouse-0-691acedc-9413-4cea-ac57-574d3b635cab.webp"
+  },
+  {
+    "slug": "deer",
+    "name": "Deer",
+    "image": "/animal-pokemon/media-generation-deer-0-de72e833-da02-4f78-9066-7502df4dec00.webp"
+  },
+  {
+    "slug": "wolf",
+    "name": "Wolf",
+    "image": "/animal-pokemon/media-generation-wolf-0-71b3fa76-e874-4e9f-8dbe-d9e6b729e2c8.webp"
+  },
+  {
+    "slug": "koala",
+    "name": "Koala",
+    "image": "/animal-pokemon/media-generation-koala-0-14c6d275-fce4-4671-b8b4-673eec4464c1.webp"
+  },
+  {
+    "slug": "giraffe",
+    "name": "Giraffe",
+    "image": "/animal-pokemon/media-generation-giraffe-0-fb6672cc-00a5-4cf5-8f83-f1b56725ec47.webp"
+  },
+  {
+    "slug": "zebra",
+    "name": "Zebra",
+    "image": "/animal-pokemon/media-generation-zebra-0-c7bed5a1-9e0c-48df-9c03-4013b2aba939.webp"
+  },
+  {
+    "slug": "hippo",
+    "name": "Hippo",
+    "image": "/animal-pokemon/media-generation-hippo-0-79999499-797c-47d8-8a1e-1537b1b3c97c.webp"
+  },
+  {
+    "slug": "crocodile",
+    "name": "Crocodile",
+    "image": "/animal-pokemon/media-generation-crocodile-0-d61ba646-a024-4872-ba84-34b9fcd0df1d.webp"
+  },
+  {
+    "slug": "snake",
+    "name": "Snake",
+    "image": "/animal-pokemon/media-generation-snake-0-0d5e69d7-4eff-4a57-96d6-b667d0798932.webp"
+  },
+  {
+    "slug": "butterfly",
+    "name": "Butterfly",
+    "image": "/animal-pokemon/media-generation-butterfly-0-cf00c165-c8c2-4a62-b9df-2e71e8a7d593.webp"
+  },
+  {
+    "slug": "bee",
+    "name": "Bee",
+    "image": "/animal-pokemon/media-generation-bee-0-57dd1c27-20e8-424f-b4c7-700b0c744d8f.webp"
+  },
+  {
+    "slug": "ladybug",
+    "name": "Ladybug",
+    "image": "/animal-pokemon/media-generation-ladybug-0-e549434c-16b5-48be-a31f-4d5705db5223.webp"
+  },
+  {
+    "slug": "dolphin",
+    "name": "Dolphin",
+    "image": "/animal-pokemon/media-generation-dolphin-0-a728433f-f7e9-44d0-975e-6e72fc69296d.webp"
+  },
+  {
+    "slug": "shark",
+    "name": "Shark",
+    "image": "/animal-pokemon/media-generation-shark-0-f4e3dc37-5cce-40da-a8b7-c2587d004a42.webp"
+  },
+  {
+    "slug": "whale",
+    "name": "Whale",
+    "image": "/animal-pokemon/media-generation-whale-0-8025fbde-a91a-4a92-bc7d-325f2836842e.webp"
+  },
+  {
+    "slug": "octopus",
+    "name": "Octopus",
+    "image": "/animal-pokemon/media-generation-octopus-0-f9f548d9-2b63-4dd9-9194-4b1f579576bf.webp"
+  },
+  {
+    "slug": "crab",
+    "name": "Crab",
+    "image": "/animal-pokemon/media-generation-crab-0-10f92d27-840e-46bb-a67b-a21c2b7031cc.webp"
+  },
+  {
+    "slug": "turtle",
+    "name": "Turtle",
+    "image": "/animal-pokemon/media-generation-turtle-0-8a44fa25-d509-471a-bb8b-c955084c599c.webp"
+  },
+  {
+    "slug": "seahorse",
+    "name": "Seahorse",
+    "image": "/animal-pokemon/media-generation-seahorse-0-1d920b92-2464-4c18-a4b2-24510030b32e.webp"
+  },
+  {
+    "slug": "starfish",
+    "name": "Starfish",
+    "image": "/animal-pokemon/media-generation-starfish-0-c7a714d9-4f82-477d-ada4-22766bf02f39.webp"
+  },
+  {
+    "slug": "kangaroo",
+    "name": "Kangaroo",
+    "image": "/animal-pokemon/media-generation-kangaroo-0-83063d0e-ff36-4213-b3f6-069b35885642.webp"
+  },
+  {
+    "slug": "hedgehog",
+    "name": "Hedgehog",
+    "image": "/animal-pokemon/media-generation-hedgehog-0-fa175a44-3c94-4f07-9825-8b8ca3eb6522.webp"
+  },
+  {
+    "slug": "squirrel",
+    "name": "Squirrel",
+    "image": "/animal-pokemon/media-generation-squirrel-0-16128f8e-831c-49d7-8405-181b0453bb47.webp"
+  },
+  {
+    "slug": "raccoon",
+    "name": "Raccoon",
+    "image": "/animal-pokemon/media-generation-raccoon-0-17a2761b-1f50-4e92-9689-ce088c8e9eb4.webp"
+  },
+  {
+    "slug": "flamingo",
+    "name": "Flamingo",
+    "image": "/animal-pokemon/media-generation-flamingo-0-3ae6d9e4-be50-4f47-b89d-6abb03e0c60c.webp"
+  },
+  {
+    "slug": "parrot",
+    "name": "Parrot",
+    "image": "/animal-pokemon/media-generation-parrot-0-db17021e-15e1-4545-a548-aef008e9213e.webp"
+  },
+  {
+    "slug": "peacock",
+    "name": "Peacock",
+    "image": "/animal-pokemon/media-generation-peacock-0-e839817a-2738-488f-9e05-047db4a3cb32.webp"
+  },
+  {
+    "slug": "eagle",
+    "name": "Eagle",
+    "image": "/animal-pokemon/media-generation-eagle-0-9d07a458-6983-4bb0-8ecf-121d6860c118.webp"
+  },
+  {
+    "slug": "swan",
+    "name": "Swan",
+    "image": "/animal-pokemon/media-generation-swan-0-4a8973ce-af7b-4db4-aca3-dc65a0a7e169.webp"
+  },
+  {
+    "slug": "ostrich",
+    "name": "Ostrich",
+    "image": "/animal-pokemon/media-generation-ostrich-0-cd34c20b-7f81-4b67-ae17-7f0cbaa805ad.webp"
+  },
+  {
+    "slug": "camel",
+    "name": "Camel",
+    "image": "/animal-pokemon/media-generation-camel-0-8a027863-9e74-4db3-a6cf-b4378b7bfa5b.webp"
+  },
+  {
+    "slug": "donkey",
+    "name": "Donkey",
+    "image": "/animal-pokemon/media-generation-donkey-0-442b3f57-1f6b-4b3c-bedf-911538693350.webp"
+  },
+  {
+    "slug": "llama",
+    "name": "Llama",
+    "image": "/animal-pokemon/media-generation-llama-0-78444460-202f-4fba-b147-dc3794345747.webp"
+  },
+  {
+    "slug": "sloth",
+    "name": "Sloth",
+    "image": "/animal-pokemon/media-generation-sloth-0-064c6377-40de-432c-9b62-9152177d21f3.webp"
+  },
+  {
+    "slug": "otter",
+    "name": "Otter",
+    "image": "/animal-pokemon/media-generation-otter-0-a6f139a6-461b-4f62-bda4-ca066f0f8e33.webp"
+  },
+  {
+    "slug": "beaver",
+    "name": "Beaver",
+    "image": "/animal-pokemon/media-generation-beaver-0-fb0a50ca-67c8-433d-8e36-2d70288006b9.webp"
+  },
+  {
+    "slug": "skunk",
+    "name": "Skunk",
+    "image": "/animal-pokemon/media-generation-skunk-0-11e78dd7-e1b3-48b3-a6d9-9461ea098f9c.webp"
+  },
+  {
+    "slug": "chipmunk",
+    "name": "Chipmunk",
+    "image": "/animal-pokemon/media-generation-chipmunk-0-25634d14-c8f1-4ae8-9a2e-b140ffb80d02.webp"
+  },
+  {
+    "slug": "porcupine",
+    "name": "Porcupine",
+    "image": "/animal-pokemon/media-generation-porcupine-0-44b08a00-aeb5-4441-8e57-de61d4d091a7.webp"
+  },
+  {
+    "slug": "armadillo",
+    "name": "Armadillo",
+    "image": "/animal-pokemon/media-generation-armadillo-0-9122fafb-c0f7-462f-b2bc-c89acaa8d3c4.webp"
+  },
+  {
+    "slug": "chameleon",
+    "name": "Chameleon",
+    "image": "/animal-pokemon/media-generation-chameleon-0-1fa2c742-496a-4ee5-9484-bbd4ffeee302.webp"
+  },
+  {
+    "slug": "gecko",
+    "name": "Gecko",
+    "image": "/animal-pokemon/media-generation-gecko-0-079b263a-437d-4b93-9d05-c708e5210b74.webp"
+  },
+  {
+    "slug": "iguana",
+    "name": "Iguana",
+    "image": "/animal-pokemon/media-generation-iguana-0-57d5cb9f-e175-404e-a1f2-636656cbdb37.webp"
+  },
+  {
+    "slug": "scorpion",
+    "name": "Scorpion",
+    "image": "/animal-pokemon/media-generation-scorpion-0-a833b42b-d493-4303-be89-7e9ae4b1c602.webp"
+  },
+  {
+    "slug": "spider",
+    "name": "Spider",
+    "image": "/animal-pokemon/media-generation-spider-0-96c35a29-8aa7-4416-a225-d10fcba060e8.webp"
+  },
+  {
+    "slug": "ant",
+    "name": "Ant",
+    "image": "/animal-pokemon/media-generation-ant-0-ef0e41f8-dc42-4261-9d84-83302978272e.webp"
+  },
+  {
+    "slug": "caterpillar",
+    "name": "Caterpillar",
+    "image": "/animal-pokemon/media-generation-caterpillar-0-1bc7a86f-715f-4767-8a6b-7eb7883deb50.webp"
+  },
+  {
+    "slug": "firefly",
+    "name": "Firefly",
+    "image": "/animal-pokemon/media-generation-firefly-0-a3ace2d6-4a76-48f6-931a-6a2687eef9c8.webp"
+  },
+  {
+    "slug": "dragonfly",
+    "name": "Dragonfly",
+    "image": "/animal-pokemon/media-generation-dragonfly-0-641b0ef4-2800-4da3-ac09-ec76efecef42.webp"
+  },
+  {
+    "slug": "snail",
+    "name": "Snail",
+    "image": "/animal-pokemon/media-generation-snail-0-836d2737-4f31-4ffe-926c-c03876a6f6f1.webp"
+  },
+  {
+    "slug": "jellyfish",
+    "name": "Jellyfish",
+    "image": "/animal-pokemon/media-generation-jellyfish-0-e8a1588c-d37a-4fe6-bd58-d5422f83b53f.webp"
+  },
+  {
+    "slug": "squid",
+    "name": "Squid",
+    "image": "/animal-pokemon/media-generation-squid-0-0da47c83-15ae-4fda-86d4-34a04ae33610.webp"
+  },
+  {
+    "slug": "clownfish",
+    "name": "Clownfish",
+    "image": "/animal-pokemon/media-generation-clownfish-0-a8841ff4-4276-4adb-8582-dcfd05988aa1.webp"
+  },
+  {
+    "slug": "goldfish",
+    "name": "Goldfish",
+    "image": "/animal-pokemon/media-generation-goldfish-0-306a7858-47db-435e-88ac-92e090bf3a2c.webp"
+  },
+  {
+    "slug": "salmon",
+    "name": "Salmon",
+    "image": "/animal-pokemon/media-generation-salmon-0-e361b420-7fcd-4052-bac6-fa44ac452c08.webp"
+  },
+  {
+    "slug": "seagull",
+    "name": "Seagull",
+    "image": "/animal-pokemon/media-generation-seagull-0-5db33639-a81b-4e82-bb57-be7593cdbfc8.webp"
+  },
+  {
+    "slug": "pelican",
+    "name": "Pelican",
+    "image": "/animal-pokemon/media-generation-pelican-0-639f5ced-7d24-4b54-af52-d0214895c0e6.webp"
+  },
+  {
+    "slug": "hummingbird",
+    "name": "Hummingbird",
+    "image": "/animal-pokemon/media-generation-hummingbird-0-9195a53e-a612-4952-a17d-437684804ce5.webp"
+  },
+  {
+    "slug": "woodpecker",
+    "name": "Woodpecker",
+    "image": "/animal-pokemon/media-generation-woodpecker-0-18103296-6ad3-4038-ab4b-00257d749530.webp"
+  },
+  {
+    "slug": "crow",
+    "name": "Crow",
+    "image": "/animal-pokemon/media-generation-crow-0-f22c921e-706d-434d-86c7-0014dd196a32.webp"
+  },
+  {
+    "slug": "bat",
+    "name": "Bat",
+    "image": "/animal-pokemon/media-generation-bat-0-347f1273-9c55-4761-a617-6b11f19b82fc.webp"
+  },
+  {
+    "slug": "leopard",
+    "name": "Leopard",
+    "image": "/animal-pokemon/media-generation-leopard-0-e6e09800-be6f-4e8b-8d76-7a8f49ecd5fb.webp"
+  },
+  {
+    "slug": "cheetah",
+    "name": "Cheetah",
+    "image": "/animal-pokemon/media-generation-cheetah-0-6f9c5606-21ff-4cec-9e45-4dd42746d1a2.webp"
+  },
+  {
+    "slug": "jaguar",
+    "name": "Jaguar",
+    "image": "/animal-pokemon/media-generation-jaguar-0-d37d1d9a-baca-475b-bb8a-c94e3032245d.webp"
+  },
+  {
+    "slug": "panther",
+    "name": "Panther",
+    "image": "/animal-pokemon/media-generation-panther-0-277a8d55-1387-42c6-8127-ec5dc99d3ffc.webp"
+  },
+  {
+    "slug": "gorilla",
+    "name": "Gorilla",
+    "image": "/animal-pokemon/media-generation-gorilla-0-2ac482ee-6567-4b99-9c0b-738b8765474c.webp"
+  },
+  {
+    "slug": "chimpanzee",
+    "name": "Chimpanzee",
+    "image": "/animal-pokemon/media-generation-chimpanzee-0-16153f5c-d6c3-4f64-95f8-b56c1f26331c.webp"
+  },
+  {
+    "slug": "orangutan",
+    "name": "Orangutan",
+    "image": "/animal-pokemon/media-generation-orangutan-0-7d4efd51-2081-48ea-ad47-271cf56d132f.webp"
+  },
+  {
+    "slug": "lemur",
+    "name": "Lemur",
+    "image": "/animal-pokemon/media-generation-lemur-0-ff39fca4-edef-4488-a96c-1e66fe396bf0.webp"
+  },
+  {
+    "slug": "meerkat",
+    "name": "Meerkat",
+    "image": "/animal-pokemon/media-generation-meerkat-0-e48f3e01-f50c-44f4-8516-e0c428d08478.webp"
+  },
+  {
+    "slug": "wombat",
+    "name": "Wombat",
+    "image": "/animal-pokemon/media-generation-wombat-0-12ff0391-3528-47af-b87a-1819d4e262ad.webp"
+  },
+  {
+    "slug": "platypus",
+    "name": "Platypus",
+    "image": "/animal-pokemon/media-generation-platypus-0-2cf992f7-2c8c-433a-a22b-d6ef9e76ed14.webp"
+  },
+  {
+    "slug": "echidna",
+    "name": "Echidna",
+    "image": "/animal-pokemon/media-generation-echidna-0-b33f3e9d-8b6b-437a-aee9-2fb8d6898489.webp"
+  },
+  {
+    "slug": "reindeer",
+    "name": "Reindeer",
+    "image": "/animal-pokemon/media-generation-reindeer-0-2e05101f-2024-43bb-848e-c4524dacabc3.webp"
+  },
+  {
+    "slug": "moose",
+    "name": "Moose",
+    "image": "/animal-pokemon/media-generation-moose-0-eb9228d3-9121-4e5b-bbab-ccd52266550c.webp"
+  },
+  {
+    "slug": "bison",
+    "name": "Bison",
+    "image": "/animal-pokemon/media-generation-bison-0-0362e5f4-3aa9-4047-8ad8-bfefdd7821c4.webp"
+  },
+  {
+    "slug": "buffalo",
+    "name": "Buffalo",
+    "image": "/animal-pokemon/media-generation-buffalo-0-30362584-48e0-4262-8723-5f7c3ff5c717.webp"
+  },
+  {
+    "slug": "yak",
+    "name": "Yak",
+    "image": "/animal-pokemon/media-generation-yak-0-3facc60c-2149-4aab-80db-45bdbfb35c53.webp"
+  },
+  {
+    "slug": "gazelle",
+    "name": "Gazelle",
+    "image": "/animal-pokemon/media-generation-gazelle-0-a7342f5b-48cc-4c21-95ef-d5f31e20c74a.webp"
+  },
+  {
+    "slug": "rhinoceros",
+    "name": "Rhinoceros",
+    "image": "/animal-pokemon/media-generation-rhinoceros-0-159fc48d-eb14-4589-8ac8-3b7d3cdfe281.webp"
+  }
+]

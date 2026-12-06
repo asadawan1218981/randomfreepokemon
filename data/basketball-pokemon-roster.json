@@ -1,0 +1,2810 @@
+[
+  {
+    "slug": "michael-jordan",
+    "name": "Michael Jordan",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-michael-jordan-0-bdd50595-1833-47f1-8148-cf1e760cd7f8.webp",
+    "generic": false
+  },
+  {
+    "slug": "magic-johnson",
+    "name": "Magic Johnson",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-magic-johnson-0-9f6da8f9-4bcc-4554-9911-1a8d0f7ec233.webp",
+    "generic": false
+  },
+  {
+    "slug": "larry-bird",
+    "name": "Larry Bird",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-larry-bird-0-a7a8882c-1ebb-4f92-b8f8-8a2c7e056e71.webp",
+    "generic": false
+  },
+  {
+    "slug": "lebron-james",
+    "name": "LeBron James",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-lebron-james-0-aef60c5c-1065-45b3-83ec-7395a088f7cd.webp",
+    "generic": false
+  },
+  {
+    "slug": "kobe-bryant",
+    "name": "Kobe Bryant",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-kobe-bryant-0-0e998d83-d68f-493d-8fd7-fa6d06bb8ca5.webp",
+    "generic": false
+  },
+  {
+    "slug": "kevin-durant",
+    "name": "Kevin Durant",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-kevin-durant-0-5b57f56e-36b5-4689-939e-2aa4fef3b54f.webp",
+    "generic": false
+  },
+  {
+    "slug": "stephen-curry",
+    "name": "Stephen Curry",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-stephen-curry-0-7b4c2dbd-b777-4503-a6a9-5e26096ba38b.webp",
+    "generic": false
+  },
+  {
+    "slug": "carmelo-anthony",
+    "name": "Carmelo Anthony",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-carmelo-anthony-0-95112585-299b-46f4-b675-8d314f54eabf.webp",
+    "generic": false
+  },
+  {
+    "slug": "dwyane-wade",
+    "name": "Dwyane Wade",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-dwyane-wade-0-8dd5adf2-665a-4469-be05-d7304bb2fe16.webp",
+    "generic": false
+  },
+  {
+    "slug": "chris-paul",
+    "name": "Chris Paul",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-chris-paul-0-78d1d0b0-ee1f-45f6-8798-5547a97db7a2.webp",
+    "generic": false
+  },
+  {
+    "slug": "kevin-garnett",
+    "name": "Kevin Garnett",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-kevin-garnett-0-62c192d2-e664-47bd-b18c-989fd683657a.webp",
+    "generic": false
+  },
+  {
+    "slug": "tim-duncan",
+    "name": "Tim Duncan",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-tim-duncan-0-5ff086e9-33d8-4ba2-89a4-7ac8b11ba982.webp",
+    "generic": false
+  },
+  {
+    "slug": "shaquille-oneal",
+    "name": "Shaquille O'Neal",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-shaquille-oneal-0-06b5422c-46f9-40b8-b7d8-76e9a9cead0c.webp",
+    "generic": false
+  },
+  {
+    "slug": "charles-barkley",
+    "name": "Charles Barkley",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-charles-barkley-0-80e6fbb8-2fef-4923-93f0-5fcccd944286.webp",
+    "generic": false
+  },
+  {
+    "slug": "scottie-pippen",
+    "name": "Scottie Pippen",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-scottie-pippen-0-c694e682-4e9a-4f41-8805-3c99aeafb4bb.webp",
+    "generic": false
+  },
+  {
+    "slug": "karl-malone",
+    "name": "Karl Malone",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-karl-malone-0-cc0a449c-4465-4433-b087-1d1aff1e1929.webp",
+    "generic": false
+  },
+  {
+    "slug": "john-stockton",
+    "name": "John Stockton",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-john-stockton-0-8eeba536-014d-47ec-89e8-cbefb6329e5e.webp",
+    "generic": false
+  },
+  {
+    "slug": "david-robinson",
+    "name": "David Robinson",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-david-robinson-0-47875bc9-39e3-4594-a995-5c44922b0edc.webp",
+    "generic": true
+  },
+  {
+    "slug": "patrick-ewing",
+    "name": "Patrick Ewing",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-patrick-ewing-0-50fbd867-e837-4e27-9f89-e2c34c08dd13.webp",
+    "generic": false
+  },
+  {
+    "slug": "clyde-drexler",
+    "name": "Clyde Drexler",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-clyde-drexler-0-4fdca39a-4ec2-4ef3-9c4d-28cf8d02367c.webp",
+    "generic": false
+  },
+  {
+    "slug": "hakeem-olajuwon",
+    "name": "Hakeem Olajuwon",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-hakeem-olajuwon-0-69eaabdf-f000-4e67-b1f2-89ba9968ebc0.webp",
+    "generic": false
+  },
+  {
+    "slug": "allen-iverson",
+    "name": "Allen Iverson",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-allen-iverson-0-334211f1-bdff-4ad7-b260-868d744905d0.webp",
+    "generic": false
+  },
+  {
+    "slug": "jason-kidd",
+    "name": "Jason Kidd",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-jason-kidd-0-00669b00-27dc-4559-86b2-bcaa48e17862.webp",
+    "generic": false
+  },
+  {
+    "slug": "vince-carter",
+    "name": "Vince Carter",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-vince-carter-0-10e0d8e3-ce09-4e6d-8746-19d5e063131c.webp",
+    "generic": false
+  },
+  {
+    "slug": "ray-allen",
+    "name": "Ray Allen",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-ray-allen-0-7f2be98e-711a-4a5a-b9bd-fcffe5565ff9.webp",
+    "generic": true
+  },
+  {
+    "slug": "reggie-miller",
+    "name": "Reggie Miller",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-reggie-miller-0-7eae15e7-3296-4017-a11e-7c4f539d8cd6.webp",
+    "generic": false
+  },
+  {
+    "slug": "gary-payton",
+    "name": "Gary Payton",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-gary-payton-0-6f7356b1-264d-4256-9210-833632006d37.webp",
+    "generic": false
+  },
+  {
+    "slug": "chris-mullin",
+    "name": "Chris Mullin",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-chris-mullin-0-6d7b06e4-5175-4769-b58f-0ea481d371e5.webp",
+    "generic": true
+  },
+  {
+    "slug": "bill-russell",
+    "name": "Bill Russell",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-bill-russell-0-15692c3d-4598-468c-82ed-524ee0b5003e.webp",
+    "generic": false
+  },
+  {
+    "slug": "oscar-robertson",
+    "name": "Oscar Robertson",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-oscar-robertson-0-34a33549-3307-4145-8b78-45f93528232a.webp",
+    "generic": false
+  },
+  {
+    "slug": "jerry-west",
+    "name": "Jerry West",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-jerry-west-0-572fbaa2-af0b-421c-b052-819489316667.webp",
+    "generic": false
+  },
+  {
+    "slug": "anthony-davis",
+    "name": "Anthony Davis",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-anthony-davis-0-38f94696-89bb-4786-9aed-8dad563ebdcc.webp",
+    "generic": false
+  },
+  {
+    "slug": "kyrie-irving",
+    "name": "Kyrie Irving",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-kyrie-irving-0-05c124c6-32c5-40eb-96e1-b853620f2c51.webp",
+    "generic": false
+  },
+  {
+    "slug": "james-harden",
+    "name": "James Harden",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-james-harden-0-6856eace-6260-477e-8ffb-6899b0c5f653.webp",
+    "generic": false
+  },
+  {
+    "slug": "russell-westbrook",
+    "name": "Russell Westbrook",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-russell-westbrook-0-02d8f1e7-a0f1-4bf7-b793-9043f67e7f01.webp",
+    "generic": false
+  },
+  {
+    "slug": "paul-george",
+    "name": "Paul George",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-paul-george-0-43b3f64c-d4bd-4c43-bf1e-1c1a6403c2e3.webp",
+    "generic": false
+  },
+  {
+    "slug": "jimmy-butler",
+    "name": "Jimmy Butler",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jimmy-butler-0-9da4d910-203a-4162-9e58-e6e46da41851.webp",
+    "generic": false
+  },
+  {
+    "slug": "kawhi-leonard",
+    "name": "Kawhi Leonard",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-kawhi-leonard-0-56f7c43b-c4e0-40d8-9ee6-44a1c2535c41.webp",
+    "generic": false
+  },
+  {
+    "slug": "damian-lillard",
+    "name": "Damian Lillard",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-damian-lillard-0-9c8000a5-4a53-4452-abca-41ef50d243c3.webp",
+    "generic": false
+  },
+  {
+    "slug": "jayson-tatum",
+    "name": "Jayson Tatum",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jayson-tatum-0-1b3c7f2f-37b3-43da-ba23-4908e3afdfdc.webp",
+    "generic": false
+  },
+  {
+    "slug": "devin-booker",
+    "name": "Devin Booker",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-devin-booker-0-356a368d-515a-4c86-a903-cf7d2fa0f27b.webp",
+    "generic": false
+  },
+  {
+    "slug": "bam-adebayo",
+    "name": "Bam Adebayo",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-bam-adebayo-0-10495dc9-3627-40d2-969d-a1265cd1e7bd.webp",
+    "generic": false
+  },
+  {
+    "slug": "jrue-holiday",
+    "name": "Jrue Holiday",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jrue-holiday-0-d262ce56-1b93-4dd4-8f12-d2d101e1a30c.webp",
+    "generic": false
+  },
+  {
+    "slug": "tyrese-haliburton",
+    "name": "Tyrese Haliburton",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-tyrese-haliburton-0-2d5f0435-6ae4-4f58-b866-0291be435771.webp",
+    "generic": false
+  },
+  {
+    "slug": "anthony-edwards",
+    "name": "Anthony Edwards",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-anthony-edwards-0-db352516-7571-4b3f-b88e-f121d7c10c32.webp",
+    "generic": false
+  },
+  {
+    "slug": "joel-embiid",
+    "name": "Joel Embiid",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-joel-embiid-0-e456a40b-9707-4bca-8c24-45086f68c34a.webp",
+    "generic": false
+  },
+  {
+    "slug": "khris-middleton",
+    "name": "Khris Middleton",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-khris-middleton-0-c12f3416-1742-4e3c-8ed8-1a44a235f4de.webp",
+    "generic": false
+  },
+  {
+    "slug": "demar-derozan",
+    "name": "DeMar DeRozan",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-demar-derozan-0-1b2a611f-8b0e-4cc3-9994-76fe0d8a9443.webp",
+    "generic": true
+  },
+  {
+    "slug": "andre-iguodala",
+    "name": "Andre Iguodala",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-andre-iguodala-0-fd37d394-2a0e-4fbd-a753-a598375fbec6.webp",
+    "generic": false
+  },
+  {
+    "slug": "kevin-love",
+    "name": "Kevin Love",
+    "team": "USA",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-kevin-love-0-805263d7-c1cf-46c6-9a04-cca2468545d2.webp",
+    "generic": false
+  },
+  {
+    "slug": "kareem-abdul-jabbar",
+    "name": "Kareem Abdul-Jabbar",
+    "team": "Los Angeles Lakers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-kareem-abdul-jabbar-0-084323b3-1004-4c0d-b05d-c45f4b64721c.webp",
+    "generic": false
+  },
+  {
+    "slug": "wilt-chamberlain",
+    "name": "Wilt Chamberlain",
+    "team": "Philadelphia 76ers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-wilt-chamberlain-0-c430fd87-12cb-4a6b-a75b-6384312266d6.webp",
+    "generic": false
+  },
+  {
+    "slug": "elgin-baylor",
+    "name": "Elgin Baylor",
+    "team": "Los Angeles Lakers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-elgin-baylor-0-f45a29ee-6c33-4e4c-a7cb-4f211a9990b3.webp",
+    "generic": false
+  },
+  {
+    "slug": "bob-cousy",
+    "name": "Bob Cousy",
+    "team": "Boston Celtics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-bob-cousy-0-feb79752-b5a5-4aac-90f9-c65cb874349d.webp",
+    "generic": false
+  },
+  {
+    "slug": "bob-pettit",
+    "name": "Bob Pettit",
+    "team": "St. Louis Hawks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-bob-pettit-0-cd02cbd5-2ced-42b1-8cac-892d82da6c83.webp",
+    "generic": false
+  },
+  {
+    "slug": "george-mikan",
+    "name": "George Mikan",
+    "team": "Minneapolis Lakers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-george-mikan-0-99a38886-b0a0-4641-95ca-34b6336d183a.webp",
+    "generic": true
+  },
+  {
+    "slug": "rick-barry",
+    "name": "Rick Barry",
+    "team": "Golden State Warriors",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-rick-barry-0-ac1a5384-47cc-4dd6-a987-87e6bdf6cae5.webp",
+    "generic": false
+  },
+  {
+    "slug": "john-havlicek",
+    "name": "John Havlicek",
+    "team": "Boston Celtics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-john-havlicek-0-b0c8f5b9-de37-4190-97bc-a129d68c5445.webp",
+    "generic": false
+  },
+  {
+    "slug": "dave-cowens",
+    "name": "Dave Cowens",
+    "team": "Boston Celtics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-dave-cowens-0-9007eaa6-a295-42b0-973e-f4e1c914de5d.webp",
+    "generic": false
+  },
+  {
+    "slug": "willis-reed",
+    "name": "Willis Reed",
+    "team": "New York Knicks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-willis-reed-0-390b0b6c-8356-441a-a34f-7d292e6f5c53.webp",
+    "generic": false
+  },
+  {
+    "slug": "walt-frazier",
+    "name": "Walt Frazier",
+    "team": "New York Knicks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-walt-frazier-0-be1c1d88-f632-468e-8105-4d10a7b13a75.webp",
+    "generic": false
+  },
+  {
+    "slug": "earl-monroe",
+    "name": "Earl Monroe",
+    "team": "New York Knicks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-earl-monroe-0-4f56ccf8-5177-4f48-8c83-63459d626db6.webp",
+    "generic": false
+  },
+  {
+    "slug": "nate-thurmond",
+    "name": "Nate Thurmond",
+    "team": "San Francisco Warriors",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-nate-thurmond-0-7b04bafa-f5c7-48df-a2f9-4b98a66f3646.webp",
+    "generic": false
+  },
+  {
+    "slug": "wes-unseld",
+    "name": "Wes Unseld",
+    "team": "Washington Bullets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-wes-unseld-0-fc16ae65-caec-4532-9f36-14a972ac6a61.webp",
+    "generic": false
+  },
+  {
+    "slug": "elvin-hayes",
+    "name": "Elvin Hayes",
+    "team": "Washington Bullets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-elvin-hayes-0-b9ad13e1-8a50-4065-aaae-47302f8335de.webp",
+    "generic": false
+  },
+  {
+    "slug": "artis-gilmore",
+    "name": "Artis Gilmore",
+    "team": "Chicago Bulls",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-artis-gilmore-0-6b0752d5-20be-4170-b03f-7f0e4eb4ee5c.webp",
+    "generic": false
+  },
+  {
+    "slug": "moses-malone",
+    "name": "Moses Malone",
+    "team": "Houston Rockets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-moses-malone-0-f8d498e4-8306-4dcf-86c5-e195f608ab1a.webp",
+    "generic": false
+  },
+  {
+    "slug": "julius-erving",
+    "name": "Julius Erving",
+    "team": "Philadelphia 76ers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-julius-erving-0-cf105688-4ef0-4f2a-97e6-dae70a9e1f5f.webp",
+    "generic": false
+  },
+  {
+    "slug": "george-gervin",
+    "name": "George Gervin",
+    "team": "San Antonio Spurs",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-george-gervin-0-a68975fa-0461-4988-8648-6e0844b77e12.webp",
+    "generic": true
+  },
+  {
+    "slug": "adrian-dantley",
+    "name": "Adrian Dantley",
+    "team": "Utah Jazz",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-adrian-dantley-0-f1c83177-5a82-4274-9524-2281599e6d02.webp",
+    "generic": false
+  },
+  {
+    "slug": "alex-english",
+    "name": "Alex English",
+    "team": "Denver Nuggets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-alex-english-0-36bec765-3383-40bc-8211-5579ae56dd23.webp",
+    "generic": false
+  },
+  {
+    "slug": "dominique-wilkins",
+    "name": "Dominique Wilkins",
+    "team": "Atlanta Hawks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-dominique-wilkins-0-26ec3812-29a4-42fb-bc1c-1be7c959637d.webp",
+    "generic": false
+  },
+  {
+    "slug": "bernard-king",
+    "name": "Bernard King",
+    "team": "New York Knicks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-bernard-king-0-300b6fcc-77d9-4259-8eb2-ec5fe7665299.webp",
+    "generic": true
+  },
+  {
+    "slug": "isiah-thomas",
+    "name": "Isiah Thomas",
+    "team": "Detroit Pistons",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-isiah-thomas-0-80a1282d-d42f-4d02-b230-fb80c20a39c7.webp",
+    "generic": false
+  },
+  {
+    "slug": "joe-dumars",
+    "name": "Joe Dumars",
+    "team": "Detroit Pistons",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-joe-dumars-0-2a16cef7-2d07-4349-b73a-4ba5f1441364.webp",
+    "generic": false
+  },
+  {
+    "slug": "dennis-rodman",
+    "name": "Dennis Rodman",
+    "team": "Chicago Bulls",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-dennis-rodman-0-a4a09476-e723-4625-9732-a524dbbcd801.webp",
+    "generic": false
+  },
+  {
+    "slug": "robert-parish",
+    "name": "Robert Parish",
+    "team": "Boston Celtics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-robert-parish-0-699eac97-2b99-47fd-9ca0-5c5bd3f054ea.webp",
+    "generic": false
+  },
+  {
+    "slug": "kevin-mchale",
+    "name": "Kevin McHale",
+    "team": "Boston Celtics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-kevin-mchale-0-14e9e3eb-5945-4b39-8e2b-8637a25ee91a.webp",
+    "generic": false
+  },
+  {
+    "slug": "james-worthy",
+    "name": "James Worthy",
+    "team": "Los Angeles Lakers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-james-worthy-0-525cd4e1-f979-41cd-819f-bb40e8d5fcdd.webp",
+    "generic": false
+  },
+  {
+    "slug": "byron-scott",
+    "name": "Byron Scott",
+    "team": "Los Angeles Lakers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-byron-scott-0-7d145fc6-7939-4398-b771-6fbe01b4de50.webp",
+    "generic": false
+  },
+  {
+    "slug": "sam-jones",
+    "name": "Sam Jones",
+    "team": "Boston Celtics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-sam-jones-0-fd08dc05-7524-43e0-9107-35e78c77b266.webp",
+    "generic": false
+  },
+  {
+    "slug": "bill-sharman",
+    "name": "Bill Sharman",
+    "team": "Boston Celtics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-bill-sharman-0-9739f05a-3658-428e-a006-5ac2fd18e78b.webp",
+    "generic": false
+  },
+  {
+    "slug": "tom-heinsohn",
+    "name": "Tom Heinsohn",
+    "team": "Boston Celtics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-tom-heinsohn-0-fe91f3ed-a2f5-409f-ad37-6121c035bda9.webp",
+    "generic": false
+  },
+  {
+    "slug": "dave-bing",
+    "name": "Dave Bing",
+    "team": "Detroit Pistons",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-dave-bing-0-c8b78acf-0e30-4dbd-8790-0c7f2f9b63a7.webp",
+    "generic": false
+  },
+  {
+    "slug": "pete-maravich",
+    "name": "Pete Maravich",
+    "team": "New Orleans Jazz",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-pete-maravich-0-2a24221c-fb9e-47e2-b0b3-6329b2754138.webp",
+    "generic": false
+  },
+  {
+    "slug": "calvin-murphy",
+    "name": "Calvin Murphy",
+    "team": "Houston Rockets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-calvin-murphy-0-33745bb4-5b1e-4e38-b127-96d9e459a35e.webp",
+    "generic": false
+  },
+  {
+    "slug": "nate-archibald",
+    "name": "Nate Archibald",
+    "team": "Boston Celtics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-nate-archibald-0-cde81a14-ee8d-4e68-b3c7-b56475cf73c1.webp",
+    "generic": false
+  },
+  {
+    "slug": "bob-lanier",
+    "name": "Bob Lanier",
+    "team": "Detroit Pistons",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-bob-lanier-0-67c7fbdb-cfdf-44e8-a859-fabd0cece905.webp",
+    "generic": true
+  },
+  {
+    "slug": "dan-issel",
+    "name": "Dan Issel",
+    "team": "Denver Nuggets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-dan-issel-0-306e717c-33b7-4049-b181-0c64ad425e97.webp",
+    "generic": false
+  },
+  {
+    "slug": "connie-hawkins",
+    "name": "Connie Hawkins",
+    "team": "Phoenix Suns",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-connie-hawkins-0-2f1e0836-c837-4963-b948-db19ac9ccc25.webp",
+    "generic": false
+  },
+  {
+    "slug": "spencer-haywood",
+    "name": "Spencer Haywood",
+    "team": "Seattle SuperSonics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-spencer-haywood-0-132730ba-550d-4094-9fa6-b7248de8fb64.webp",
+    "generic": false
+  },
+  {
+    "slug": "jack-sikma",
+    "name": "Jack Sikma",
+    "team": "Seattle SuperSonics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-jack-sikma-0-a77fc05b-535b-4ba0-81b7-5e4405d26cf6.webp",
+    "generic": false
+  },
+  {
+    "slug": "sidney-moncrief",
+    "name": "Sidney Moncrief",
+    "team": "Milwaukee Bucks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-sidney-moncrief-0-bf7b6b24-c81c-40f0-afe3-6f0781ece475.webp",
+    "generic": false
+  },
+  {
+    "slug": "mark-aguirre",
+    "name": "Mark Aguirre",
+    "team": "Dallas Mavericks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-mark-aguirre-0-a9859ace-1e83-4b02-aacc-7279ff9d493a.webp",
+    "generic": false
+  },
+  {
+    "slug": "rolando-blackman",
+    "name": "Rolando Blackman",
+    "team": "Dallas Mavericks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-rolando-blackman-0-0606c765-3d9a-4244-a550-5f04b9698127.webp",
+    "generic": false
+  },
+  {
+    "slug": "terry-cummings",
+    "name": "Terry Cummings",
+    "team": "Milwaukee Bucks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-terry-cummings-0-d7a73524-d070-4586-a722-8c7cdb938a8b.webp",
+    "generic": true
+  },
+  {
+    "slug": "larry-nance",
+    "name": "Larry Nance",
+    "team": "Phoenix Suns",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-larry-nance-0-4fc0fa1d-7c1f-4cf8-8d0d-facc84159f90.webp",
+    "generic": false
+  },
+  {
+    "slug": "mark-eaton",
+    "name": "Mark Eaton",
+    "team": "Utah Jazz",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-mark-eaton-0-6e2f5ed5-6707-4799-89cc-f02af38f726c.webp",
+    "generic": true
+  },
+  {
+    "slug": "alonzo-mourning",
+    "name": "Alonzo Mourning",
+    "team": "Miami Heat",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-alonzo-mourning-0-6bb7f3f4-cd24-4b07-8104-caf44aae88a6.webp",
+    "generic": false
+  },
+  {
+    "slug": "chris-webber",
+    "name": "Chris Webber",
+    "team": "Sacramento Kings",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-chris-webber-0-c2ad47b7-fcda-4113-a8e8-af57e45d61f0.webp",
+    "generic": false
+  },
+  {
+    "slug": "grant-hill",
+    "name": "Grant Hill",
+    "team": "Detroit Pistons",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-grant-hill-0-17095a47-689a-4588-9689-1d4fbb385da3.webp",
+    "generic": false
+  },
+  {
+    "slug": "penny-hardaway",
+    "name": "Penny Hardaway",
+    "team": "Orlando Magic",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-penny-hardaway-0-53dfeaf5-a048-4750-943f-92c8cf41d0a2.webp",
+    "generic": false
+  },
+  {
+    "slug": "shawn-kemp",
+    "name": "Shawn Kemp",
+    "team": "Seattle SuperSonics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-shawn-kemp-0-bca5266f-1bdf-450a-be5d-61cdef41bedd.webp",
+    "generic": false
+  },
+  {
+    "slug": "mitch-richmond",
+    "name": "Mitch Richmond",
+    "team": "Sacramento Kings",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-mitch-richmond-0-24d3317d-bc05-4366-939b-cabc41d4884b.webp",
+    "generic": false
+  },
+  {
+    "slug": "tim-hardaway",
+    "name": "Tim Hardaway",
+    "team": "Golden State Warriors",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-tim-hardaway-0-59d22f13-3048-4047-8316-82af87824c18.webp",
+    "generic": false
+  },
+  {
+    "slug": "latrell-sprewell",
+    "name": "Latrell Sprewell",
+    "team": "Golden State Warriors",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-latrell-sprewell-0-b3e1751e-01c8-41ea-a953-612f40a3558e.webp",
+    "generic": false
+  },
+  {
+    "slug": "glen-rice",
+    "name": "Glen Rice",
+    "team": "Miami Heat",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-glen-rice-0-de777f61-138a-4294-b678-2c200f1c1059.webp",
+    "generic": false
+  },
+  {
+    "slug": "steve-smith",
+    "name": "Steve Smith",
+    "team": "Atlanta Hawks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-steve-smith-0-3dc68e43-61ca-4ea5-8161-a208387e3c87.webp",
+    "generic": false
+  },
+  {
+    "slug": "rasheed-wallace",
+    "name": "Rasheed Wallace",
+    "team": "Detroit Pistons",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-rasheed-wallace-0-3af3ae40-42ff-45b0-ba5c-23c61b19a07d.webp",
+    "generic": false
+  },
+  {
+    "slug": "ben-wallace",
+    "name": "Ben Wallace",
+    "team": "Detroit Pistons",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-ben-wallace-0-50479422-2458-484d-b0d1-ee2360b4662f.webp",
+    "generic": true
+  },
+  {
+    "slug": "chauncey-billups",
+    "name": "Chauncey Billups",
+    "team": "Detroit Pistons",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-chauncey-billups-0-f46e27df-e848-4eed-b622-c5869731c283.webp",
+    "generic": false
+  },
+  {
+    "slug": "richard-hamilton",
+    "name": "Richard Hamilton",
+    "team": "Detroit Pistons",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-richard-hamilton-0-2aeb4d81-96d9-4107-899d-96a9091da1ba.webp",
+    "generic": true
+  },
+  {
+    "slug": "tayshaun-prince",
+    "name": "Tayshaun Prince",
+    "team": "Detroit Pistons",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-tayshaun-prince-0-77a8fad6-5d35-4a61-a22c-7321cebdfd3c.webp",
+    "generic": false
+  },
+  {
+    "slug": "jermaine-oneal",
+    "name": "Jermaine O'Neal",
+    "team": "Indiana Pacers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-jermaine-oneal-0-43a17dd0-8c38-460b-81aa-7d3e55c8f2ea.webp",
+    "generic": false
+  },
+  {
+    "slug": "ron-artest",
+    "name": "Ron Artest",
+    "team": "Indiana Pacers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-ron-artest-0-dc36945e-869d-4aa0-8f68-84bd0c1fd3a3.webp",
+    "generic": false
+  },
+  {
+    "slug": "amare-stoudemire",
+    "name": "Amar'e Stoudemire",
+    "team": "Phoenix Suns",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-amare-stoudemire-0-9fa0b54b-9908-4ad7-aba1-e4b943fa0433.webp",
+    "generic": false
+  },
+  {
+    "slug": "shawn-marion",
+    "name": "Shawn Marion",
+    "team": "Phoenix Suns",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-shawn-marion-0-eefaf30b-bc4a-43df-a739-a96b9decad84.webp",
+    "generic": false
+  },
+  {
+    "slug": "baron-davis",
+    "name": "Baron Davis",
+    "team": "Golden State Warriors",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-baron-davis-0-5d47e7fb-9aa5-4117-aebb-48819d629653.webp",
+    "generic": false
+  },
+  {
+    "slug": "elton-brand",
+    "name": "Elton Brand",
+    "team": "Los Angeles Clippers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-elton-brand-0-3d458b59-3a18-4024-bd42-65bcc345016d.webp",
+    "generic": false
+  },
+  {
+    "slug": "zach-randolph",
+    "name": "Zach Randolph",
+    "team": "Memphis Grizzlies",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-zach-randolph-0-bcab079a-42ee-4437-aecd-d228c85b2ae9.webp",
+    "generic": false
+  },
+  {
+    "slug": "lamar-odom",
+    "name": "Lamar Odom",
+    "team": "Los Angeles Lakers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-lamar-odom-0-f4a0a32d-5753-4abd-b209-4470bbd93711.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrew-bynum",
+    "name": "Andrew Bynum",
+    "team": "Los Angeles Lakers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-andrew-bynum-0-7d509e2c-c59c-4332-a109-6952ffa491a3.webp",
+    "generic": false
+  },
+  {
+    "slug": "dwight-howard",
+    "name": "Dwight Howard",
+    "team": "Orlando Magic",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-dwight-howard-0-0b6571ba-ec8b-48ff-838a-744111a5b06d.webp",
+    "generic": false
+  },
+  {
+    "slug": "deron-williams",
+    "name": "Deron Williams",
+    "team": "Utah Jazz",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-deron-williams-0-79d5bf2d-0704-4355-9051-812c890b359b.webp",
+    "generic": false
+  },
+  {
+    "slug": "carlos-boozer",
+    "name": "Carlos Boozer",
+    "team": "Utah Jazz",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-carlos-boozer-0-446380e2-111f-4fce-86dc-1ae26726902b.webp",
+    "generic": false
+  },
+  {
+    "slug": "tyson-chandler",
+    "name": "Tyson Chandler",
+    "team": "Dallas Mavericks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-tyson-chandler-0-bb7bb874-d56a-47aa-9fea-1ed39ff8da49.webp",
+    "generic": false
+  },
+  {
+    "slug": "david-west",
+    "name": "David West",
+    "team": "New Orleans Hornets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-david-west-0-4ddf0621-d005-466f-9e6d-0d884b950bd4.webp",
+    "generic": false
+  },
+  {
+    "slug": "chris-bosh",
+    "name": "Chris Bosh",
+    "team": "Miami Heat",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-chris-bosh-0-d387e3fa-f34a-4a1c-a718-7a3b8d73e160.webp",
+    "generic": false
+  },
+  {
+    "slug": "lamarcus-aldridge",
+    "name": "LaMarcus Aldridge",
+    "team": "Portland Trail Blazers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-lamarcus-aldridge-0-9e5366bf-e2b1-4500-98cd-8ff55b534b57.webp",
+    "generic": false
+  },
+  {
+    "slug": "blake-griffin",
+    "name": "Blake Griffin",
+    "team": "Los Angeles Clippers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-blake-griffin-0-3c0fe454-479a-4a11-9361-ba22b57c9cbd.webp",
+    "generic": false
+  },
+  {
+    "slug": "paul-pierce",
+    "name": "Paul Pierce",
+    "team": "Boston Celtics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-paul-pierce-0-3e329d8d-c4ea-48e9-a8a5-4e5e5f2378c9.webp",
+    "generic": false
+  },
+  {
+    "slug": "antoine-walker",
+    "name": "Antoine Walker",
+    "team": "Boston Celtics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-antoine-walker-0-b823814a-94f4-4a48-b7c5-6b62360fc2b4.webp",
+    "generic": true
+  },
+  {
+    "slug": "jamal-mashburn",
+    "name": "Jamal Mashburn",
+    "team": "Dallas Mavericks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-jamal-mashburn-0-751d9da8-71c9-4a77-ac26-9389454b5327.webp",
+    "generic": false
+  },
+  {
+    "slug": "allan-houston",
+    "name": "Allan Houston",
+    "team": "New York Knicks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-allan-houston-0-55baf231-db28-424e-9ee4-4004967b03c3.webp",
+    "generic": false
+  },
+  {
+    "slug": "stephon-marbury",
+    "name": "Stephon Marbury",
+    "team": "New York Knicks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-stephon-marbury-0-8aff9872-b5bc-463f-a854-b4b8c22ae7ee.webp",
+    "generic": false
+  },
+  {
+    "slug": "steve-francis",
+    "name": "Steve Francis",
+    "team": "Houston Rockets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-steve-francis-0-8e543734-a384-4855-928e-bb8ae71810d2.webp",
+    "generic": true
+  },
+  {
+    "slug": "cuttino-mobley",
+    "name": "Cuttino Mobley",
+    "team": "Houston Rockets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-cuttino-mobley-0-5422948c-6a3e-4e83-bc07-42f1e8e4db7b.webp",
+    "generic": false
+  },
+  {
+    "slug": "michael-finley",
+    "name": "Michael Finley",
+    "team": "Dallas Mavericks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-michael-finley-0-217d11fe-f0dd-4fe2-80cb-129179180fa3.webp",
+    "generic": true
+  },
+  {
+    "slug": "jason-terry",
+    "name": "Jason Terry",
+    "team": "Dallas Mavericks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-jason-terry-0-cfd5a24e-ba8a-4a24-a336-4c5b46e35fc1.webp",
+    "generic": false
+  },
+  {
+    "slug": "josh-howard",
+    "name": "Josh Howard",
+    "team": "Dallas Mavericks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-josh-howard-0-3e335722-0fed-4987-a148-8c37acd3de94.webp",
+    "generic": false
+  },
+  {
+    "slug": "jerry-stackhouse",
+    "name": "Jerry Stackhouse",
+    "team": "Detroit Pistons",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-jerry-stackhouse-0-8b40b49f-9492-4509-977f-6a225a23bb94.webp",
+    "generic": false
+  },
+  {
+    "slug": "shareef-abdur-rahim",
+    "name": "Shareef Abdur-Rahim",
+    "team": "Vancouver Grizzlies",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-shareef-abdur-rahim-0-aae0c77d-ec30-47a2-b1cd-fd7c97deafc2.webp",
+    "generic": false
+  },
+  {
+    "slug": "kenyon-martin",
+    "name": "Kenyon Martin",
+    "team": "New Jersey Nets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-kenyon-martin-0-16467b15-cd8d-4ad5-b90c-a450621f883e.webp",
+    "generic": true
+  },
+  {
+    "slug": "antonio-mcdyess",
+    "name": "Antonio McDyess",
+    "team": "Denver Nuggets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-antonio-mcdyess-0-31b99d54-9dc1-40d2-b21f-1f4a024a4be8.webp",
+    "generic": false
+  },
+  {
+    "slug": "keith-van-horn",
+    "name": "Keith Van Horn",
+    "team": "New Jersey Nets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-keith-van-horn-0-6a001e20-c1a9-4298-a613-798b3aa0108a.webp",
+    "generic": false
+  },
+  {
+    "slug": "rashard-lewis",
+    "name": "Rashard Lewis",
+    "team": "Seattle SuperSonics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-rashard-lewis-0-1c33f4e0-c1a7-46f5-b21b-c1dee6ffab7b.webp",
+    "generic": false
+  },
+  {
+    "slug": "antawn-jamison",
+    "name": "Antawn Jamison",
+    "team": "Golden State Warriors",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-antawn-jamison-0-3ab934f3-2a18-4ab9-8f6a-507e23ba0b2a.webp",
+    "generic": false
+  },
+  {
+    "slug": "jason-richardson",
+    "name": "Jason Richardson",
+    "team": "Golden State Warriors",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-jason-richardson-0-15a57938-195f-4a10-98a1-47804b6617d7.webp",
+    "generic": false
+  },
+  {
+    "slug": "gilbert-arenas",
+    "name": "Gilbert Arenas",
+    "team": "Washington Wizards",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-gilbert-arenas-0-fe645f62-6e96-482a-b4b4-3b8a5721a4ff.webp",
+    "generic": false
+  },
+  {
+    "slug": "larry-hughes",
+    "name": "Larry Hughes",
+    "team": "Washington Wizards",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-larry-hughes-0-c5281f30-de18-41f9-ac7e-53a08559caa0.webp",
+    "generic": false
+  },
+  {
+    "slug": "nikola-jokic",
+    "name": "Nikola Jokić",
+    "team": "Denver Nuggets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-nikola-jokic-0-c7750ed7-fc89-4b27-9df0-4d72b78ebc51.webp",
+    "generic": false
+  },
+  {
+    "slug": "luka-doncic",
+    "name": "Luka Dončić",
+    "team": "Dallas Mavericks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-luka-doncic-0-d87c6909-8424-499b-909e-c85464b01d43.webp",
+    "generic": false
+  },
+  {
+    "slug": "giannis-antetokounmpo",
+    "name": "Giannis Antetokounmpo",
+    "team": "Milwaukee Bucks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-giannis-antetokounmpo-0-9c311014-f47c-48a5-a54f-7e4b0fd81cbe.webp",
+    "generic": true
+  },
+  {
+    "slug": "shai-gilgeous-alexander",
+    "name": "Shai Gilgeous-Alexander",
+    "team": "Oklahoma City Thunder",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-shai-gilgeous-alexander-0-a34fed3f-1acb-4fa7-9196-bc81fe940b15.webp",
+    "generic": false
+  },
+  {
+    "slug": "victor-wembanyama",
+    "name": "Victor Wembanyama",
+    "team": "San Antonio Spurs",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-victor-wembanyama-0-cb271888-643d-4aab-9ef8-5bfbd829e979.webp",
+    "generic": false
+  },
+  {
+    "slug": "jalen-brunson",
+    "name": "Jalen Brunson",
+    "team": "New York Knicks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jalen-brunson-0-3aeede34-a06e-48c8-8dec-8eae7b668e3f.webp",
+    "generic": false
+  },
+  {
+    "slug": "donovan-mitchell",
+    "name": "Donovan Mitchell",
+    "team": "Cleveland Cavaliers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-donovan-mitchell-0-90a2104a-91f1-4e80-b8c1-1e1ac6fbcf1e.webp",
+    "generic": false
+  },
+  {
+    "slug": "trae-young",
+    "name": "Trae Young",
+    "team": "Atlanta Hawks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-trae-young-0-994b3259-726e-4cd5-8222-b6108b5dfedb.webp",
+    "generic": false
+  },
+  {
+    "slug": "ja-morant",
+    "name": "Ja Morant",
+    "team": "Memphis Grizzlies",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-ja-morant-0-a37bd933-0099-4de7-96ec-e92c1c142388.webp",
+    "generic": false
+  },
+  {
+    "slug": "zion-williamson",
+    "name": "Zion Williamson",
+    "team": "New Orleans Pelicans",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-zion-williamson-0-bee91ee1-119f-4bcd-b72a-054e6751155c.webp",
+    "generic": false
+  },
+  {
+    "slug": "brandon-ingram",
+    "name": "Brandon Ingram",
+    "team": "New Orleans Pelicans",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-brandon-ingram-0-8664c32b-68f8-4d23-b4a9-8efb89cd2363.webp",
+    "generic": false
+  },
+  {
+    "slug": "deaaron-fox",
+    "name": "De'Aaron Fox",
+    "team": "Sacramento Kings",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-deaaron-fox-0-f463dffb-29ed-4538-9d30-cda2408cd178.webp",
+    "generic": false
+  },
+  {
+    "slug": "domantas-sabonis",
+    "name": "Domantas Sabonis",
+    "team": "Sacramento Kings",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-domantas-sabonis-0-995b2f98-c01a-4ccb-b34b-86dc3b5811fc.webp",
+    "generic": false
+  },
+  {
+    "slug": "bradley-beal",
+    "name": "Bradley Beal",
+    "team": "Washington Wizards",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-bradley-beal-0-69ea4a88-36a2-4f99-a2d0-c284415f5c50.webp",
+    "generic": false
+  },
+  {
+    "slug": "zach-lavine",
+    "name": "Zach LaVine",
+    "team": "Chicago Bulls",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-zach-lavine-0-bc4a29ab-83ff-4b82-89cb-1d3c9cb4054c.webp",
+    "generic": false
+  },
+  {
+    "slug": "fred-vanvleet",
+    "name": "Fred VanVleet",
+    "team": "Toronto Raptors",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-fred-vanvleet-0-c4d47f92-31b7-4a7b-9c3b-bea5c04f9302.webp",
+    "generic": false
+  },
+  {
+    "slug": "pascal-siakam",
+    "name": "Pascal Siakam",
+    "team": "Indiana Pacers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-pascal-siakam-0-9e237ed3-fe59-4684-aa34-dae52f507ebf.webp",
+    "generic": false
+  },
+  {
+    "slug": "jaylen-brown",
+    "name": "Jaylen Brown",
+    "team": "Boston Celtics",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jaylen-brown-0-1189e55c-d881-4693-93d2-759ab15e8a07.webp",
+    "generic": false
+  },
+  {
+    "slug": "kristaps-porzingis",
+    "name": "Kristaps Porziņģis",
+    "team": "Boston Celtics",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-kristaps-porzingis-0-9d7673c4-4821-4c43-b52d-3f0395f867a5.webp",
+    "generic": false
+  },
+  {
+    "slug": "al-horford",
+    "name": "Al Horford",
+    "team": "Boston Celtics",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-al-horford-0-8076094a-3323-434c-a24e-46538aa4e300.webp",
+    "generic": false
+  },
+  {
+    "slug": "klay-thompson",
+    "name": "Klay Thompson",
+    "team": "Dallas Mavericks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-klay-thompson-0-56022c78-9a21-4c5e-bb1b-5f65be465ec2.webp",
+    "generic": false
+  },
+  {
+    "slug": "draymond-green",
+    "name": "Draymond Green",
+    "team": "Golden State Warriors",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-draymond-green-0-ebe1d2fd-4d8f-4f51-92f6-329043385aba.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrew-wiggins",
+    "name": "Andrew Wiggins",
+    "team": "Golden State Warriors",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-andrew-wiggins-0-ed72e036-ecc8-431b-9c1d-09dbe3bc0e8a.webp",
+    "generic": false
+  },
+  {
+    "slug": "jordan-poole",
+    "name": "Jordan Poole",
+    "team": "Golden State Warriors",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jordan-poole-0-9b4237e3-6483-4793-85df-09dd41c52517.webp",
+    "generic": false
+  },
+  {
+    "slug": "tyrese-maxey",
+    "name": "Tyrese Maxey",
+    "team": "Philadelphia 76ers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-tyrese-maxey-0-b4db6110-0c88-4eff-8524-9a0e9ff4b6de.webp",
+    "generic": false
+  },
+  {
+    "slug": "tobias-harris",
+    "name": "Tobias Harris",
+    "team": "Detroit Pistons",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-tobias-harris-0-311734dd-2603-49f6-a8b6-abf9f7abbb89.webp",
+    "generic": false
+  },
+  {
+    "slug": "ben-simmons",
+    "name": "Ben Simmons",
+    "team": "Los Angeles Clippers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-ben-simmons-0-804e5b00-77b3-44b8-8606-b735e1bbf4b4.webp",
+    "generic": false
+  },
+  {
+    "slug": "jamal-murray",
+    "name": "Jamal Murray",
+    "team": "Denver Nuggets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jamal-murray-0-9fbca318-76ea-45c0-8f4b-70eba54da36a.webp",
+    "generic": false
+  },
+  {
+    "slug": "aaron-gordon",
+    "name": "Aaron Gordon",
+    "team": "Denver Nuggets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-aaron-gordon-0-2d2470cb-5a7c-4ea7-bf8a-a3a0db1ae64e.webp",
+    "generic": false
+  },
+  {
+    "slug": "michael-porter-jr",
+    "name": "Michael Porter Jr.",
+    "team": "Denver Nuggets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-michael-porter-jr-0-0498dc3f-74bb-4ab1-91ce-6df1c057d792.webp",
+    "generic": false
+  },
+  {
+    "slug": "rudy-gobert",
+    "name": "Rudy Gobert",
+    "team": "Minnesota Timberwolves",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-rudy-gobert-0-67de8574-9cc2-4c9b-a78d-4e211a46ff00.webp",
+    "generic": false
+  },
+  {
+    "slug": "karl-anthony-towns",
+    "name": "Karl-Anthony Towns",
+    "team": "New York Knicks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-karl-anthony-towns-0-f6f22cac-3f87-4b4d-a211-6ef03ac264df.webp",
+    "generic": false
+  },
+  {
+    "slug": "jaden-mcdaniels",
+    "name": "Jaden McDaniels",
+    "team": "Minnesota Timberwolves",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jaden-mcdaniels-0-0f80d7f4-72e6-48ea-b65a-7f86fd458114.webp",
+    "generic": false
+  },
+  {
+    "slug": "julius-randle",
+    "name": "Julius Randle",
+    "team": "New York Knicks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-julius-randle-0-018689cb-0d32-4cad-b4f9-9faf069c3637.webp",
+    "generic": false
+  },
+  {
+    "slug": "naz-reid",
+    "name": "Naz Reid",
+    "team": "Minnesota Timberwolves",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-naz-reid-0-7089daaa-f92b-4aa7-b106-c25776c212e7.webp",
+    "generic": false
+  },
+  {
+    "slug": "chet-holmgren",
+    "name": "Chet Holmgren",
+    "team": "Oklahoma City Thunder",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-chet-holmgren-0-eafa2f4a-0e14-4e0c-b52a-4ba74288c202.webp",
+    "generic": false
+  },
+  {
+    "slug": "jalen-williams",
+    "name": "Jalen Williams",
+    "team": "Oklahoma City Thunder",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jalen-williams-0-6e5e6bba-c435-4774-a221-56bfa3d396d3.webp",
+    "generic": false
+  },
+  {
+    "slug": "luguentz-dort",
+    "name": "Luguentz Dort",
+    "team": "Oklahoma City Thunder",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-luguentz-dort-0-d7a2147a-9cb8-450d-8936-86d41e0c6f2d.webp",
+    "generic": false
+  },
+  {
+    "slug": "alex-caruso",
+    "name": "Alex Caruso",
+    "team": "Oklahoma City Thunder",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-alex-caruso-0-811113e1-965f-46b7-9a8a-caa5ebbaaa0c.webp",
+    "generic": false
+  },
+  {
+    "slug": "isaiah-hartenstein",
+    "name": "Isaiah Hartenstein",
+    "team": "Oklahoma City Thunder",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-isaiah-hartenstein-0-d6b54074-652b-42e4-9dfa-b439527f14af.webp",
+    "generic": false
+  },
+  {
+    "slug": "paolo-banchero",
+    "name": "Paolo Banchero",
+    "team": "Orlando Magic",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-paolo-banchero-0-70e6fe0f-0add-4e4c-a2d6-59cdf917594d.webp",
+    "generic": false
+  },
+  {
+    "slug": "franz-wagner",
+    "name": "Franz Wagner",
+    "team": "Orlando Magic",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-franz-wagner-0-5d84bccf-7b05-4cff-b264-49f6874bd61b.webp",
+    "generic": false
+  },
+  {
+    "slug": "wendell-carter-jr",
+    "name": "Wendell Carter Jr.",
+    "team": "Orlando Magic",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-wendell-carter-jr-0-f4ce3626-5c07-4841-8f8c-5532f393ab9a.webp",
+    "generic": false
+  },
+  {
+    "slug": "jalen-suggs",
+    "name": "Jalen Suggs",
+    "team": "Orlando Magic",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jalen-suggs-0-2b512231-ba57-4f2a-aff4-33a56947fc2b.webp",
+    "generic": false
+  },
+  {
+    "slug": "desmond-bane",
+    "name": "Desmond Bane",
+    "team": "Memphis Grizzlies",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-desmond-bane-0-328e8ac9-3ec2-49df-82dc-4925959fc3ea.webp",
+    "generic": false
+  },
+  {
+    "slug": "scottie-barnes",
+    "name": "Scottie Barnes",
+    "team": "Toronto Raptors",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-scottie-barnes-0-5b9d5cce-1c86-4833-a993-a2e8efed2f4f.webp",
+    "generic": false
+  },
+  {
+    "slug": "rj-barrett",
+    "name": "RJ Barrett",
+    "team": "Toronto Raptors",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-rj-barrett-0-df1739fd-d982-48e1-b617-a9744eb42ebc.webp",
+    "generic": false
+  },
+  {
+    "slug": "immanuel-quickley",
+    "name": "Immanuel Quickley",
+    "team": "Toronto Raptors",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-immanuel-quickley-0-b6babb9c-1c15-4ef2-bd46-7a94c4d79a89.webp",
+    "generic": true
+  },
+  {
+    "slug": "gradey-dick",
+    "name": "Gradey Dick",
+    "team": "Toronto Raptors",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-gradey-dick-0-a0fda726-3aa2-4003-ada7-9418ad4e19a2.webp",
+    "generic": false
+  },
+  {
+    "slug": "darius-garland",
+    "name": "Darius Garland",
+    "team": "Cleveland Cavaliers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-darius-garland-0-3b4cce3c-da53-48e0-9fea-67a5bdf7574f.webp",
+    "generic": false
+  },
+  {
+    "slug": "evan-mobley",
+    "name": "Evan Mobley",
+    "team": "Cleveland Cavaliers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-evan-mobley-0-35516ad2-4159-4461-9a5d-fc72c3e87e1d.webp",
+    "generic": false
+  },
+  {
+    "slug": "jarrett-allen",
+    "name": "Jarrett Allen",
+    "team": "Cleveland Cavaliers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jarrett-allen-0-71762df0-d6f4-4582-8684-6bf241d93c6b.webp",
+    "generic": false
+  },
+  {
+    "slug": "max-strus",
+    "name": "Max Strus",
+    "team": "Cleveland Cavaliers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-max-strus-0-03bbb9cc-238b-48e1-b810-faa82c215ded.webp",
+    "generic": false
+  },
+  {
+    "slug": "deandre-hunter",
+    "name": "De'Andre Hunter",
+    "team": "Cleveland Cavaliers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-deandre-hunter-0-03005a26-389c-4fd9-8546-5d5a374cb2ac.webp",
+    "generic": false
+  },
+  {
+    "slug": "lamelo-ball",
+    "name": "LaMelo Ball",
+    "team": "Charlotte Hornets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-lamelo-ball-0-a9e33ec8-954a-4c36-bc5a-f1416d1f631b.webp",
+    "generic": false
+  },
+  {
+    "slug": "miles-bridges",
+    "name": "Miles Bridges",
+    "team": "Charlotte Hornets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-miles-bridges-0-5e1481f0-48a9-4e45-a2cd-c641756b6203.webp",
+    "generic": false
+  },
+  {
+    "slug": "brandon-miller",
+    "name": "Brandon Miller",
+    "team": "Charlotte Hornets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-brandon-miller-0-e6bb2545-f555-4264-bbdb-ab58db1992f5.webp",
+    "generic": false
+  },
+  {
+    "slug": "cameron-johnson",
+    "name": "Cameron Johnson",
+    "team": "Brooklyn Nets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-cameron-johnson-0-bc8ae851-3de1-46f1-bf10-27133cd08fb2.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikal-bridges",
+    "name": "Mikal Bridges",
+    "team": "New York Knicks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-mikal-bridges-0-f242014b-9080-4103-b816-06452053be76.webp",
+    "generic": false
+  },
+  {
+    "slug": "og-anunoby",
+    "name": "OG Anunoby",
+    "team": "New York Knicks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-og-anunoby-0-268a6192-cc0c-4f52-aaea-eac3affd8e8d.webp",
+    "generic": false
+  },
+  {
+    "slug": "josh-hart",
+    "name": "Josh Hart",
+    "team": "New York Knicks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-josh-hart-0-8f82eeb0-1fbf-460e-8569-bd47f0058b88.webp",
+    "generic": false
+  },
+  {
+    "slug": "mitchell-robinson",
+    "name": "Mitchell Robinson",
+    "team": "New York Knicks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-mitchell-robinson-0-f6096d2c-faad-4828-ad43-d01033f0a616.webp",
+    "generic": true
+  },
+  {
+    "slug": "norman-powell",
+    "name": "Norman Powell",
+    "team": "Los Angeles Clippers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-norman-powell-0-3de063d3-08a0-4153-967a-54b590ecd946.webp",
+    "generic": false
+  },
+  {
+    "slug": "tyler-herro",
+    "name": "Tyler Herro",
+    "team": "Miami Heat",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-tyler-herro-0-3ed5b764-2e52-49dd-9580-0d4c21ee3479.webp",
+    "generic": false
+  },
+  {
+    "slug": "jaime-jaquez-jr",
+    "name": "Jaime Jaquez Jr.",
+    "team": "Miami Heat",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jaime-jaquez-jr-0-40b4b747-49d5-49a4-98b0-41999775b565.webp",
+    "generic": false
+  },
+  {
+    "slug": "kelel-ware",
+    "name": "Kel'el Ware",
+    "team": "Miami Heat",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-kelel-ware-0-ad1e9461-9dee-41fd-925b-9fb0c5cf1aba.webp",
+    "generic": false
+  },
+  {
+    "slug": "nikola-jovic",
+    "name": "Nikola Jović",
+    "team": "Miami Heat",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-nikola-jovic-0-e9bacd07-c085-46d6-992c-82ae7a16ed37.webp",
+    "generic": false
+  },
+  {
+    "slug": "duncan-robinson",
+    "name": "Duncan Robinson",
+    "team": "Miami Heat",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-duncan-robinson-0-5f1f3df5-d49b-496d-98d2-4b2be9324dcb.webp",
+    "generic": false
+  },
+  {
+    "slug": "terry-rozier",
+    "name": "Terry Rozier",
+    "team": "Miami Heat",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-terry-rozier-0-9fef13cb-0120-46dc-b5d8-c933ff7c2c5b.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrew-nembhard",
+    "name": "Andrew Nembhard",
+    "team": "Indiana Pacers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-andrew-nembhard-0-c0d9055b-f471-479e-9488-0b542287118d.webp",
+    "generic": false
+  },
+  {
+    "slug": "aaron-nesmith",
+    "name": "Aaron Nesmith",
+    "team": "Indiana Pacers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-aaron-nesmith-0-83219be6-2cd2-4623-80ba-6acfb0196a84.webp",
+    "generic": false
+  },
+  {
+    "slug": "myles-turner",
+    "name": "Myles Turner",
+    "team": "Indiana Pacers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-myles-turner-0-976042f9-df00-42c5-9add-84969175b98a.webp",
+    "generic": false
+  },
+  {
+    "slug": "bennedict-mathurin",
+    "name": "Bennedict Mathurin",
+    "team": "Indiana Pacers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-bennedict-mathurin-0-e35cd5d6-6fdd-4006-ac3b-46f85da419d4.webp",
+    "generic": false
+  },
+  {
+    "slug": "obi-toppin",
+    "name": "Obi Toppin",
+    "team": "Indiana Pacers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-obi-toppin-0-b1ee4336-b364-457c-be51-e2596a3926b8.webp",
+    "generic": false
+  },
+  {
+    "slug": "tj-mcconnell",
+    "name": "T.J. McConnell",
+    "team": "Indiana Pacers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-tj-mcconnell-0-46384c1b-fac2-42c3-9875-ab82e3001e5f.webp",
+    "generic": false
+  },
+  {
+    "slug": "cj-mccollum",
+    "name": "CJ McCollum",
+    "team": "Portland Trail Blazers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-cj-mccollum-0-a5964641-4bfd-4ce4-bf78-15ccc121995a.webp",
+    "generic": false
+  },
+  {
+    "slug": "jordan-hawkins",
+    "name": "Jordan Hawkins",
+    "team": "New Orleans Pelicans",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jordan-hawkins-0-4f4b6df8-e2c9-4c51-8ac0-7925f188e6b1.webp",
+    "generic": false
+  },
+  {
+    "slug": "herb-jones",
+    "name": "Herb Jones",
+    "team": "New Orleans Pelicans",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-herb-jones-0-0258fd9f-118d-40d6-9c0f-fe6626ea6375.webp",
+    "generic": false
+  },
+  {
+    "slug": "trey-murphy-iii",
+    "name": "Trey Murphy III",
+    "team": "New Orleans Pelicans",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-trey-murphy-iii-0-2596c024-6da3-4262-8887-1caf2a2d8c90.webp",
+    "generic": false
+  },
+  {
+    "slug": "jose-alvarado",
+    "name": "Jose Alvarado",
+    "team": "New Orleans Pelicans",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jose-alvarado-0-fc2babb1-0f6c-413e-9272-7ba982ae4eb6.webp",
+    "generic": false
+  },
+  {
+    "slug": "jonas-valanciunas",
+    "name": "Jonas Valančiūnas",
+    "team": "Toronto Raptors",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jonas-valanciunas-0-ed7b0b90-8d39-40aa-a3ae-9c6ddd13beff.webp",
+    "generic": false
+  },
+  {
+    "slug": "keegan-murray",
+    "name": "Keegan Murray",
+    "team": "Sacramento Kings",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-keegan-murray-0-9c15a709-ad7a-4817-b530-4b72c624c3aa.webp",
+    "generic": false
+  },
+  {
+    "slug": "cade-cunningham",
+    "name": "Cade Cunningham",
+    "team": "Detroit Pistons",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-cade-cunningham-0-98baf871-5147-42aa-a36a-ca989ff920ec.webp",
+    "generic": false
+  },
+  {
+    "slug": "jalen-duren",
+    "name": "Jalen Duren",
+    "team": "Detroit Pistons",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jalen-duren-0-e0cc9a9b-d036-460a-8aff-1ac41dc22fe5.webp",
+    "generic": false
+  },
+  {
+    "slug": "ausar-thompson",
+    "name": "Ausar Thompson",
+    "team": "Detroit Pistons",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-ausar-thompson-0-060e38ad-0719-4b91-a96f-8199b35ba988.webp",
+    "generic": true
+  },
+  {
+    "slug": "jaden-ivey",
+    "name": "Jaden Ivey",
+    "team": "Detroit Pistons",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jaden-ivey-0-dd3e2956-eab4-4db1-8213-d9155839477c.webp",
+    "generic": false
+  },
+  {
+    "slug": "amen-thompson",
+    "name": "Amen Thompson",
+    "team": "Houston Rockets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-amen-thompson-0-a7bcc448-fea7-4bf0-b9f9-ec40cf2ba7c3.webp",
+    "generic": false
+  },
+  {
+    "slug": "alperen-sengun",
+    "name": "Alperen Şengün",
+    "team": "Houston Rockets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-alperen-sengun-0-e25d7e2f-694e-41cf-928e-4847fe6047f5.webp",
+    "generic": false
+  },
+  {
+    "slug": "jalen-green",
+    "name": "Jalen Green",
+    "team": "Houston Rockets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jalen-green-0-745f4fe0-8c1b-48d9-aff1-3b4417480046.webp",
+    "generic": false
+  },
+  {
+    "slug": "jabari-smith-jr",
+    "name": "Jabari Smith Jr.",
+    "team": "Houston Rockets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jabari-smith-jr-0-27141e06-6e47-4987-96e6-6914421e1124.webp",
+    "generic": false
+  },
+  {
+    "slug": "pau-gasol",
+    "name": "Pau Gasol",
+    "team": "Los Angeles Lakers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-pau-gasol-0-d1ffaceb-0fa1-4b2d-a450-9751f9a4cdc0.webp",
+    "generic": false
+  },
+  {
+    "slug": "marc-gasol",
+    "name": "Marc Gasol",
+    "team": "Memphis Grizzlies",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-marc-gasol-0-fe4454af-9ee7-4b63-9d4c-857405e2e211.webp",
+    "generic": false
+  },
+  {
+    "slug": "jose-calderon",
+    "name": "José Calderón",
+    "team": "Toronto Raptors",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-jose-calderon-0-8b1759f9-f26b-4509-b25e-b0adeab31102.webp",
+    "generic": true
+  },
+  {
+    "slug": "juan-carlos-navarro",
+    "name": "Juan Carlos Navarro",
+    "team": "Spain",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-juan-carlos-navarro-0-639862e0-6aee-4bf1-9dfb-98723596867a.webp",
+    "generic": true
+  },
+  {
+    "slug": "rudy-fernandez",
+    "name": "Rudy Fernández",
+    "team": "Spain",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-rudy-fernandez-0-f290530f-f898-4944-9a35-9bbc713f5c22.webp",
+    "generic": false
+  },
+  {
+    "slug": "sergio-rodriguez",
+    "name": "Sergio Rodríguez",
+    "team": "Spain",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-sergio-rodriguez-0-7a561c74-dcb2-4cc0-9ab7-245211c619e6.webp",
+    "generic": true
+  },
+  {
+    "slug": "felipe-reyes",
+    "name": "Felipe Reyes",
+    "team": "Spain",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-felipe-reyes-0-a2f9cffb-fce3-480c-912c-e1fec63bd317.webp",
+    "generic": false
+  },
+  {
+    "slug": "jorge-garbajosa",
+    "name": "Jorge Garbajosa",
+    "team": "Spain",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-jorge-garbajosa-0-955ef978-5294-4fef-aeb2-3501c4681569.webp",
+    "generic": false
+  },
+  {
+    "slug": "drazen-petrovic",
+    "name": "Dražen Petrović",
+    "team": "Croatia",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-drazen-petrovic-0-4a2209a4-771c-4728-b585-47b67d3c64dc.webp",
+    "generic": false
+  },
+  {
+    "slug": "toni-kukoc",
+    "name": "Toni Kukoč",
+    "team": "Chicago Bulls",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-toni-kukoc-0-2bd1aa41-c962-44dd-8a1f-e861a6605cdc.webp",
+    "generic": false
+  },
+  {
+    "slug": "dino-radja",
+    "name": "Dino Rađa",
+    "team": "Croatia",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-dino-radja-0-17edd74d-b089-4ad4-bd54-2c527a58a2fd.webp",
+    "generic": false
+  },
+  {
+    "slug": "stojko-vrankovic",
+    "name": "Stojko Vranković",
+    "team": "Croatia",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-stojko-vrankovic-0-0041ca58-25d1-4927-a2c5-946d214e74ee.webp",
+    "generic": false
+  },
+  {
+    "slug": "gordan-giricek",
+    "name": "Gordan Giriček",
+    "team": "Croatia",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-gordan-giricek-0-d240f441-13b3-4439-9174-b9d1af520bb8.webp",
+    "generic": false
+  },
+  {
+    "slug": "vlade-divac",
+    "name": "Vlade Divac",
+    "team": "Sacramento Kings",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-vlade-divac-0-a8aefbba-f7b0-43e7-80f6-5654486740f7.webp",
+    "generic": false
+  },
+  {
+    "slug": "peja-stojakovic",
+    "name": "Peja Stojaković",
+    "team": "Sacramento Kings",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-peja-stojakovic-0-65a3d0b0-dfa4-4631-9a77-91ab31f5412a.webp",
+    "generic": false
+  },
+  {
+    "slug": "dejan-bodiroga",
+    "name": "Dejan Bodiroga",
+    "team": "Serbia",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-dejan-bodiroga-0-b6ce539f-315d-45dc-87c3-7bdd2d3f065d.webp",
+    "generic": false
+  },
+  {
+    "slug": "zarko-paspalj",
+    "name": "Žarko Paspalj",
+    "team": "Serbia",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-zarko-paspalj-0-aac45f6c-4689-49b8-a3be-40d8ce79ec11.webp",
+    "generic": false
+  },
+  {
+    "slug": "predrag-danilovic",
+    "name": "Predrag Danilović",
+    "team": "Serbia",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-predrag-danilovic-0-48df420f-4a92-491e-9444-95b97218391b.webp",
+    "generic": false
+  },
+  {
+    "slug": "nenad-krstic",
+    "name": "Nenad Krstić",
+    "team": "Serbia",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-nenad-krstic-0-72077c7a-782f-4563-a7b1-1d26e7bb3199.webp",
+    "generic": false
+  },
+  {
+    "slug": "darko-milicic",
+    "name": "Darko Miličić",
+    "team": "Serbia",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-darko-milicic-0-a653f993-0061-493f-bde9-79af22964528.webp",
+    "generic": false
+  },
+  {
+    "slug": "milos-teodosic",
+    "name": "Miloš Teodosić",
+    "team": "Serbia",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-milos-teodosic-0-3fc8eedf-e99f-4490-9328-1c884cbb137c.webp",
+    "generic": false
+  },
+  {
+    "slug": "arvydas-sabonis",
+    "name": "Arvydas Sabonis",
+    "team": "Lithuania",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-arvydas-sabonis-0-3bacbcb5-b196-4eff-9951-7240dc143a06.webp",
+    "generic": false
+  },
+  {
+    "slug": "sarunas-marciulionis",
+    "name": "Šarūnas Marčiulionis",
+    "team": "Golden State Warriors",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-sarunas-marciulionis-0-4256afbb-6be0-491a-9a7e-f148a28b887e.webp",
+    "generic": false
+  },
+  {
+    "slug": "zydrunas-ilgauskas",
+    "name": "Žydrūnas Ilgauskas",
+    "team": "Cleveland Cavaliers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-zydrunas-ilgauskas-0-93db8547-c9bc-43de-9667-83c671f30aad.webp",
+    "generic": false
+  },
+  {
+    "slug": "linas-kleiza",
+    "name": "Linas Kleiza",
+    "team": "Lithuania",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-linas-kleiza-0-73b01330-91ae-4f8a-85a8-69fefd69d185.webp",
+    "generic": false
+  },
+  {
+    "slug": "dirk-nowitzki",
+    "name": "Dirk Nowitzki",
+    "team": "Dallas Mavericks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-dirk-nowitzki-0-45668fc4-a2de-46eb-82de-cf3d6ac71b15.webp",
+    "generic": false
+  },
+  {
+    "slug": "detlef-schrempf",
+    "name": "Detlef Schrempf",
+    "team": "Seattle SuperSonics",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-detlef-schrempf-0-1899ceeb-dde1-42d8-b9cd-a036c0f47e0c.webp",
+    "generic": false
+  },
+  {
+    "slug": "manu-ginobili",
+    "name": "Manu Ginóbili",
+    "team": "San Antonio Spurs",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-manu-ginobili-0-7354eac4-d432-4067-8202-5bc1e9200a51.webp",
+    "generic": false
+  },
+  {
+    "slug": "luis-scola",
+    "name": "Luis Scola",
+    "team": "Argentina",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-luis-scola-0-37b19298-f971-45cb-9878-0914c92118bf.webp",
+    "generic": false
+  },
+  {
+    "slug": "andres-nocioni",
+    "name": "Andrés Nocioni",
+    "team": "Argentina",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-andres-nocioni-0-74154137-4991-4e63-b17c-04db5319b718.webp",
+    "generic": false
+  },
+  {
+    "slug": "carlos-delfino",
+    "name": "Carlos Delfino",
+    "team": "Argentina",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-carlos-delfino-0-90737ec0-ef22-46bd-959e-7af407932731.webp",
+    "generic": false
+  },
+  {
+    "slug": "fabricio-oberto",
+    "name": "Fabricio Oberto",
+    "team": "San Antonio Spurs",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-fabricio-oberto-0-9370ac9e-9cae-4aec-a569-f49e20739a35.webp",
+    "generic": true
+  },
+  {
+    "slug": "walter-herrmann",
+    "name": "Walter Herrmann",
+    "team": "Argentina",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-walter-herrmann-0-2f44cd92-c8af-45e7-93e7-d94d0115f180.webp",
+    "generic": false
+  },
+  {
+    "slug": "leandro-barbosa",
+    "name": "Leandro Barbosa",
+    "team": "Phoenix Suns",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-leandro-barbosa-0-df3bec7c-aa6b-4105-a548-47d1320bf11b.webp",
+    "generic": false
+  },
+  {
+    "slug": "anderson-varejao",
+    "name": "Anderson Varejão",
+    "team": "Cleveland Cavaliers",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-anderson-varejao-0-4ed2e16c-ca17-4e6b-8971-1edeeb2f7338.webp",
+    "generic": false
+  },
+  {
+    "slug": "nene-hilario",
+    "name": "Nenê Hilário",
+    "team": "Denver Nuggets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-nene-hilario-0-f1d4d568-e07b-40d9-8a2f-7b1e6ca60d15.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrew-bogut",
+    "name": "Andrew Bogut",
+    "team": "Golden State Warriors",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-andrew-bogut-0-0e37deab-f391-4560-b8b1-49988822d117.webp",
+    "generic": false
+  },
+  {
+    "slug": "yao-ming",
+    "name": "Yao Ming",
+    "team": "Houston Rockets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-yao-ming-0-de436352-3654-4854-aec4-d35387669f35.webp",
+    "generic": false
+  },
+  {
+    "slug": "wang-zhizhi",
+    "name": "Wang Zhizhi",
+    "team": "Dallas Mavericks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-wang-zhizhi-0-8c586c16-9019-4e49-af7d-8204dedcc7bb.webp",
+    "generic": false
+  },
+  {
+    "slug": "yi-jianlian",
+    "name": "Yi Jianlian",
+    "team": "China",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-yi-jianlian-0-875bdeb0-9413-4b79-af6b-a0181ec131ae.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrei-kirilenko",
+    "name": "Andrei Kirilenko",
+    "team": "Utah Jazz",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-andrei-kirilenko-0-ae1d72c9-4cf1-4844-8a77-967a5573df7f.webp",
+    "generic": true
+  },
+  {
+    "slug": "mehmet-okur",
+    "name": "Mehmet Okur",
+    "team": "Utah Jazz",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-mehmet-okur-0-8d3e980a-527f-4925-a9f0-a0113709b0d0.webp",
+    "generic": false
+  },
+  {
+    "slug": "hedo-turkoglu",
+    "name": "Hedo Türkoğlu",
+    "team": "Orlando Magic",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-hedo-turkoglu-0-329ff127-4a88-46f4-98ac-139726f273c3.webp",
+    "generic": false
+  },
+  {
+    "slug": "ersan-ilyasova",
+    "name": "Ersan İlyasova",
+    "team": "Milwaukee Bucks",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-ersan-ilyasova-0-5dfc0c02-39c9-4b3f-8eec-2b83364a0eab.webp",
+    "generic": false
+  },
+  {
+    "slug": "raso-nesterovic",
+    "name": "Rašo Nesterović",
+    "team": "Slovenia",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-raso-nesterovic-0-0b516190-498e-4dae-b781-2d76acb14e90.webp",
+    "generic": false
+  },
+  {
+    "slug": "beno-udrih",
+    "name": "Beno Udrih",
+    "team": "Sacramento Kings",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-beno-udrih-0-31403d2f-376b-4670-bcdc-0bbac37f8d1c.webp",
+    "generic": false
+  },
+  {
+    "slug": "primoz-brezec",
+    "name": "Primož Brezec",
+    "team": "Charlotte Bobcats",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-primoz-brezec-0-eb795012-5517-436b-8296-304b6fffd623.webp",
+    "generic": false
+  },
+  {
+    "slug": "nikos-galis",
+    "name": "Nikos Galis",
+    "team": "Greece",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-nikos-galis-0-2c0ad0a0-a916-46c3-9fb1-d2688c643ea8.webp",
+    "generic": false
+  },
+  {
+    "slug": "panagiotis-giannakis",
+    "name": "Panagiotis Giannakis",
+    "team": "Greece",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-panagiotis-giannakis-0-a6f03114-10d2-4bb9-9a0a-c3951abaaeb2.webp",
+    "generic": false
+  },
+  {
+    "slug": "theo-papaloukas",
+    "name": "Theo Papaloukas",
+    "team": "Greece",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-theo-papaloukas-0-6dd1cfc4-2748-42fe-9d7b-386427ae8a1d.webp",
+    "generic": false
+  },
+  {
+    "slug": "dimitris-diamantidis",
+    "name": "Dimitris Diamantidis",
+    "team": "Greece",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-dimitris-diamantidis-0-32e8825d-b1f4-4f10-89b8-0b6ff0377b78.webp",
+    "generic": false
+  },
+  {
+    "slug": "vassilis-spanoulis",
+    "name": "Vassilis Spanoulis",
+    "team": "Greece",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-vassilis-spanoulis-0-36efe218-7818-4a9d-b516-dca1a4643109.webp",
+    "generic": false
+  },
+  {
+    "slug": "tony-parker",
+    "name": "Tony Parker",
+    "team": "San Antonio Spurs",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-tony-parker-0-f64eb8db-e5e4-4c5d-a19f-618c4a32b2a4.webp",
+    "generic": false
+  },
+  {
+    "slug": "boris-diaw",
+    "name": "Boris Diaw",
+    "team": "San Antonio Spurs",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-boris-diaw-0-34127b1b-2e74-4d56-a87f-20b496445b3a.webp",
+    "generic": false
+  },
+  {
+    "slug": "mickael-pietrus",
+    "name": "Mickaël Piétrus",
+    "team": "France",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-mickael-pietrus-0-5fd8082d-c8bc-45d2-8928-c257d1e270d6.webp",
+    "generic": false
+  },
+  {
+    "slug": "ronny-turiaf",
+    "name": "Ronny Turiaf",
+    "team": "France",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-ronny-turiaf-0-af90a8a1-0cff-47e2-b2a7-ddf6fd6c1954.webp",
+    "generic": false
+  },
+  {
+    "slug": "ian-mahinmi",
+    "name": "Ian Mahinmi",
+    "team": "France",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-ian-mahinmi-0-f852d7dc-776a-452b-86f7-b4bc80158b52.webp",
+    "generic": false
+  },
+  {
+    "slug": "joakim-noah",
+    "name": "Joakim Noah",
+    "team": "France",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-joakim-noah-0-d5b0a9ed-ad3a-4fc6-bbc4-16ca82092173.webp",
+    "generic": false
+  },
+  {
+    "slug": "kevin-seraphin",
+    "name": "Kevin Séraphin",
+    "team": "France",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-kevin-seraphin-0-4e2e4505-936f-48bf-b47b-17e57cbac0ce.webp",
+    "generic": false
+  },
+  {
+    "slug": "nando-de-colo",
+    "name": "Nando de Colo",
+    "team": "France",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-nando-de-colo-0-0e96d8c5-e825-4db1-bc5e-af6b41027e9f.webp",
+    "generic": false
+  },
+  {
+    "slug": "danilo-gallinari",
+    "name": "Danilo Gallinari",
+    "team": "Italy",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-danilo-gallinari-0-52553a6a-37cb-46b3-9759-1d3292de1df9.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrea-bargnani",
+    "name": "Andrea Bargnani",
+    "team": "Italy",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-andrea-bargnani-0-a25805b4-ac93-4599-8bce-27ee96069891.webp",
+    "generic": false
+  },
+  {
+    "slug": "marco-belinelli",
+    "name": "Marco Belinelli",
+    "team": "Italy",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-marco-belinelli-0-91ab070e-e50c-4fca-bbb8-60c486e08e8b.webp",
+    "generic": false
+  },
+  {
+    "slug": "dikembe-mutombo",
+    "name": "Dikembe Mutombo",
+    "team": "Denver Nuggets",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-dikembe-mutombo-0-4d153565-4185-46cb-b5c6-d3a3c0c0d389.webp",
+    "generic": false
+  },
+  {
+    "slug": "steve-nash",
+    "name": "Steve Nash",
+    "team": "Phoenix Suns",
+    "era": "Legend",
+    "image": "/basketball-pokemon/media-generation-steve-nash-0-b361f191-9e27-491e-8638-6826021a61b6.webp",
+    "generic": false
+  },
+  {
+    "slug": "bogdan-bogdanovic",
+    "name": "Bogdan Bogdanović",
+    "team": "Los Angeles Clippers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-bogdan-bogdanovic-0-a1baa569-2cb3-4123-8edb-0bf03960e2d0.webp",
+    "generic": true
+  },
+  {
+    "slug": "vasilije-micic",
+    "name": "Vasilije Micić",
+    "team": "Serbia",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-vasilije-micic-0-71461bdd-1f0b-4d9a-9961-ba3f4d4277b4.webp",
+    "generic": false
+  },
+  {
+    "slug": "aleksej-pokusevski",
+    "name": "Aleksej Pokuševski",
+    "team": "Serbia",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-aleksej-pokusevski-0-fd849c59-7a88-4c13-abeb-24c5a9fd472b.webp",
+    "generic": false
+  },
+  {
+    "slug": "filip-petrusev",
+    "name": "Filip Petrušev",
+    "team": "Serbia",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-filip-petrusev-0-fb624568-4709-4bfa-a403-06d30a7766a6.webp",
+    "generic": false
+  },
+  {
+    "slug": "ognjen-dobric",
+    "name": "Ognjen Dobrić",
+    "team": "Serbia",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-ognjen-dobric-0-e06c708c-ed9c-46d7-81a6-57e7d9c08af3.webp",
+    "generic": false
+  },
+  {
+    "slug": "marko-guduric",
+    "name": "Marko Gudurić",
+    "team": "Serbia",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-marko-guduric-0-2a22c39f-4f67-45ce-b1ef-8e3047ee6f16.webp",
+    "generic": false
+  },
+  {
+    "slug": "vanja-marinkovic",
+    "name": "Vanja Marinković",
+    "team": "Serbia",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-vanja-marinkovic-0-18319bd0-00f2-4292-a3e0-f386c4ea7327.webp",
+    "generic": false
+  },
+  {
+    "slug": "nikola-vucevic",
+    "name": "Nikola Vučević",
+    "team": "Chicago Bulls",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-nikola-vucevic-0-f25f99cc-ee7a-40c7-ba93-b2404d5b7045.webp",
+    "generic": false
+  },
+  {
+    "slug": "rokas-jokubaitis",
+    "name": "Rokas Jokubaitis",
+    "team": "Lithuania",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-rokas-jokubaitis-0-22c5b78b-c227-4706-b6a2-f3f3d2d96595.webp",
+    "generic": false
+  },
+  {
+    "slug": "marius-grigonis",
+    "name": "Marius Grigonis",
+    "team": "Lithuania",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-marius-grigonis-0-5e761557-a2b2-43c4-a09e-7785acfbd43e.webp",
+    "generic": false
+  },
+  {
+    "slug": "ignas-brazdeikis",
+    "name": "Ignas Brazdeikis",
+    "team": "Lithuania",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-ignas-brazdeikis-0-05f6e706-f144-47c6-b352-09b977cf0bb0.webp",
+    "generic": false
+  },
+  {
+    "slug": "davis-bertans",
+    "name": "Dāvis Bertāns",
+    "team": "Latvia",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-davis-bertans-0-3ffb826e-c0a3-4712-965e-3fc9696942ba.webp",
+    "generic": false
+  },
+  {
+    "slug": "rodions-kurucs",
+    "name": "Rodions Kurucs",
+    "team": "Latvia",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-rodions-kurucs-0-b2173442-5f26-4ed0-b972-ac6d0c333c3f.webp",
+    "generic": true
+  },
+  {
+    "slug": "willy-hernangomez",
+    "name": "Willy Hernangómez",
+    "team": "Spain",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-willy-hernangomez-0-a225930a-7508-4f12-b7dc-623b2e819ab7.webp",
+    "generic": false
+  },
+  {
+    "slug": "juancho-hernangomez",
+    "name": "Juancho Hernangómez",
+    "team": "Spain",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-juancho-hernangomez-0-e237729a-4d54-4faf-a41f-255b33c30812.webp",
+    "generic": false
+  },
+  {
+    "slug": "usman-garuba",
+    "name": "Usman Garuba",
+    "team": "Spain",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-usman-garuba-0-309fa0a9-06ad-4642-81e9-c99f7f100ef3.webp",
+    "generic": false
+  },
+  {
+    "slug": "santi-aldama",
+    "name": "Santi Aldama",
+    "team": "Memphis Grizzlies",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-santi-aldama-0-5ba1fe6f-6572-4506-bcb3-31df60bb18af.webp",
+    "generic": false
+  },
+  {
+    "slug": "alex-abrines",
+    "name": "Álex Abrines",
+    "team": "Spain",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-alex-abrines-0-14816cbd-1fb6-4d6f-b87f-00beaecd5e9d.webp",
+    "generic": false
+  },
+  {
+    "slug": "evan-fournier",
+    "name": "Evan Fournier",
+    "team": "France",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-evan-fournier-0-69f4d285-12e3-452c-80b7-a445672cfd0d.webp",
+    "generic": false
+  },
+  {
+    "slug": "frank-ntilikina",
+    "name": "Frank Ntilikina",
+    "team": "France",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-frank-ntilikina-0-0fc11e18-b84b-41ea-aa39-f2e6e7b040a6.webp",
+    "generic": false
+  },
+  {
+    "slug": "theo-maledon",
+    "name": "Théo Maledon",
+    "team": "France",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-theo-maledon-0-0e33b19d-e2e5-4510-9783-de4a223dab96.webp",
+    "generic": false
+  },
+  {
+    "slug": "killian-hayes",
+    "name": "Killian Hayes",
+    "team": "France",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-killian-hayes-0-fb7e78a0-7559-4e31-ad56-448b7232a7c7.webp",
+    "generic": false
+  },
+  {
+    "slug": "elie-okobo",
+    "name": "Élie Okobo",
+    "team": "France",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-elie-okobo-0-fbaa0c97-3ed8-41d9-b2e5-38e59e9ee25c.webp",
+    "generic": false
+  },
+  {
+    "slug": "isaia-cordinier",
+    "name": "Isaïa Cordinier",
+    "team": "France",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-isaia-cordinier-0-162bb674-b2e2-4115-90dc-9db8c7697286.webp",
+    "generic": false
+  },
+  {
+    "slug": "moritz-wagner",
+    "name": "Moritz Wagner",
+    "team": "Orlando Magic",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-moritz-wagner-0-32dbe32f-5eab-4fb2-baff-0aa97383f004.webp",
+    "generic": false
+  },
+  {
+    "slug": "daniel-theis",
+    "name": "Daniel Theis",
+    "team": "Germany",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-daniel-theis-0-9edf840e-7fae-40b7-b41e-f008edc3e767.webp",
+    "generic": false
+  },
+  {
+    "slug": "dennis-schroder",
+    "name": "Dennis Schröder",
+    "team": "Sacramento Kings",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-dennis-schroder-0-23858ec7-8bdb-4ba0-b824-27502dd147a3.webp",
+    "generic": false
+  },
+  {
+    "slug": "isaac-bonga",
+    "name": "Isaac Bonga",
+    "team": "Germany",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-isaac-bonga-0-7836368f-31c6-4d11-8bd3-89c18ac3edea.webp",
+    "generic": false
+  },
+  {
+    "slug": "johannes-voigtmann",
+    "name": "Johannes Voigtmann",
+    "team": "Germany",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-johannes-voigtmann-0-78a25337-2787-45a8-83ad-29245acbe73f.webp",
+    "generic": false
+  },
+  {
+    "slug": "dillon-brooks",
+    "name": "Dillon Brooks",
+    "team": "Phoenix Suns",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-dillon-brooks-0-25d0bd87-c41b-4460-94c1-29e5f80b126d.webp",
+    "generic": false
+  },
+  {
+    "slug": "kelly-olynyk",
+    "name": "Kelly Olynyk",
+    "team": "San Antonio Spurs",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-kelly-olynyk-0-18accb16-d35e-42d2-8187-cfdf7979d3d3.webp",
+    "generic": false
+  },
+  {
+    "slug": "dwight-powell",
+    "name": "Dwight Powell",
+    "team": "Dallas Mavericks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-dwight-powell-0-df5cf31d-31e2-4590-8011-1b97e0b3f2ed.webp",
+    "generic": false
+  },
+  {
+    "slug": "trey-lyles",
+    "name": "Trey Lyles",
+    "team": "Sacramento Kings",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-trey-lyles-0-cecff0ec-119f-4e90-8bce-a3507a63b2c2.webp",
+    "generic": false
+  },
+  {
+    "slug": "chris-boucher",
+    "name": "Chris Boucher",
+    "team": "Boston Celtics",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-chris-boucher-0-464f84e1-fe40-4486-9fed-d9b78df09f07.webp",
+    "generic": false
+  },
+  {
+    "slug": "patty-mills",
+    "name": "Patty Mills",
+    "team": "Los Angeles Clippers",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-patty-mills-0-c26c6e13-0d1f-4be2-9a52-0c89649d4e82.webp",
+    "generic": false
+  },
+  {
+    "slug": "joe-ingles",
+    "name": "Joe Ingles",
+    "team": "Minnesota Timberwolves",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-joe-ingles-0-0484b6b5-fbaf-4170-b851-cf69a8c7e8f2.webp",
+    "generic": false
+  },
+  {
+    "slug": "josh-giddey",
+    "name": "Josh Giddey",
+    "team": "Chicago Bulls",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-josh-giddey-0-7000ce47-57b8-4c52-a465-2545f427ebcb.webp",
+    "generic": false
+  },
+  {
+    "slug": "dyson-daniels",
+    "name": "Dyson Daniels",
+    "team": "Atlanta Hawks",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-dyson-daniels-0-c6115681-a161-472a-8863-fcb32c705f49.webp",
+    "generic": false
+  },
+  {
+    "slug": "jock-landale",
+    "name": "Jock Landale",
+    "team": "Memphis Grizzlies",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-jock-landale-0-f0f37ab5-8e65-4df0-8453-c2214d4caa36.webp",
+    "generic": false
+  },
+  {
+    "slug": "kostas-sloukas",
+    "name": "Kostas Sloukas",
+    "team": "Greece",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-kostas-sloukas-0-863321dc-139a-464b-bcfe-06e723230488.webp",
+    "generic": false
+  },
+  {
+    "slug": "nick-calathes",
+    "name": "Nick Calathes",
+    "team": "Greece",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-nick-calathes-0-cd094b66-4271-47b2-bafd-e0f838a95591.webp",
+    "generic": false
+  },
+  {
+    "slug": "simone-fontecchio",
+    "name": "Simone Fontecchio",
+    "team": "Miami Heat",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-simone-fontecchio-0-f0a8f4a1-6dd1-4b4f-91ae-6e8dcd5b5d0a.webp",
+    "generic": false
+  },
+  {
+    "slug": "cedi-osman",
+    "name": "Cedi Osman",
+    "team": "Turkey",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-cedi-osman-0-649578b1-f6be-417f-ae01-496b6b117d79.webp",
+    "generic": false
+  },
+  {
+    "slug": "gui-santos",
+    "name": "Gui Santos",
+    "team": "Golden State Warriors",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-gui-santos-0-122cc2ab-6911-4936-9c9f-28b4797f3fcc.webp",
+    "generic": false
+  },
+  {
+    "slug": "facundo-campazzo",
+    "name": "Facundo Campazzo",
+    "team": "Argentina",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-facundo-campazzo-0-e647ef43-8e5e-4095-a584-5203bbe7b6a6.webp",
+    "generic": false
+  },
+  {
+    "slug": "vlatko-cancar",
+    "name": "Vlatko Čančar",
+    "team": "Denver Nuggets",
+    "era": "Current",
+    "image": "/basketball-pokemon/media-generation-vlatko-cancar-0-3d8e48e6-3a2b-47c5-b7fe-3a2881c1afea.webp",
+    "generic": false
+  }
+]

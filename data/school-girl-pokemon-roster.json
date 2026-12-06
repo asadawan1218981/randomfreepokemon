@@ -1,0 +1,2810 @@
+[
+  {
+    "slug": "sakuramon",
+    "name": "Sakuramon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sakuramon-0-7a53ec55-f412-45aa-9730-4e88cf71cc58.webp",
+    "generic": false
+  },
+  {
+    "slug": "sakuraelle",
+    "name": "Sakuraelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sakuraelle-0-c2caa4b0-5e2e-4ed0-912c-932f565a7dbb.webp",
+    "generic": false
+  },
+  {
+    "slug": "sakurabell",
+    "name": "Sakurabell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sakurabell-0-58d213eb-3c68-4ed8-99a4-7f18fbbdc517.webp",
+    "generic": false
+  },
+  {
+    "slug": "sakurachan",
+    "name": "Sakurachan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sakurachan-0-4bbb775d-8a47-4042-8de4-d2c9b09cb9bf.webp",
+    "generic": false
+  },
+  {
+    "slug": "sakurapix",
+    "name": "Sakurapix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sakurapix-0-8ce68048-3066-450f-a653-318b630fa7e9.webp",
+    "generic": false
+  },
+  {
+    "slug": "hanamon",
+    "name": "Hanamon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-hanamon-0-2770b33f-1f65-4a34-b567-fb07adaed243.webp",
+    "generic": false
+  },
+  {
+    "slug": "hanaelle",
+    "name": "Hanaelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-hanaelle-0-ccd9a56b-dae1-4565-82c7-69cfdc4644fb.webp",
+    "generic": false
+  },
+  {
+    "slug": "hanabell",
+    "name": "Hanabell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-hanabell-0-df827128-e5f0-425f-986d-0077c44e6ba7.webp",
+    "generic": false
+  },
+  {
+    "slug": "hanachan",
+    "name": "Hanachan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-hanachan-0-9baa4fcb-e4e1-4cec-a149-dcda1ed46ae8.webp",
+    "generic": false
+  },
+  {
+    "slug": "hanapix",
+    "name": "Hanapix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-hanapix-0-01489563-bc83-4c7a-b13d-4a29f23a5dd4.webp",
+    "generic": false
+  },
+  {
+    "slug": "momomon",
+    "name": "Momomon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-momomon-0-5ab3f0dc-f658-485e-8b48-9067cc1017ac.webp",
+    "generic": false
+  },
+  {
+    "slug": "momoelle",
+    "name": "Momoelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-momoelle-0-ab2c70b3-9341-42e2-9dd9-d7f5ee23aaff.webp",
+    "generic": false
+  },
+  {
+    "slug": "momobell",
+    "name": "Momobell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-momobell-0-0bf8880d-cb38-44c8-90fa-b91569fa0d61.webp",
+    "generic": false
+  },
+  {
+    "slug": "momochan",
+    "name": "Momochan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-momochan-0-0d2029bf-f8c2-4268-95ed-e747e0001f3b.webp",
+    "generic": false
+  },
+  {
+    "slug": "momopix",
+    "name": "Momopix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-momopix-0-d3da95e5-d600-4724-ab19-5a5924bdd30c.webp",
+    "generic": false
+  },
+  {
+    "slug": "yukimon",
+    "name": "Yukimon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yukimon-0-92c9a26f-0e25-4e71-8eca-3c168b5ae2b0.webp",
+    "generic": false
+  },
+  {
+    "slug": "yukielle",
+    "name": "Yukielle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yukielle-0-3b53dbe9-5046-4d9e-a7e2-0d4fa9d002c0.webp",
+    "generic": false
+  },
+  {
+    "slug": "yukibell",
+    "name": "Yukibell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yukibell-0-3848465f-5924-48a3-bcab-0979b81152a4.webp",
+    "generic": false
+  },
+  {
+    "slug": "yukichan",
+    "name": "Yukichan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yukichan-0-b2cd7c5a-ad5e-4013-bbeb-696a5ff71648.webp",
+    "generic": false
+  },
+  {
+    "slug": "yukipix",
+    "name": "Yukipix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yukipix-0-80145c6a-e2ee-43c7-a4dd-e41239c584d6.webp",
+    "generic": false
+  },
+  {
+    "slug": "rinmon",
+    "name": "Rinmon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rinmon-0-3e6df062-c632-4f11-afa3-c7cadc5f4a91.webp",
+    "generic": false
+  },
+  {
+    "slug": "rinelle",
+    "name": "Rinelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rinelle-0-abda0778-a165-4b6d-aea4-a902b038d30e.webp",
+    "generic": false
+  },
+  {
+    "slug": "rinbell",
+    "name": "Rinbell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rinbell-0-6116e676-075b-4f58-89b5-13d537304bb8.webp",
+    "generic": false
+  },
+  {
+    "slug": "rinchan",
+    "name": "Rinchan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rinchan-0-312d68a2-df4e-43b3-93d1-4e1b08240dcc.webp",
+    "generic": false
+  },
+  {
+    "slug": "rinpix",
+    "name": "Rinpix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rinpix-0-d3c7c452-5ecf-4f96-b557-aa281b5aee35.webp",
+    "generic": false
+  },
+  {
+    "slug": "meimon",
+    "name": "Meimon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-meimon-0-537dcc12-ed44-4901-8d34-689cf7a0746c.webp",
+    "generic": false
+  },
+  {
+    "slug": "meielle",
+    "name": "Meielle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-meielle-0-7f5e002e-a27d-45cc-a6b1-e04b47e86e69.webp",
+    "generic": false
+  },
+  {
+    "slug": "meibell",
+    "name": "Meibell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-meibell-0-1a059109-37ad-49e2-b04a-c29446cfcf12.webp",
+    "generic": false
+  },
+  {
+    "slug": "meichan",
+    "name": "Meichan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-meichan-0-d6b3d747-1f0e-40ce-b8f4-2b615d8e16d0.webp",
+    "generic": false
+  },
+  {
+    "slug": "meipix",
+    "name": "Meipix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-meipix-0-5df17b5c-c8de-4e4b-af1a-ec4dd8ab6353.webp",
+    "generic": false
+  },
+  {
+    "slug": "kiramon",
+    "name": "Kiramon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kiramon-0-a196556c-b81c-41b6-9991-f0de8bc32c5e.webp",
+    "generic": false
+  },
+  {
+    "slug": "kiraelle",
+    "name": "Kiraelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kiraelle-0-2f906c66-7601-49c5-986f-1b3f22392b17.webp",
+    "generic": false
+  },
+  {
+    "slug": "kirabell",
+    "name": "Kirabell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kirabell-0-f457d0e8-a5b0-44c5-8897-08e301e9014a.webp",
+    "generic": false
+  },
+  {
+    "slug": "kirachan",
+    "name": "Kirachan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kirachan-0-f22fc833-301b-4b12-94f1-5da6d74844ca.webp",
+    "generic": false
+  },
+  {
+    "slug": "kirapix",
+    "name": "Kirapix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kirapix-0-e591bc8c-3302-478f-9798-ffa0c2d5595b.webp",
+    "generic": false
+  },
+  {
+    "slug": "aoimon",
+    "name": "Aoimon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aoimon-0-20ed42f1-1e6a-4a25-8e45-2b6830b35533.webp",
+    "generic": false
+  },
+  {
+    "slug": "aoielle",
+    "name": "Aoielle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aoielle-0-2612acf8-7d28-4642-8e7f-a2d58d7e5fde.webp",
+    "generic": false
+  },
+  {
+    "slug": "aoibell",
+    "name": "Aoibell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aoibell-0-f2065b5a-068d-4fea-a058-349bc83a9848.webp",
+    "generic": false
+  },
+  {
+    "slug": "aoichan",
+    "name": "Aoichan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aoichan-0-c685602c-929e-43bf-bb58-63aba841208b.webp",
+    "generic": false
+  },
+  {
+    "slug": "aoipix",
+    "name": "Aoipix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aoipix-0-8ab1a7ab-0ed5-4b46-9e9d-5fc07f9d5624.webp",
+    "generic": false
+  },
+  {
+    "slug": "soramon",
+    "name": "Soramon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-soramon-0-7ce54970-c826-44e8-981a-93d5762c505a.webp",
+    "generic": false
+  },
+  {
+    "slug": "soraelle",
+    "name": "Soraelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-soraelle-0-6fc64636-2d20-4666-bace-4ecfdb607663.webp",
+    "generic": false
+  },
+  {
+    "slug": "sorabell",
+    "name": "Sorabell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sorabell-0-d7b62c7a-dfd6-4383-934c-edd2ac340bb7.webp",
+    "generic": false
+  },
+  {
+    "slug": "sorachan",
+    "name": "Sorachan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sorachan-0-d3130110-08c7-4794-b0c6-821c0e058c6a.webp",
+    "generic": false
+  },
+  {
+    "slug": "sorapix",
+    "name": "Sorapix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sorapix-0-339e9814-d0ab-4e29-a85e-e7682a67cdb6.webp",
+    "generic": false
+  },
+  {
+    "slug": "namimon",
+    "name": "Namimon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-namimon-0-fa97c54b-ec1c-43e1-8f43-df2b3621ab8f.webp",
+    "generic": false
+  },
+  {
+    "slug": "namielle",
+    "name": "Namielle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-namielle-0-3b21bc08-440b-46f7-a048-1a547c6811d8.webp",
+    "generic": false
+  },
+  {
+    "slug": "namibell",
+    "name": "Namibell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-namibell-0-fb8a9207-cd6f-4acc-bbf0-d096e44a87df.webp",
+    "generic": false
+  },
+  {
+    "slug": "namichan",
+    "name": "Namichan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-namichan-0-08ea29ff-eb05-4bc4-8255-08547ea6ce88.webp",
+    "generic": false
+  },
+  {
+    "slug": "namipix",
+    "name": "Namipix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-namipix-0-67d709cd-0492-4a41-b149-1e040d799a0e.webp",
+    "generic": false
+  },
+  {
+    "slug": "yuimon",
+    "name": "Yuimon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yuimon-0-a719a0ef-d139-433d-a110-afb1a4ad8788.webp",
+    "generic": false
+  },
+  {
+    "slug": "yuielle",
+    "name": "Yuielle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yuielle-0-1951efbe-9417-476a-95d0-bb2567791224.webp",
+    "generic": false
+  },
+  {
+    "slug": "yuibell",
+    "name": "Yuibell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yuibell-0-ab731be4-a835-4d07-aebe-023554b7d90c.webp",
+    "generic": false
+  },
+  {
+    "slug": "yuichan",
+    "name": "Yuichan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yuichan-0-6176e73e-3f5f-4932-96f9-107a586f8e4c.webp",
+    "generic": false
+  },
+  {
+    "slug": "yuipix",
+    "name": "Yuipix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yuipix-0-ccc21490-b247-4206-a862-b099c469f07c.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikamon",
+    "name": "Mikamon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mikamon-0-1f26eda1-523f-4ccd-b6fe-f881b9b9509f.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikaelle",
+    "name": "Mikaelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mikaelle-0-3bc6bea7-4c4f-4a6c-9964-5d390815b73e.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikabell",
+    "name": "Mikabell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mikabell-0-0f431116-cbd3-46f0-8ee1-50d6ac0e1de2.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikachan",
+    "name": "Mikachan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mikachan-0-b51bd0cb-d839-42ee-a08a-fea638e9e11a.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikapix",
+    "name": "Mikapix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mikapix-0-9b52e8de-ad26-4de1-a2be-09c2d19909f2.webp",
+    "generic": false
+  },
+  {
+    "slug": "emimon",
+    "name": "Emimon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-emimon-0-af379025-3481-4920-900b-6dae9c6a6a33.webp",
+    "generic": false
+  },
+  {
+    "slug": "emielle",
+    "name": "Emielle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-emielle-0-6758993a-ab9f-464d-adcd-ba973e5b26a5.webp",
+    "generic": false
+  },
+  {
+    "slug": "emibell",
+    "name": "Emibell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-emibell-0-9ea691c5-4a6e-4632-9d0b-04b56f0937a9.webp",
+    "generic": false
+  },
+  {
+    "slug": "emichan",
+    "name": "Emichan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-emichan-0-8a32071d-24cd-4077-91b8-d67d818fea92.webp",
+    "generic": false
+  },
+  {
+    "slug": "emipix",
+    "name": "Emipix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-emipix-0-ae14cfe9-2c7e-46cf-b194-060490676166.webp",
+    "generic": false
+  },
+  {
+    "slug": "ayamon",
+    "name": "Ayamon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-ayamon-0-01c856da-695e-4807-978e-f21c6a3a967c.webp",
+    "generic": false
+  },
+  {
+    "slug": "ayaelle",
+    "name": "Ayaelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-ayaelle-0-edae4464-8519-424c-ad80-145d8e83db61.webp",
+    "generic": false
+  },
+  {
+    "slug": "ayabell",
+    "name": "Ayabell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-ayabell-0-3c633979-8bbb-4738-a1c3-df4e2ddffc6d.webp",
+    "generic": false
+  },
+  {
+    "slug": "ayachan",
+    "name": "Ayachan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-ayachan-0-0722f8e9-646e-4e9c-b81a-26b8e9f239d6.webp",
+    "generic": false
+  },
+  {
+    "slug": "ayapix",
+    "name": "Ayapix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-ayapix-0-bf142e83-1c8b-4c61-9de8-0a2b2478fd18.webp",
+    "generic": false
+  },
+  {
+    "slug": "rikomon",
+    "name": "Rikomon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rikomon-0-7e3982fa-fcf4-4d3e-99e2-f61ed29466a7.webp",
+    "generic": false
+  },
+  {
+    "slug": "rikoelle",
+    "name": "Rikoelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rikoelle-0-7290855a-cd03-4d57-86ed-e6703f7d89b7.webp",
+    "generic": false
+  },
+  {
+    "slug": "rikobell",
+    "name": "Rikobell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rikobell-0-f2b4f2c8-396a-45c7-8b41-c128077c884e.webp",
+    "generic": false
+  },
+  {
+    "slug": "rikochan",
+    "name": "Rikochan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rikochan-0-cdf65762-5390-463e-90e5-6d4c030eff52.webp",
+    "generic": false
+  },
+  {
+    "slug": "rikopix",
+    "name": "Rikopix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rikopix-0-1b647825-6aa1-402b-8c1f-a8e62b8b73b8.webp",
+    "generic": false
+  },
+  {
+    "slug": "hinamon",
+    "name": "Hinamon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-hinamon-0-41af05df-16df-4ee0-92bd-ed2630b62737.webp",
+    "generic": false
+  },
+  {
+    "slug": "hinaelle",
+    "name": "Hinaelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-hinaelle-0-4389a3e9-d8f1-49e3-881a-6706202abc72.webp",
+    "generic": false
+  },
+  {
+    "slug": "hinabell",
+    "name": "Hinabell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-hinabell-0-c7eb3d38-695d-4cbc-b972-ad7718faacb1.webp",
+    "generic": false
+  },
+  {
+    "slug": "hinachan",
+    "name": "Hinachan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-hinachan-0-5fcb00d2-a74f-4fba-a191-6bf4dbb61e58.webp",
+    "generic": false
+  },
+  {
+    "slug": "hinapix",
+    "name": "Hinapix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-hinapix-0-38541997-2859-4edb-a2b6-8a350ae99306.webp",
+    "generic": false
+  },
+  {
+    "slug": "sakimon",
+    "name": "Sakimon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sakimon-0-4bbb5201-51f3-43f8-a8f0-05b7908839d7.webp",
+    "generic": false
+  },
+  {
+    "slug": "sakielle",
+    "name": "Sakielle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sakielle-0-2182cd29-0fe8-4850-b6f6-17f99930f1f1.webp",
+    "generic": false
+  },
+  {
+    "slug": "sakibell",
+    "name": "Sakibell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sakibell-0-a3b5c78e-6e3d-4079-9e96-6c7d45ee0d58.webp",
+    "generic": false
+  },
+  {
+    "slug": "sakichan",
+    "name": "Sakichan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sakichan-0-20e4600f-9f2d-4919-b8ae-335685848381.webp",
+    "generic": false
+  },
+  {
+    "slug": "sakipix",
+    "name": "Sakipix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sakipix-0-f582bca4-8237-4de6-91af-6b5003cd01eb.webp",
+    "generic": false
+  },
+  {
+    "slug": "noamon",
+    "name": "Noamon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-noamon-0-ee3de3d1-62a6-4502-a14f-b50e958c04f2.webp",
+    "generic": false
+  },
+  {
+    "slug": "noaelle",
+    "name": "Noaelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-noaelle-0-f80c8e58-7677-42fd-bac9-933160c83633.webp",
+    "generic": false
+  },
+  {
+    "slug": "noabell",
+    "name": "Noabell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-noabell-0-b3baa586-7cb6-4032-854a-d149c4c65446.webp",
+    "generic": false
+  },
+  {
+    "slug": "noachan",
+    "name": "Noachan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-noachan-0-2b315fc5-f7b7-426e-935a-4e7642f05301.webp",
+    "generic": false
+  },
+  {
+    "slug": "noapix",
+    "name": "Noapix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-noapix-0-346278d2-3977-44b5-9898-19b9741da9d9.webp",
+    "generic": false
+  },
+  {
+    "slug": "reimon",
+    "name": "Reimon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-reimon-0-40861758-2442-45e0-b830-9209339fd83d.webp",
+    "generic": false
+  },
+  {
+    "slug": "reielle",
+    "name": "Reielle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-reielle-0-502f1144-3e90-4aa7-8cd6-08fe0f8682f5.webp",
+    "generic": false
+  },
+  {
+    "slug": "reibell",
+    "name": "Reibell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-reibell-0-55ce7918-9529-4930-b31c-dcabaca3fb9e.webp",
+    "generic": false
+  },
+  {
+    "slug": "reichan",
+    "name": "Reichan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-reichan-0-ca857d74-b9f4-4367-b5f9-c293f6014fe8.webp",
+    "generic": false
+  },
+  {
+    "slug": "reipix",
+    "name": "Reipix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-reipix-0-6f4070ca-ee83-44ab-b7cb-872d73764f48.webp",
+    "generic": false
+  },
+  {
+    "slug": "kanamon",
+    "name": "Kanamon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kanamon-0-95218347-743b-4e3a-8003-ac4692d2665d.webp",
+    "generic": false
+  },
+  {
+    "slug": "kanaelle",
+    "name": "Kanaelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kanaelle-0-43070539-ec50-4c78-9b10-964b164281e2.webp",
+    "generic": false
+  },
+  {
+    "slug": "kanabell",
+    "name": "Kanabell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kanabell-0-9400cb65-3f10-4658-abb5-697a2431570f.webp",
+    "generic": false
+  },
+  {
+    "slug": "kanachan",
+    "name": "Kanachan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kanachan-0-5fb8504a-4236-41fe-85a8-b1fc034256bc.webp",
+    "generic": false
+  },
+  {
+    "slug": "kanapix",
+    "name": "Kanapix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kanapix-0-f6d01a82-ab66-4352-b36c-4917c4290278.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikimon",
+    "name": "Mikimon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mikimon-0-370304f5-3356-45d6-a9e2-c986476f19ef.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikielle",
+    "name": "Mikielle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mikielle-0-8a84c051-c46c-4b0c-8ccf-fb9a929aa70d.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikibell",
+    "name": "Mikibell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mikibell-0-36f166e5-5ae7-4e75-99da-79520fe0b60c.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikichan",
+    "name": "Mikichan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mikichan-0-b1fe2893-e96e-4303-a970-9c634084d0f7.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikipix",
+    "name": "Mikipix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mikipix-0-7b9d3c5c-9c48-41ca-8835-6b18e06d783f.webp",
+    "generic": false
+  },
+  {
+    "slug": "yunamon",
+    "name": "Yunamon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yunamon-0-768e3497-9720-405d-91ac-6ee97f969d31.webp",
+    "generic": false
+  },
+  {
+    "slug": "yunaelle",
+    "name": "Yunaelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yunaelle-0-33f34b5e-e3b9-48de-bda3-99fb97e17a47.webp",
+    "generic": false
+  },
+  {
+    "slug": "yunabell",
+    "name": "Yunabell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yunabell-0-ea51ac47-3350-4aa3-98d4-78968c24b11e.webp",
+    "generic": false
+  },
+  {
+    "slug": "yunachan",
+    "name": "Yunachan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yunachan-0-efcc2c25-388a-44c5-a532-eb47640f7a64.webp",
+    "generic": false
+  },
+  {
+    "slug": "yunapix",
+    "name": "Yunapix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-yunapix-0-8d99588e-03e4-4b14-89dd-585fc6da321d.webp",
+    "generic": false
+  },
+  {
+    "slug": "amimon",
+    "name": "Amimon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-amimon-0-b36aaa33-81d1-4d4f-8fbe-c3b0bc6ef74a.webp",
+    "generic": false
+  },
+  {
+    "slug": "amielle",
+    "name": "Amielle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-amielle-0-62cd4af5-1f29-431e-b47a-9c98ca54892e.webp",
+    "generic": false
+  },
+  {
+    "slug": "amibell",
+    "name": "Amibell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-amibell-0-be7b74fb-94c9-4ba1-839d-fe95bfc20c0f.webp",
+    "generic": false
+  },
+  {
+    "slug": "amichan",
+    "name": "Amichan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-amichan-0-bc62faa4-92d4-44ee-a315-9656deb340bd.webp",
+    "generic": false
+  },
+  {
+    "slug": "amipix",
+    "name": "Amipix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-amipix-0-39e84efd-8f9e-4343-8508-f77bef3dbc74.webp",
+    "generic": false
+  },
+  {
+    "slug": "erimon",
+    "name": "Erimon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-erimon-0-142462f1-cc26-4c74-aa81-d5c08a6793c7.webp",
+    "generic": false
+  },
+  {
+    "slug": "erielle",
+    "name": "Erielle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-erielle-0-0d0f72d7-36ae-41c1-83f6-6e54e887ca87.webp",
+    "generic": false
+  },
+  {
+    "slug": "eribell",
+    "name": "Eribell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-eribell-0-f521e52f-5190-48f6-80af-01e08b7cbe95.webp",
+    "generic": false
+  },
+  {
+    "slug": "erichan",
+    "name": "Erichan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-erichan-0-af2d6202-93c7-4736-98ec-62bc3b0908ad.webp",
+    "generic": false
+  },
+  {
+    "slug": "eripix",
+    "name": "Eripix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-eripix-0-8415c3ea-de04-4555-9320-bff372bc0ea3.webp",
+    "generic": false
+  },
+  {
+    "slug": "maomon",
+    "name": "Maomon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-maomon-0-686ba2ec-0d91-44e0-b3c2-96510a3d3b1a.webp",
+    "generic": false
+  },
+  {
+    "slug": "maoelle",
+    "name": "Maoelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-maoelle-0-9698d222-0b76-494e-90cf-deb2b053f9cc.webp",
+    "generic": false
+  },
+  {
+    "slug": "maobell",
+    "name": "Maobell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-maobell-0-cf63036c-4a14-49d6-8ca0-f4e141be82f8.webp",
+    "generic": false
+  },
+  {
+    "slug": "maochan",
+    "name": "Maochan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-maochan-0-e71de4bc-476c-4c86-8431-cf6568852909.webp",
+    "generic": false
+  },
+  {
+    "slug": "maopix",
+    "name": "Maopix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-maopix-0-b3f71397-fd27-410b-aa7c-983661bca6af.webp",
+    "generic": false
+  },
+  {
+    "slug": "naomon",
+    "name": "Naomon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-naomon-0-89ad1b8a-ea40-4612-aba3-da90e2b47eaf.webp",
+    "generic": false
+  },
+  {
+    "slug": "naoelle",
+    "name": "Naoelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-naoelle-0-28e80090-e114-4a02-beb7-1c718b11c1cc.webp",
+    "generic": false
+  },
+  {
+    "slug": "naobell",
+    "name": "Naobell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-naobell-0-d57432fd-9b91-4751-a4ff-1ccb5be6b36c.webp",
+    "generic": false
+  },
+  {
+    "slug": "naochan",
+    "name": "Naochan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-naochan-0-adc7954f-54b1-4ea4-a614-491922721612.webp",
+    "generic": false
+  },
+  {
+    "slug": "naopix",
+    "name": "Naopix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-naopix-0-b2363ebd-b21b-4a36-a247-f4d44e855842.webp",
+    "generic": false
+  },
+  {
+    "slug": "rinamon",
+    "name": "Rinamon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rinamon-0-a2a25f6a-145c-4901-bfcf-b1d70e47e9a0.webp",
+    "generic": false
+  },
+  {
+    "slug": "rinaelle",
+    "name": "Rinaelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rinaelle-0-f1556579-f1e7-4418-a2b0-6861877c4495.webp",
+    "generic": false
+  },
+  {
+    "slug": "rinabell",
+    "name": "Rinabell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rinabell-0-93b8eed1-95a6-450e-bf08-de2c641f84b4.webp",
+    "generic": false
+  },
+  {
+    "slug": "rinachan",
+    "name": "Rinachan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rinachan-0-33cc3eef-e72a-4d4f-8310-77ee3891fa0a.webp",
+    "generic": false
+  },
+  {
+    "slug": "rinapix",
+    "name": "Rinapix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rinapix-0-78984022-443e-4587-aea9-fa1bb583f800.webp",
+    "generic": false
+  },
+  {
+    "slug": "sayomon",
+    "name": "Sayomon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sayomon-0-21d4bc1b-bde5-469e-b17b-8f9df314c5ec.webp",
+    "generic": false
+  },
+  {
+    "slug": "sayoelle",
+    "name": "Sayoelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sayoelle-0-aa1a5dd2-2145-401e-8980-82d7396b037e.webp",
+    "generic": false
+  },
+  {
+    "slug": "sayobell",
+    "name": "Sayobell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sayobell-0-e065e3b0-d292-4ba0-bba0-a4718705cba1.webp",
+    "generic": false
+  },
+  {
+    "slug": "sayochan",
+    "name": "Sayochan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sayochan-0-3f4c3f84-4eb1-4e3f-9667-4981508c7fba.webp",
+    "generic": false
+  },
+  {
+    "slug": "sayopix",
+    "name": "Sayopix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sayopix-0-49f1f1e5-fbc9-4231-a674-79040e5e8082.webp",
+    "generic": false
+  },
+  {
+    "slug": "kahomon",
+    "name": "Kahomon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kahomon-0-a2686011-89a8-4dbb-8aa5-0740ab182e5c.webp",
+    "generic": false
+  },
+  {
+    "slug": "kahoelle",
+    "name": "Kahoelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kahoelle-0-ea6362b5-c1c0-4a84-b79f-8e08878210eb.webp",
+    "generic": false
+  },
+  {
+    "slug": "kahobell",
+    "name": "Kahobell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kahobell-0-6871aafb-31ee-4b48-99c0-b5afd90b1929.webp",
+    "generic": false
+  },
+  {
+    "slug": "kahochan",
+    "name": "Kahochan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kahochan-0-86eda865-db4f-46cd-b8c8-4e443135b7d7.webp",
+    "generic": false
+  },
+  {
+    "slug": "kahopix",
+    "name": "Kahopix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-kahopix-0-f7b25c4a-8dde-47be-bcd1-c2a2d5138e66.webp",
+    "generic": false
+  },
+  {
+    "slug": "miumon",
+    "name": "Miumon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-miumon-0-40b0e563-626a-4ac5-864f-d68838859185.webp",
+    "generic": false
+  },
+  {
+    "slug": "miuelle",
+    "name": "Miuelle",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-miuelle-0-489481f8-afc1-42c6-a186-5dded284f557.webp",
+    "generic": false
+  },
+  {
+    "slug": "miubell",
+    "name": "Miubell",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-miubell-0-dff70d0b-5567-4d3f-b27a-8870260cc745.webp",
+    "generic": false
+  },
+  {
+    "slug": "miuchan",
+    "name": "Miuchan",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-miuchan-0-8e980c27-89da-42f1-8091-1326131f9570.webp",
+    "generic": false
+  },
+  {
+    "slug": "miupix",
+    "name": "Miupix",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-miupix-0-cd667386-177e-4f47-b723-e99b88aa10bd.webp",
+    "generic": false
+  },
+  {
+    "slug": "aikomon",
+    "name": "Aikomon",
+    "team": "School",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aikomon-0-f0552c6f-21d2-4456-827a-d48188860eeb.webp",
+    "generic": false
+  },
+  {
+    "slug": "florabell",
+    "name": "Florabell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-florabell-0-d3096e66-8b5a-4c7d-ad77-221f23be234e.webp",
+    "generic": false
+  },
+  {
+    "slug": "florawing",
+    "name": "Florawing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-florawing-0-08b6081d-1634-4d50-8dbf-b0bb8acfaf36.webp",
+    "generic": false
+  },
+  {
+    "slug": "floralight",
+    "name": "Floralight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-floralight-0-26e97695-b286-461f-8331-0ad4d9ef425b.webp",
+    "generic": false
+  },
+  {
+    "slug": "florabloom",
+    "name": "Florabloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-florabloom-0-6f4341d1-881b-46a8-82fe-5fbcabc4f981.webp",
+    "generic": false
+  },
+  {
+    "slug": "florasprite",
+    "name": "Florasprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-florasprite-0-d4d1ff4e-9cf7-49c1-ab9e-8d1b21b55966.webp",
+    "generic": false
+  },
+  {
+    "slug": "petalbell",
+    "name": "Petalbell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-petalbell-0-07202dd4-fdac-4c36-b57f-b6bf1769f12c.webp",
+    "generic": false
+  },
+  {
+    "slug": "petalwing",
+    "name": "Petalwing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-petalwing-0-aaaec4c3-d135-41fb-860e-5243ce4e0848.webp",
+    "generic": false
+  },
+  {
+    "slug": "petallight",
+    "name": "Petallight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-petallight-0-f1c37866-2a1c-4806-a23a-2c6fe922cbaa.webp",
+    "generic": false
+  },
+  {
+    "slug": "petalbloom",
+    "name": "Petalbloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-petalbloom-0-2e02f525-4df0-43c6-93dc-0dc160a1bede.webp",
+    "generic": false
+  },
+  {
+    "slug": "petalsprite",
+    "name": "Petalsprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-petalsprite-0-9ce046a9-2750-48ef-a30b-3c77e3560344.webp",
+    "generic": false
+  },
+  {
+    "slug": "twinklebell",
+    "name": "Twinklebell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-twinklebell-0-e9aabd10-6ced-4e62-abdd-55dc367e9102.webp",
+    "generic": false
+  },
+  {
+    "slug": "twinklewing",
+    "name": "Twinklewing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-twinklewing-0-609380a3-b25b-4fa5-b1d7-f942e4c0b288.webp",
+    "generic": false
+  },
+  {
+    "slug": "twinklelight",
+    "name": "Twinklelight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-twinklelight-0-ce574d38-37d4-428b-8ecf-3bf41cf99e20.webp",
+    "generic": false
+  },
+  {
+    "slug": "twinklebloom",
+    "name": "Twinklebloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-twinklebloom-0-0169ebab-0b75-4185-a93c-022f2ec6f8cb.webp",
+    "generic": false
+  },
+  {
+    "slug": "twinklesprite",
+    "name": "Twinklesprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-twinklesprite-0-c6064b11-74a0-4567-aab7-8a6d4bdccd10.webp",
+    "generic": false
+  },
+  {
+    "slug": "dewbell",
+    "name": "Dewbell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-dewbell-0-3462a395-dce5-45d7-a4bc-992fc10cad65.webp",
+    "generic": false
+  },
+  {
+    "slug": "dewwing",
+    "name": "Dewwing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-dewwing-0-6bef6bf2-392a-47db-913b-758ac77d6790.webp",
+    "generic": false
+  },
+  {
+    "slug": "dewlight",
+    "name": "Dewlight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-dewlight-0-1df92eb1-9bd1-40b6-8da0-02d890607921.webp",
+    "generic": false
+  },
+  {
+    "slug": "dewbloom",
+    "name": "Dewbloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-dewbloom-0-87f5890f-9cb3-4b38-9448-c9af4c4930c4.webp",
+    "generic": false
+  },
+  {
+    "slug": "dewsprite",
+    "name": "Dewsprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-dewsprite-0-ec5c0c3d-6786-4acd-a8c5-b0fdd7eb0ef5.webp",
+    "generic": false
+  },
+  {
+    "slug": "blossombell",
+    "name": "Blossombell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-blossombell-0-4cbed80b-dc73-4ceb-a3e8-b1c1ae80afb1.webp",
+    "generic": false
+  },
+  {
+    "slug": "blossomwing",
+    "name": "Blossomwing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-blossomwing-0-818b9201-427c-4713-93a1-b601d24792ea.webp",
+    "generic": false
+  },
+  {
+    "slug": "blossomlight",
+    "name": "Blossomlight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-blossomlight-0-3b4cae50-910e-4517-9d1d-82eb70b7ac0c.webp",
+    "generic": false
+  },
+  {
+    "slug": "blossombloom",
+    "name": "Blossombloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-blossombloom-0-8815880e-6c76-4cdb-8094-f9b8f49b6e01.webp",
+    "generic": false
+  },
+  {
+    "slug": "blossomsprite",
+    "name": "Blossomsprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-blossomsprite-0-d7fd0541-4ea4-4c06-b0a7-db3234a4224e.webp",
+    "generic": false
+  },
+  {
+    "slug": "wispbell",
+    "name": "Wispbell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-wispbell-0-c753a233-e5bb-4e80-9e8f-7555e877bf7c.webp",
+    "generic": false
+  },
+  {
+    "slug": "wispwing",
+    "name": "Wispwing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-wispwing-0-32f2756c-6056-4d58-988c-e211984bda04.webp",
+    "generic": false
+  },
+  {
+    "slug": "wisplight",
+    "name": "Wisplight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-wisplight-0-21b31ea3-e439-4f63-bbbd-2905b5feaa57.webp",
+    "generic": false
+  },
+  {
+    "slug": "wispbloom",
+    "name": "Wispbloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-wispbloom-0-c25c66e9-f7e4-46a8-8e1e-d408d7bd7fce.webp",
+    "generic": false
+  },
+  {
+    "slug": "wispsprite",
+    "name": "Wispsprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-wispsprite-0-098dfcb2-4f4c-4ec2-adf4-08e95cf9d10c.webp",
+    "generic": false
+  },
+  {
+    "slug": "glimmerbell",
+    "name": "Glimmerbell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-glimmerbell-0-368b62d5-cfd4-457d-8d88-47bdfee824ba.webp",
+    "generic": false
+  },
+  {
+    "slug": "glimmerwing",
+    "name": "Glimmerwing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-glimmerwing-0-6a46c349-94db-450d-9406-08ce33dc3327.webp",
+    "generic": false
+  },
+  {
+    "slug": "glimmerlight",
+    "name": "Glimmerlight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-glimmerlight-0-27704a13-348b-43e1-838c-f3f1bbb9e76c.webp",
+    "generic": false
+  },
+  {
+    "slug": "glimmerbloom",
+    "name": "Glimmerbloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-glimmerbloom-0-a340cb6b-3986-40f4-bd64-c4c63bd66ff9.webp",
+    "generic": false
+  },
+  {
+    "slug": "glimmersprite",
+    "name": "Glimmersprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-glimmersprite-0-c99c5238-ad93-4b65-8bd8-b36d732d20fe.webp",
+    "generic": false
+  },
+  {
+    "slug": "fayebell",
+    "name": "Fayebell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-fayebell-0-6bbc779f-7f3a-4d37-8085-a238b5cd28bf.webp",
+    "generic": false
+  },
+  {
+    "slug": "fayewing",
+    "name": "Fayewing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-fayewing-0-f6ceceee-2e25-49ab-833d-d36ac812d231.webp",
+    "generic": false
+  },
+  {
+    "slug": "fayelight",
+    "name": "Fayelight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-fayelight-0-3108cafa-21f9-481e-b670-bd3650c3b669.webp",
+    "generic": false
+  },
+  {
+    "slug": "fayebloom",
+    "name": "Fayebloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-fayebloom-0-469a7742-e880-4221-8783-bdb1c2db386e.webp",
+    "generic": false
+  },
+  {
+    "slug": "fayesprite",
+    "name": "Fayesprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-fayesprite-0-93069959-a4ed-477f-b051-aa63284fb259.webp",
+    "generic": false
+  },
+  {
+    "slug": "pixiebell",
+    "name": "Pixiebell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-pixiebell-0-34b8b35e-2d28-4324-bcc3-a204da9c178d.webp",
+    "generic": false
+  },
+  {
+    "slug": "pixiewing",
+    "name": "Pixiewing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-pixiewing-0-336bde63-bdcc-4316-a879-6f5c1557d912.webp",
+    "generic": false
+  },
+  {
+    "slug": "pixielight",
+    "name": "Pixielight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-pixielight-0-5d756988-7ca8-40c9-ad99-23017518ce01.webp",
+    "generic": false
+  },
+  {
+    "slug": "pixiebloom",
+    "name": "Pixiebloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-pixiebloom-0-90c53375-7eed-48d9-9aa0-69d29f9b1294.webp",
+    "generic": false
+  },
+  {
+    "slug": "pixiesprite",
+    "name": "Pixiesprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-pixiesprite-0-d1737d75-43e1-4c11-8376-462b4cfe1a24.webp",
+    "generic": false
+  },
+  {
+    "slug": "lumabell",
+    "name": "Lumabell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lumabell-0-83990594-fc49-47ea-bbcf-f0c6e1a1b186.webp",
+    "generic": false
+  },
+  {
+    "slug": "lumawing",
+    "name": "Lumawing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lumawing-0-35c1609f-88ad-42ae-9e41-8bdaeca7d4b3.webp",
+    "generic": false
+  },
+  {
+    "slug": "lumalight",
+    "name": "Lumalight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lumalight-0-c86b87b9-cf30-43b3-a78c-73c37012da5c.webp",
+    "generic": false
+  },
+  {
+    "slug": "lumabloom",
+    "name": "Lumabloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lumabloom-0-2bae37c8-d892-464e-979b-a1473b06bcca.webp",
+    "generic": false
+  },
+  {
+    "slug": "lumasprite",
+    "name": "Lumasprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lumasprite-0-535d3348-b01d-4a9e-b84c-f2b54a5e4ba4.webp",
+    "generic": false
+  },
+  {
+    "slug": "stellabell",
+    "name": "Stellabell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-stellabell-0-4efbc360-8f35-48fc-92f7-b11354cefad9.webp",
+    "generic": false
+  },
+  {
+    "slug": "stellawing",
+    "name": "Stellawing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-stellawing-0-63da03ba-4357-4959-8b6f-388385f3db23.webp",
+    "generic": false
+  },
+  {
+    "slug": "stellalight",
+    "name": "Stellalight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-stellalight-0-732a26e8-9796-4974-948e-5660bdd668f3.webp",
+    "generic": false
+  },
+  {
+    "slug": "stellabloom",
+    "name": "Stellabloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-stellabloom-0-3fa8c4da-db87-47d4-8ff5-8b522f3ec6fb.webp",
+    "generic": false
+  },
+  {
+    "slug": "stellasprite",
+    "name": "Stellasprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-stellasprite-0-d9dd4d04-a893-4f61-a152-79d17c1bf40e.webp",
+    "generic": false
+  },
+  {
+    "slug": "aurorabell",
+    "name": "Aurorabell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aurorabell-0-2eee1309-2602-4739-9f75-3047cf274089.webp",
+    "generic": false
+  },
+  {
+    "slug": "aurorawing",
+    "name": "Aurorawing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aurorawing-0-bb7a8d78-7904-4ccc-b327-3e62be599c72.webp",
+    "generic": false
+  },
+  {
+    "slug": "auroralight",
+    "name": "Auroralight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-auroralight-0-072acb1f-3a7c-4882-9318-972045d472ee.webp",
+    "generic": false
+  },
+  {
+    "slug": "aurorabloom",
+    "name": "Aurorabloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aurorabloom-0-f6c36da4-ee67-434a-a632-4d7d1c659049.webp",
+    "generic": false
+  },
+  {
+    "slug": "aurorasprite",
+    "name": "Aurorasprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aurorasprite-0-e314a0c8-7ba4-4ae8-8061-41aeab44c747.webp",
+    "generic": false
+  },
+  {
+    "slug": "celestbell",
+    "name": "Celestbell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-celestbell-0-2a803dbe-7152-4f08-a991-0b634308dd14.webp",
+    "generic": false
+  },
+  {
+    "slug": "celestwing",
+    "name": "Celestwing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-celestwing-0-70ef3867-14b7-426e-ae0b-d40ca0f4a4f8.webp",
+    "generic": false
+  },
+  {
+    "slug": "celestlight",
+    "name": "Celestlight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-celestlight-0-1eb7994e-d808-466b-b314-1363a1b4752c.webp",
+    "generic": false
+  },
+  {
+    "slug": "celestbloom",
+    "name": "Celestbloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-celestbloom-0-b2035fde-8eac-42f8-ae5c-f2a1a8e58c54.webp",
+    "generic": false
+  },
+  {
+    "slug": "celestsprite",
+    "name": "Celestsprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-celestsprite-0-b1ee63fe-8d8e-4c26-997f-2d317f7620cb.webp",
+    "generic": false
+  },
+  {
+    "slug": "irisbell",
+    "name": "Irisbell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-irisbell-0-12c057fe-ac14-472e-9ec9-d3e7c70e8721.webp",
+    "generic": false
+  },
+  {
+    "slug": "iriswing",
+    "name": "Iriswing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-iriswing-0-27b1111c-4428-4a10-b3c3-fa0cf1e07757.webp",
+    "generic": false
+  },
+  {
+    "slug": "irislight",
+    "name": "Irislight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-irislight-0-46b468d1-2bd9-4550-9dbc-d30ad4749247.webp",
+    "generic": false
+  },
+  {
+    "slug": "irisbloom",
+    "name": "Irisbloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-irisbloom-0-3ab30afb-09e3-4275-bc93-a310f80cc37b.webp",
+    "generic": false
+  },
+  {
+    "slug": "irissprite",
+    "name": "Irissprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-irissprite-0-dac0793f-d124-4a35-a57d-00e3df4eeb36.webp",
+    "generic": false
+  },
+  {
+    "slug": "violetbell",
+    "name": "Violetbell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-violetbell-0-218f74ea-87b7-4a3d-9602-9122ac90edfa.webp",
+    "generic": false
+  },
+  {
+    "slug": "violetwing",
+    "name": "Violetwing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-violetwing-0-c3056cb2-5942-4c00-9fdd-84437f2ae7d9.webp",
+    "generic": false
+  },
+  {
+    "slug": "violetlight",
+    "name": "Violetlight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-violetlight-0-3b23e0ac-f9a8-4655-b236-2e3ab9e92ce0.webp",
+    "generic": false
+  },
+  {
+    "slug": "violetbloom",
+    "name": "Violetbloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-violetbloom-0-955d5f14-e90f-4c78-b5da-c1a03f0313c7.webp",
+    "generic": false
+  },
+  {
+    "slug": "violetsprite",
+    "name": "Violetsprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-violetsprite-0-91007f46-0d1b-4b94-9935-aa0cb1a24716.webp",
+    "generic": false
+  },
+  {
+    "slug": "rosiebell",
+    "name": "Rosiebell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rosiebell-0-4cdc1443-29f3-4eea-bdbf-30ba3e920376.webp",
+    "generic": false
+  },
+  {
+    "slug": "rosiewing",
+    "name": "Rosiewing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rosiewing-0-2b2ebd49-b900-44b7-a004-008d5efed014.webp",
+    "generic": false
+  },
+  {
+    "slug": "rosielight",
+    "name": "Rosielight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rosielight-0-1c788c27-9421-4235-b057-bf629761856e.webp",
+    "generic": false
+  },
+  {
+    "slug": "rosiebloom",
+    "name": "Rosiebloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rosiebloom-0-e9794ce0-aebd-47ad-a00b-97d3cfd95713.webp",
+    "generic": false
+  },
+  {
+    "slug": "rosiesprite",
+    "name": "Rosiesprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rosiesprite-0-4715c26f-36bf-4a1c-b0c8-696e88aa4f68.webp",
+    "generic": false
+  },
+  {
+    "slug": "daisybell",
+    "name": "Daisybell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-daisybell-0-32e65952-dcc2-469b-bb79-a9a55ca01928.webp",
+    "generic": false
+  },
+  {
+    "slug": "daisywing",
+    "name": "Daisywing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-daisywing-0-97538ecc-4193-4034-9792-d83ebdb37ddb.webp",
+    "generic": false
+  },
+  {
+    "slug": "daisylight",
+    "name": "Daisylight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-daisylight-0-75ffc8e0-2b8c-4ab7-8adc-3bfc69fd2308.webp",
+    "generic": false
+  },
+  {
+    "slug": "daisybloom",
+    "name": "Daisybloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-daisybloom-0-1eb828b0-a317-48be-9f1e-2bffeca64950.webp",
+    "generic": false
+  },
+  {
+    "slug": "daisysprite",
+    "name": "Daisysprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-daisysprite-0-9b289a86-1073-4a06-8525-916a32220bf8.webp",
+    "generic": false
+  },
+  {
+    "slug": "lilybell",
+    "name": "Lilybell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lilybell-0-cce60d8e-2064-4ce2-b9bc-5351a9eabaca.webp",
+    "generic": false
+  },
+  {
+    "slug": "lilywing",
+    "name": "Lilywing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lilywing-0-47c7e0a8-14ea-423e-8f9b-eceae7ef166a.webp",
+    "generic": false
+  },
+  {
+    "slug": "lilylight",
+    "name": "Lilylight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lilylight-0-9a47a355-bf8c-4eb7-b625-253ec9b33a49.webp",
+    "generic": false
+  },
+  {
+    "slug": "lilybloom",
+    "name": "Lilybloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lilybloom-0-74fc9a81-8ab7-42a2-a739-a95b6310c680.webp",
+    "generic": false
+  },
+  {
+    "slug": "lilysprite",
+    "name": "Lilysprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lilysprite-0-a1a98dd4-a9b5-4e5e-982c-d3b600b939b6.webp",
+    "generic": false
+  },
+  {
+    "slug": "poppybell",
+    "name": "Poppybell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-poppybell-0-37ef28a6-fd8d-4bce-b455-90b1ff1950c3.webp",
+    "generic": false
+  },
+  {
+    "slug": "poppywing",
+    "name": "Poppywing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-poppywing-0-08973efb-3f74-4798-acbf-a31c59b869f8.webp",
+    "generic": false
+  },
+  {
+    "slug": "poppylight",
+    "name": "Poppylight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-poppylight-0-231ed5da-4966-4e27-abad-15118a55b461.webp",
+    "generic": false
+  },
+  {
+    "slug": "poppybloom",
+    "name": "Poppybloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-poppybloom-0-f7993514-aea9-43a2-9f95-7f6c0fb3fd7f.webp",
+    "generic": false
+  },
+  {
+    "slug": "poppysprite",
+    "name": "Poppysprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-poppysprite-0-8ba0692c-ac37-4553-b417-aa6de8bd10bb.webp",
+    "generic": false
+  },
+  {
+    "slug": "merrybell",
+    "name": "Merrybell",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-merrybell-0-c26635f8-f35c-42e4-b494-fec08f590169.webp",
+    "generic": false
+  },
+  {
+    "slug": "merrywing",
+    "name": "Merrywing",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-merrywing-0-b3866985-fe4e-4f32-b6c2-98657bfce2c1.webp",
+    "generic": false
+  },
+  {
+    "slug": "merrylight",
+    "name": "Merrylight",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-merrylight-0-6dd1b0cb-1df3-4427-8073-59da024ba746.webp",
+    "generic": false
+  },
+  {
+    "slug": "merrybloom",
+    "name": "Merrybloom",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-merrybloom-0-8b870338-9f0b-44bb-9b7b-afba56dee4e6.webp",
+    "generic": false
+  },
+  {
+    "slug": "merrysprite",
+    "name": "Merrysprite",
+    "team": "Fairy",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-merrysprite-0-9e8d0428-dbe7-401a-9afc-7e26c649d496.webp",
+    "generic": false
+  },
+  {
+    "slug": "aquamon",
+    "name": "Aquamon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aquamon-0-83e74cde-2110-47f7-81d6-6b83696dcfe8.webp",
+    "generic": false
+  },
+  {
+    "slug": "aquaelle",
+    "name": "Aquaelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aquaelle-0-09513b18-a3f0-446d-a2b3-751920719522.webp",
+    "generic": false
+  },
+  {
+    "slug": "aquabell",
+    "name": "Aquabell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aquabell-0-b1b4b2b5-6d22-4835-9931-5b04b619ef9e.webp",
+    "generic": false
+  },
+  {
+    "slug": "aquacrown",
+    "name": "Aquacrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aquacrown-0-ee80263b-a4cb-4c54-ba0f-6151e01cb25d.webp",
+    "generic": false
+  },
+  {
+    "slug": "aquastar",
+    "name": "Aquastar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-aquastar-0-12395adb-24b2-4bac-88ec-c3351984883a.webp",
+    "generic": false
+  },
+  {
+    "slug": "marinamon",
+    "name": "Marinamon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-marinamon-0-f0237175-f7be-42c5-9123-56a2c3dbc15e.webp",
+    "generic": false
+  },
+  {
+    "slug": "marinaelle",
+    "name": "Marinaelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-marinaelle-0-8a77d839-10db-4164-b427-77a9d1ff8b2d.webp",
+    "generic": false
+  },
+  {
+    "slug": "marinabell",
+    "name": "Marinabell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-marinabell-0-e57ebb31-7eab-43bb-a7bc-c29f45148f50.webp",
+    "generic": false
+  },
+  {
+    "slug": "marinacrown",
+    "name": "Marinacrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-marinacrown-0-5931e085-84ae-49b9-b577-5b127c09dfc2.webp",
+    "generic": false
+  },
+  {
+    "slug": "marinastar",
+    "name": "Marinastar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-marinastar-0-5dc2f912-5885-4682-9192-b431a4b3c6cd.webp",
+    "generic": false
+  },
+  {
+    "slug": "celestemon",
+    "name": "Celestemon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-celestemon-0-3058fbfd-a134-4e3c-adf6-17c4791a4cdf.webp",
+    "generic": false
+  },
+  {
+    "slug": "celesteelle",
+    "name": "Celesteelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-celesteelle-0-da9d43d6-4543-4ae5-b035-119add365aec.webp",
+    "generic": false
+  },
+  {
+    "slug": "celestebell",
+    "name": "Celestebell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-celestebell-0-7246e450-4405-46a0-b9cf-bd7222c9277d.webp",
+    "generic": false
+  },
+  {
+    "slug": "celestecrown",
+    "name": "Celestecrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-celestecrown-0-1cbf539f-9fb9-488d-b03a-0a35e67d3aa2.webp",
+    "generic": false
+  },
+  {
+    "slug": "celestestar",
+    "name": "Celestestar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-celestestar-0-bdfe55de-7682-448c-a3dd-272b4ff85cf5.webp",
+    "generic": false
+  },
+  {
+    "slug": "sapphiremon",
+    "name": "Sapphiremon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sapphiremon-0-b2ecd0b2-4c8d-477e-be2e-c82509f67300.webp",
+    "generic": false
+  },
+  {
+    "slug": "sapphireelle",
+    "name": "Sapphireelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sapphireelle-0-19a9c4d0-8160-49a4-bdf8-91e7f3b3a936.webp",
+    "generic": false
+  },
+  {
+    "slug": "sapphirebell",
+    "name": "Sapphirebell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sapphirebell-0-3d2c231e-6232-4e41-9eb5-3481f3fb4719.webp",
+    "generic": false
+  },
+  {
+    "slug": "sapphirecrown",
+    "name": "Sapphirecrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sapphirecrown-0-b59bad3c-e2d5-4e6b-aafe-75eb629b0ea7.webp",
+    "generic": false
+  },
+  {
+    "slug": "sapphirestar",
+    "name": "Sapphirestar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-sapphirestar-0-ceff6478-6f65-4527-a14f-5776c168acff.webp",
+    "generic": false
+  },
+  {
+    "slug": "azuremon",
+    "name": "Azuremon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-azuremon-0-0d2b93a4-412d-419d-93e3-f0dd5385d88a.webp",
+    "generic": false
+  },
+  {
+    "slug": "azureelle",
+    "name": "Azureelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-azureelle-0-9907f4d4-9fd6-4404-b1f4-4521f7727544.webp",
+    "generic": false
+  },
+  {
+    "slug": "azurebell",
+    "name": "Azurebell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-azurebell-0-e2559aed-a60f-4a59-8624-a8293ee35b61.webp",
+    "generic": false
+  },
+  {
+    "slug": "azurecrown",
+    "name": "Azurecrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-azurecrown-0-59ff68af-7e96-4edf-9dde-1ce7956475e6.webp",
+    "generic": false
+  },
+  {
+    "slug": "azurestar",
+    "name": "Azurestar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-azurestar-0-757d7a07-c118-4024-8056-28a3ce334d93.webp",
+    "generic": false
+  },
+  {
+    "slug": "mistymon",
+    "name": "Mistymon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mistymon-0-eeb3e119-7bac-4a51-af97-4919928af047.webp",
+    "generic": false
+  },
+  {
+    "slug": "mistyelle",
+    "name": "Mistyelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mistyelle-0-6d0faca3-405c-43f6-bcbb-08778878e74c.webp",
+    "generic": false
+  },
+  {
+    "slug": "mistybell",
+    "name": "Mistybell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mistybell-0-c3e0dd8f-c552-468e-8054-e643bd320eac.webp",
+    "generic": false
+  },
+  {
+    "slug": "mistycrown",
+    "name": "Mistycrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mistycrown-0-5c1909f0-f843-449a-86c2-c7b42b5f39f0.webp",
+    "generic": false
+  },
+  {
+    "slug": "mistystar",
+    "name": "Mistystar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-mistystar-0-8a9565b7-a2b9-431d-908b-43fce9c41374.webp",
+    "generic": false
+  },
+  {
+    "slug": "lunamon",
+    "name": "Lunamon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lunamon-0-01e7a76e-d503-4e8f-b8e2-dba91f6dfbd1.webp",
+    "generic": false
+  },
+  {
+    "slug": "lunaelle",
+    "name": "Lunaelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lunaelle-0-cfbf81e3-99f7-4bec-b8c2-3ca08ce99dfb.webp",
+    "generic": false
+  },
+  {
+    "slug": "lunabell",
+    "name": "Lunabell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lunabell-0-50e47c36-50fc-400d-a741-9380b3a097b4.webp",
+    "generic": false
+  },
+  {
+    "slug": "lunacrown",
+    "name": "Lunacrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lunacrown-0-3a90e96b-5812-46ff-b884-cf0a977f3927.webp",
+    "generic": false
+  },
+  {
+    "slug": "lunastar",
+    "name": "Lunastar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-lunastar-0-a6e6f77a-38a6-430b-93a9-a8b9eb65d5c6.webp",
+    "generic": false
+  },
+  {
+    "slug": "serenamon",
+    "name": "Serenamon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-serenamon-0-099f59c3-c296-4651-a9ca-4bed56e23551.webp",
+    "generic": false
+  },
+  {
+    "slug": "serenaelle",
+    "name": "Serenaelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-serenaelle-0-e975a753-57b2-4646-ac48-1148f401c28b.webp",
+    "generic": false
+  },
+  {
+    "slug": "serenabell",
+    "name": "Serenabell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-serenabell-0-97dafd69-a30c-4664-8123-601cefeda288.webp",
+    "generic": false
+  },
+  {
+    "slug": "serenacrown",
+    "name": "Serenacrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-serenacrown-0-dc33c193-c476-483b-a74e-61b9f87ea17b.webp",
+    "generic": false
+  },
+  {
+    "slug": "serenastar",
+    "name": "Serenastar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-serenastar-0-b8194943-3937-4a3d-95cb-e94cb6b96f69.webp",
+    "generic": false
+  },
+  {
+    "slug": "ariamon",
+    "name": "Ariamon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-ariamon-0-b37e9ce6-ca64-400b-8f84-5ead296cd78f.webp",
+    "generic": false
+  },
+  {
+    "slug": "ariaelle",
+    "name": "Ariaelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-ariaelle-0-12daa1ef-1d48-4033-b622-578f48dd0849.webp",
+    "generic": false
+  },
+  {
+    "slug": "ariabell",
+    "name": "Ariabell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-ariabell-0-e92ec094-e2df-40fe-a652-1df2870e58bf.webp",
+    "generic": false
+  },
+  {
+    "slug": "ariacrown",
+    "name": "Ariacrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-ariacrown-0-6a0c0122-84b5-4021-98c5-840b4c26fe0f.webp",
+    "generic": false
+  },
+  {
+    "slug": "ariastar",
+    "name": "Ariastar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-ariastar-0-d30bf4e1-216e-4462-9f10-67346a46a87d.webp",
+    "generic": false
+  },
+  {
+    "slug": "melodymon",
+    "name": "Melodymon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-melodymon-0-72f98257-4bc3-4d7f-9d8e-ce31871e95fd.webp",
+    "generic": false
+  },
+  {
+    "slug": "melodyelle",
+    "name": "Melodyelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-melodyelle-0-03b24939-d99a-4104-92e3-93e26e19ca53.webp",
+    "generic": false
+  },
+  {
+    "slug": "melodybell",
+    "name": "Melodybell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-melodybell-0-a6be1c1d-21c3-4acb-a5cd-0b6f989f739f.webp",
+    "generic": false
+  },
+  {
+    "slug": "melodycrown",
+    "name": "Melodycrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-melodycrown-0-901f7310-2ee1-4794-b200-56b70ba9c136.webp",
+    "generic": false
+  },
+  {
+    "slug": "melodystar",
+    "name": "Melodystar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-melodystar-0-f7ba0ee3-78f0-4245-8a70-30ac23876a00.webp",
+    "generic": false
+  },
+  {
+    "slug": "harmonymon",
+    "name": "Harmonymon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-harmonymon-0-22d64670-4377-4a03-ac0f-10f623a22951.webp",
+    "generic": false
+  },
+  {
+    "slug": "harmonyelle",
+    "name": "Harmonyelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-harmonyelle-0-114fa983-6a06-4802-baf9-6ebfb2b5abc0.webp",
+    "generic": false
+  },
+  {
+    "slug": "harmonybell",
+    "name": "Harmonybell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-harmonybell-0-2b2799ab-07cf-452c-ab46-2b3aae7223bb.webp",
+    "generic": false
+  },
+  {
+    "slug": "harmonycrown",
+    "name": "Harmonycrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-harmonycrown-0-eb570a9a-30c1-4af6-b81a-215d58720113.webp",
+    "generic": false
+  },
+  {
+    "slug": "harmonystar",
+    "name": "Harmonystar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-harmonystar-0-ad8168d7-c5e1-40c6-a85a-e6bf1879ad73.webp",
+    "generic": false
+  },
+  {
+    "slug": "oceanamon",
+    "name": "Oceanamon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-oceanamon-0-80738737-959a-4273-b64d-136d4229333c.webp",
+    "generic": false
+  },
+  {
+    "slug": "oceanaelle",
+    "name": "Oceanaelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-oceanaelle-0-2cf2f9dc-a6f6-4c6e-86cb-b789ed4e120f.webp",
+    "generic": false
+  },
+  {
+    "slug": "oceanabell",
+    "name": "Oceanabell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-oceanabell-0-b2dadd0a-aa8e-4e0d-a85c-23aa8b37ae45.webp",
+    "generic": false
+  },
+  {
+    "slug": "oceanacrown",
+    "name": "Oceanacrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-oceanacrown-0-369001de-3112-4b22-a3ae-efdf4cdab99e.webp",
+    "generic": false
+  },
+  {
+    "slug": "oceanastar",
+    "name": "Oceanastar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-oceanastar-0-77a396f2-d482-45c1-bea8-a77ee42237eb.webp",
+    "generic": false
+  },
+  {
+    "slug": "skyemon",
+    "name": "Skyemon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-skyemon-0-3343ff54-f6bc-4bc4-915d-846f7866d584.webp",
+    "generic": false
+  },
+  {
+    "slug": "skyeelle",
+    "name": "Skyeelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-skyeelle-0-da3f546a-5d55-4334-b968-774579e3c4af.webp",
+    "generic": false
+  },
+  {
+    "slug": "skyebell",
+    "name": "Skyebell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-skyebell-0-1b373915-a25b-464a-b383-a18fb6139b44.webp",
+    "generic": false
+  },
+  {
+    "slug": "skyecrown",
+    "name": "Skyecrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-skyecrown-0-7fb052af-676f-4316-ac59-83592072d4d8.webp",
+    "generic": false
+  },
+  {
+    "slug": "skyestar",
+    "name": "Skyestar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-skyestar-0-25d45506-9b5b-49d6-abd7-f47135387cb5.webp",
+    "generic": false
+  },
+  {
+    "slug": "pearlmon",
+    "name": "Pearlmon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-pearlmon-0-d2482f4d-2ddb-4e09-9cb2-3e00b9fb4485.webp",
+    "generic": false
+  },
+  {
+    "slug": "pearlelle",
+    "name": "Pearlelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-pearlelle-0-82035496-d056-460c-8862-b0b680c2af80.webp",
+    "generic": false
+  },
+  {
+    "slug": "pearlbell",
+    "name": "Pearlbell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-pearlbell-0-e21c020d-2912-4c71-a08b-f19942d024d7.webp",
+    "generic": false
+  },
+  {
+    "slug": "pearlcrown",
+    "name": "Pearlcrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-pearlcrown-0-0f81e9bd-e207-4480-9f84-bbefc7fb5bb5.webp",
+    "generic": false
+  },
+  {
+    "slug": "pearlstar",
+    "name": "Pearlstar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-pearlstar-0-f922edea-eaef-4bba-83c6-52eec487f2ee.webp",
+    "generic": false
+  },
+  {
+    "slug": "crystalmon",
+    "name": "Crystalmon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-crystalmon-0-49640c9d-05f3-47a0-b2ce-1e694971a3a4.webp",
+    "generic": false
+  },
+  {
+    "slug": "crystalelle",
+    "name": "Crystalelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-crystalelle-0-0a43fd6a-f6c3-40a9-86a6-42778b36aea8.webp",
+    "generic": false
+  },
+  {
+    "slug": "crystalbell",
+    "name": "Crystalbell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-crystalbell-0-b7304363-b55d-4118-84ad-9d2df6b2c1e9.webp",
+    "generic": false
+  },
+  {
+    "slug": "crystalcrown",
+    "name": "Crystalcrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-crystalcrown-0-abb2b2bb-53ca-44a3-a1ee-ad067b5e423f.webp",
+    "generic": false
+  },
+  {
+    "slug": "crystalstar",
+    "name": "Crystalstar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-crystalstar-0-88e04261-8631-425d-88ff-7ac7a49f939d.webp",
+    "generic": false
+  },
+  {
+    "slug": "novamon",
+    "name": "Novamon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-novamon-0-b7cec8ca-bd26-4547-92c6-bc16c862ddcc.webp",
+    "generic": false
+  },
+  {
+    "slug": "novaelle",
+    "name": "Novaelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-novaelle-0-d276056f-9dfd-4ff9-bd33-6ebecbf8a89d.webp",
+    "generic": false
+  },
+  {
+    "slug": "novabell",
+    "name": "Novabell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-novabell-0-51b7cb26-3680-41a2-9309-262cf9da4516.webp",
+    "generic": false
+  },
+  {
+    "slug": "novacrown",
+    "name": "Novacrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-novacrown-0-0dda6707-3518-4b76-81df-f436c35f6a36.webp",
+    "generic": false
+  },
+  {
+    "slug": "novastar",
+    "name": "Novastar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-novastar-0-87cdf1d5-8b7b-4a89-afa4-0cb3382970a0.webp",
+    "generic": false
+  },
+  {
+    "slug": "rubymon",
+    "name": "Rubymon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rubymon-0-879c4f7f-f0ea-4f56-9e74-29b3334826d8.webp",
+    "generic": false
+  },
+  {
+    "slug": "rubyelle",
+    "name": "Rubyelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rubyelle-0-09cee743-e7d9-41ff-bd81-84b45fea258c.webp",
+    "generic": false
+  },
+  {
+    "slug": "rubybell",
+    "name": "Rubybell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rubybell-0-efe9c58f-f7c4-49ad-a4e1-6c4fbe5a21d6.webp",
+    "generic": false
+  },
+  {
+    "slug": "rubycrown",
+    "name": "Rubycrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rubycrown-0-4790de67-276c-44d6-b13c-699f74c333b6.webp",
+    "generic": false
+  },
+  {
+    "slug": "rubystar",
+    "name": "Rubystar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-rubystar-0-d84746e2-1583-488a-9af0-592a6bbf8a64.webp",
+    "generic": false
+  },
+  {
+    "slug": "jademon",
+    "name": "Jademon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-jademon-0-f7def9e2-8bd5-4af4-b3e1-e261806034fa.webp",
+    "generic": false
+  },
+  {
+    "slug": "jadeelle",
+    "name": "Jadeelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-jadeelle-0-5ad33329-4791-45fe-ab34-508aa145e66f.webp",
+    "generic": false
+  },
+  {
+    "slug": "jadebell",
+    "name": "Jadebell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-jadebell-0-8579b10e-8467-4049-a7c3-3101aaf74e5b.webp",
+    "generic": false
+  },
+  {
+    "slug": "jadecrown",
+    "name": "Jadecrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-jadecrown-0-765b4c2f-c8c6-46ec-a4a2-3f483616817a.webp",
+    "generic": false
+  },
+  {
+    "slug": "jadestar",
+    "name": "Jadestar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-jadestar-0-2180d5e6-f1b1-492e-973c-d99a47197758.webp",
+    "generic": false
+  },
+  {
+    "slug": "coralmon",
+    "name": "Coralmon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-coralmon-0-c58de841-e7cd-45a1-838a-3870e8d45316.webp",
+    "generic": false
+  },
+  {
+    "slug": "coralelle",
+    "name": "Coralelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-coralelle-0-432a3adf-3f36-4016-b4eb-268afa15279d.webp",
+    "generic": false
+  },
+  {
+    "slug": "coralbell",
+    "name": "Coralbell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-coralbell-0-36655034-ea77-4a5c-a5bf-126ef6282972.webp",
+    "generic": false
+  },
+  {
+    "slug": "coralcrown",
+    "name": "Coralcrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-coralcrown-0-e50c0d9d-5f3b-4a38-a794-5d3dbe8f5bfc.webp",
+    "generic": false
+  },
+  {
+    "slug": "coralstar",
+    "name": "Coralstar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-coralstar-0-50a4150a-3d5d-48de-a4c5-efc0e4aacef7.webp",
+    "generic": false
+  },
+  {
+    "slug": "opalmon",
+    "name": "Opalmon",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-opalmon-0-136fd909-5ac3-49cc-a468-cc98ea6cc5d4.webp",
+    "generic": false
+  },
+  {
+    "slug": "opalelle",
+    "name": "Opalelle",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-opalelle-0-1af64c06-160e-4282-99e9-5c3e3e7e6a6e.webp",
+    "generic": false
+  },
+  {
+    "slug": "opalbell",
+    "name": "Opalbell",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-opalbell-0-6b13a80d-efdb-4ff6-9314-7f70e24c75f3.webp",
+    "generic": false
+  },
+  {
+    "slug": "opalcrown",
+    "name": "Opalcrown",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-opalcrown-0-d0d00f67-4cbe-4139-9e4e-7331cb95d13c.webp",
+    "generic": false
+  },
+  {
+    "slug": "opalstar",
+    "name": "Opalstar",
+    "team": "Twintails",
+    "era": "Original",
+    "image": "/school-girl-pokemon/media-generation-opalstar-0-4231dd40-7d27-4bf2-a46d-cf66b6fae2c6.webp",
+    "generic": false
+  }
+]

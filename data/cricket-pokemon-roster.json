@@ -1,0 +1,2810 @@
+[
+  {
+    "slug": "don-bradman",
+    "name": "Don Bradman",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-don-bradman-0-288467bb-cbf7-4941-9f5b-53357f603f88.webp",
+    "generic": false
+  },
+  {
+    "slug": "sachin-tendulkar",
+    "name": "Sachin Tendulkar",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-sachin-tendulkar-0-649cce01-b50d-4266-a620-ef557436661a.webp",
+    "generic": false
+  },
+  {
+    "slug": "brian-lara",
+    "name": "Brian Lara",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-brian-lara-0-908e849f-6665-4ffa-ba40-02a02cb156c7.webp",
+    "generic": false
+  },
+  {
+    "slug": "viv-richards",
+    "name": "Viv Richards",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-viv-richards-0-432bc0ee-dc0a-4390-a265-8a80462d534c.webp",
+    "generic": true
+  },
+  {
+    "slug": "garry-sobers",
+    "name": "Garry Sobers",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-garry-sobers-0-e146d204-4583-4464-ba91-3f9efdeb61e9.webp",
+    "generic": false
+  },
+  {
+    "slug": "jack-hobbs",
+    "name": "Jack Hobbs",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-jack-hobbs-0-3b1356c6-3d15-4fce-b668-327e3528d3c5.webp",
+    "generic": false
+  },
+  {
+    "slug": "wally-hammond",
+    "name": "Wally Hammond",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-wally-hammond-0-ab57e8b4-9215-45ad-bcf2-a3b925ee347f.webp",
+    "generic": false
+  },
+  {
+    "slug": "len-hutton",
+    "name": "Len Hutton",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-len-hutton-0-78a65a6f-7bb0-4d7c-a2a8-149e6abbe470.webp",
+    "generic": false
+  },
+  {
+    "slug": "sunil-gavaskar",
+    "name": "Sunil Gavaskar",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-sunil-gavaskar-0-a9a9a9cb-6bd6-4150-84f5-8b16ff899327.webp",
+    "generic": false
+  },
+  {
+    "slug": "greg-chappell",
+    "name": "Greg Chappell",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-greg-chappell-0-16a0c494-72ed-4d58-bf43-c9c25e299046.webp",
+    "generic": true
+  },
+  {
+    "slug": "allan-border",
+    "name": "Allan Border",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-allan-border-0-fa0b3dc8-afbd-41c7-b164-8a4893388501.webp",
+    "generic": false
+  },
+  {
+    "slug": "steve-waugh",
+    "name": "Steve Waugh",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-steve-waugh-0-66db6deb-3e39-4563-82c2-d6f4aae86190.webp",
+    "generic": false
+  },
+  {
+    "slug": "javed-miandad",
+    "name": "Javed Miandad",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-javed-miandad-0-3ffb86c8-e7d4-4605-bc77-91ed93357fec.webp",
+    "generic": false
+  },
+  {
+    "slug": "zaheer-abbas",
+    "name": "Zaheer Abbas",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-zaheer-abbas-0-81473a7b-e508-4c4c-a023-565d6c236b7d.webp",
+    "generic": false
+  },
+  {
+    "slug": "hanif-mohammad",
+    "name": "Hanif Mohammad",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-hanif-mohammad-0-9074b07f-757e-4e68-a9ed-64cd03b04a80.webp",
+    "generic": false
+  },
+  {
+    "slug": "gordon-greenidge",
+    "name": "Gordon Greenidge",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-gordon-greenidge-0-44b3780b-6a78-4613-81f2-473f1d3a4755.webp",
+    "generic": false
+  },
+  {
+    "slug": "desmond-haynes",
+    "name": "Desmond Haynes",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-desmond-haynes-0-e9793dcf-3448-4a89-861d-bcf351e8b878.webp",
+    "generic": false
+  },
+  {
+    "slug": "clive-lloyd",
+    "name": "Clive Lloyd",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-clive-lloyd-0-bad4fcc4-ce06-48d6-ba29-8d6c75228947.webp",
+    "generic": false
+  },
+  {
+    "slug": "rohan-kanhai",
+    "name": "Rohan Kanhai",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-rohan-kanhai-0-81f6451c-8d6a-4275-a890-4807d7a9ca00.webp",
+    "generic": false
+  },
+  {
+    "slug": "everton-weekes",
+    "name": "Everton Weekes",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-everton-weekes-0-25218711-c2bd-4ae8-beae-fbbbc0976770.webp",
+    "generic": false
+  },
+  {
+    "slug": "clyde-walcott",
+    "name": "Clyde Walcott",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-clyde-walcott-0-5b4aec33-d2e0-48f0-8280-414de1234767.webp",
+    "generic": false
+  },
+  {
+    "slug": "frank-worrell",
+    "name": "Frank Worrell",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-frank-worrell-0-bea8d13a-e4c2-4ed2-879f-9d0287ed9d0e.webp",
+    "generic": false
+  },
+  {
+    "slug": "george-headley",
+    "name": "George Headley",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-george-headley-0-a36da2c0-d49a-40ce-9547-24e150cb0de4.webp",
+    "generic": false
+  },
+  {
+    "slug": "graeme-pollock",
+    "name": "Graeme Pollock",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-graeme-pollock-0-a671c0f9-ecb6-4282-9353-2ce64f703df2.webp",
+    "generic": false
+  },
+  {
+    "slug": "barry-richards",
+    "name": "Barry Richards",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-barry-richards-0-ccc3841f-1764-432e-b833-a23bdc46fac1.webp",
+    "generic": false
+  },
+  {
+    "slug": "dudley-nourse",
+    "name": "Dudley Nourse",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-dudley-nourse-0-29697e2e-39c4-45bf-86b8-349e30fe7164.webp",
+    "generic": false
+  },
+  {
+    "slug": "aubrey-faulkner",
+    "name": "Aubrey Faulkner",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-aubrey-faulkner-0-c702122c-ede8-4cd2-8568-2bb4cb22b185.webp",
+    "generic": false
+  },
+  {
+    "slug": "herbie-taylor",
+    "name": "Herbie Taylor",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-herbie-taylor-0-a6ab9cba-7d34-4525-802a-fea3f7f6b656.webp",
+    "generic": false
+  },
+  {
+    "slug": "victor-trumper",
+    "name": "Victor Trumper",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-victor-trumper-0-c649a2dd-4e5e-4363-8348-0629d4e88621.webp",
+    "generic": false
+  },
+  {
+    "slug": "neil-harvey",
+    "name": "Neil Harvey",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-neil-harvey-0-7c718245-2bae-4cd5-b543-18e8e5bd9b3d.webp",
+    "generic": false
+  },
+  {
+    "slug": "bill-ponsford",
+    "name": "Bill Ponsford",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-bill-ponsford-0-b2fce24c-0ed2-4c5a-b753-5fda8093bbd3.webp",
+    "generic": false
+  },
+  {
+    "slug": "stan-mccabe",
+    "name": "Stan McCabe",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-stan-mccabe-0-e5a564e0-3403-4d53-a2b8-a33a3264581b.webp",
+    "generic": false
+  },
+  {
+    "slug": "lindsay-hassett",
+    "name": "Lindsay Hassett",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-lindsay-hassett-0-89bf8447-96a4-44ca-8f78-906adb637844.webp",
+    "generic": false
+  },
+  {
+    "slug": "keith-miller",
+    "name": "Keith Miller",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-keith-miller-0-140708f4-b1b2-4a0d-bd95-205fa57cdc31.webp",
+    "generic": false
+  },
+  {
+    "slug": "denis-compton",
+    "name": "Denis Compton",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-denis-compton-0-12d0ea94-5c5a-47ee-ae23-c4bff7d59918.webp",
+    "generic": false
+  },
+  {
+    "slug": "ken-barrington",
+    "name": "Ken Barrington",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-ken-barrington-0-09cfb17b-9e08-44cd-a014-58af96797c0b.webp",
+    "generic": false
+  },
+  {
+    "slug": "peter-may",
+    "name": "Peter May",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-peter-may-0-2beb21ed-267f-40a4-8d0e-cedb4f3484cc.webp",
+    "generic": true
+  },
+  {
+    "slug": "geoffrey-boycott",
+    "name": "Geoffrey Boycott",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-geoffrey-boycott-0-389bd224-049e-44a3-befe-5092aa827037.webp",
+    "generic": false
+  },
+  {
+    "slug": "david-gower",
+    "name": "David Gower",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-david-gower-0-52771b80-1f0f-408a-a0c2-1fad1462dae7.webp",
+    "generic": true
+  },
+  {
+    "slug": "ian-botham",
+    "name": "Ian Botham",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-ian-botham-0-666a72fc-568a-4e57-9dfc-a3b3a2f3d0d6.webp",
+    "generic": false
+  },
+  {
+    "slug": "graham-gooch",
+    "name": "Graham Gooch",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-graham-gooch-0-14433d94-d886-4587-989c-2a3ca72e836b.webp",
+    "generic": false
+  },
+  {
+    "slug": "colin-cowdrey",
+    "name": "Colin Cowdrey",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-colin-cowdrey-0-c2ce14f2-c1c1-4477-adee-75ef4da97e89.webp",
+    "generic": false
+  },
+  {
+    "slug": "herbert-sutcliffe",
+    "name": "Herbert Sutcliffe",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-herbert-sutcliffe-0-925ba8af-df9c-498c-b7d7-d82639ad9f30.webp",
+    "generic": false
+  },
+  {
+    "slug": "eddie-paynter",
+    "name": "Eddie Paynter",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-eddie-paynter-0-e96f587a-5b3a-4ffa-b12c-63ec9e51c0ec.webp",
+    "generic": false
+  },
+  {
+    "slug": "bill-edrich",
+    "name": "Bill Edrich",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-bill-edrich-0-0820416f-7169-48be-b411-6e724b5a7382.webp",
+    "generic": false
+  },
+  {
+    "slug": "vijay-hazare",
+    "name": "Vijay Hazare",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-vijay-hazare-0-f9f14e5f-04ef-4b82-9e07-812a8f561ff9.webp",
+    "generic": false
+  },
+  {
+    "slug": "vijay-merchant",
+    "name": "Vijay Merchant",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-vijay-merchant-0-59b65b0e-2a91-479c-a19b-3ebb316514ad.webp",
+    "generic": false
+  },
+  {
+    "slug": "vinoo-mankad",
+    "name": "Vinoo Mankad",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-vinoo-mankad-0-697f1ce2-4be5-4652-8b9e-555bec373ff5.webp",
+    "generic": false
+  },
+  {
+    "slug": "polly-umrigar",
+    "name": "Polly Umrigar",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-polly-umrigar-0-ad03c912-d3ea-476e-bac3-193368d1ee38.webp",
+    "generic": false
+  },
+  {
+    "slug": "gundappa-viswanath",
+    "name": "Gundappa Viswanath",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-gundappa-viswanath-0-d41d5e0f-dc7f-4e5c-9f16-f49cc4e438fe.webp",
+    "generic": false
+  },
+  {
+    "slug": "dilip-vengsarkar",
+    "name": "Dilip Vengsarkar",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-dilip-vengsarkar-0-47416a31-0303-4226-9fa4-6472ed688115.webp",
+    "generic": false
+  },
+  {
+    "slug": "mohinder-amarnath",
+    "name": "Mohinder Amarnath",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-mohinder-amarnath-0-8a51bee1-f664-4da6-8da4-388e7280e062.webp",
+    "generic": false
+  },
+  {
+    "slug": "kapil-dev",
+    "name": "Kapil Dev",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-kapil-dev-0-4963a69e-0408-4c74-b4af-17ea3e16825d.webp",
+    "generic": false
+  },
+  {
+    "slug": "bishan-singh-bedi",
+    "name": "Bishan Singh Bedi",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-bishan-singh-bedi-0-59dfb38c-18f9-4895-b7b0-11e55faec4a2.webp",
+    "generic": false
+  },
+  {
+    "slug": "erapalli-prasanna",
+    "name": "Erapalli Prasanna",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-erapalli-prasanna-0-cd50a269-cc65-4acb-935f-1a7aae3a1e05.webp",
+    "generic": false
+  },
+  {
+    "slug": "bhagwath-chandrasekhar",
+    "name": "Bhagwath Chandrasekhar",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-bhagwath-chandrasekhar-0-ce44857f-3060-47aa-b56c-37d5133fb239.webp",
+    "generic": false
+  },
+  {
+    "slug": "imran-khan",
+    "name": "Imran Khan",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-imran-khan-0-89d247c1-2c0f-4378-8e28-c32ca2663abc.webp",
+    "generic": false
+  },
+  {
+    "slug": "abdul-qadir",
+    "name": "Abdul Qadir",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-abdul-qadir-0-eef0b280-ecdf-4874-84ab-1dc20db3f884.webp",
+    "generic": false
+  },
+  {
+    "slug": "fazal-mahmood",
+    "name": "Fazal Mahmood",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-fazal-mahmood-0-f610a79e-f09e-4abf-8e2f-7b8559c3b057.webp",
+    "generic": false
+  },
+  {
+    "slug": "sarfraz-nawaz",
+    "name": "Sarfraz Nawaz",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-sarfraz-nawaz-0-88f38425-e3c4-46c2-921e-fb28594d6891.webp",
+    "generic": false
+  },
+  {
+    "slug": "wasim-akram",
+    "name": "Wasim Akram",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-wasim-akram-0-84f00d62-7341-46d6-86f7-13b6fc13182e.webp",
+    "generic": false
+  },
+  {
+    "slug": "courtney-walsh",
+    "name": "Courtney Walsh",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-courtney-walsh-0-330f1f48-01d0-49de-b248-55ee97b53b54.webp",
+    "generic": false
+  },
+  {
+    "slug": "curtly-ambrose",
+    "name": "Curtly Ambrose",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-curtly-ambrose-0-798c7dfa-2720-456b-a533-70baa26f6f07.webp",
+    "generic": false
+  },
+  {
+    "slug": "malcolm-marshall",
+    "name": "Malcolm Marshall",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-malcolm-marshall-0-64c7f1ba-1b23-4855-8cf4-45ec4a18c782.webp",
+    "generic": false
+  },
+  {
+    "slug": "michael-holding",
+    "name": "Michael Holding",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-michael-holding-0-9a98eda3-2752-474b-8b54-563af45bb52a.webp",
+    "generic": false
+  },
+  {
+    "slug": "joel-garner",
+    "name": "Joel Garner",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-joel-garner-0-c80ede73-741a-470d-bf12-1d345604d01c.webp",
+    "generic": false
+  },
+  {
+    "slug": "andy-roberts",
+    "name": "Andy Roberts",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-andy-roberts-0-9754f9d0-5a99-4471-a8bd-87687d9912ea.webp",
+    "generic": false
+  },
+  {
+    "slug": "colin-croft",
+    "name": "Colin Croft",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-colin-croft-0-3236dac0-be8b-4e38-a43c-62c0c81c1df7.webp",
+    "generic": false
+  },
+  {
+    "slug": "lance-gibbs",
+    "name": "Lance Gibbs",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-lance-gibbs-0-b7853ca4-7027-4503-8e8e-3bc86115aafd.webp",
+    "generic": false
+  },
+  {
+    "slug": "sonny-ramadhin",
+    "name": "Sonny Ramadhin",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-sonny-ramadhin-0-c1e32a58-5998-436e-9f23-fdd18660d825.webp",
+    "generic": false
+  },
+  {
+    "slug": "alf-valentine",
+    "name": "Alf Valentine",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-alf-valentine-0-f41ae1bb-20b8-426c-bbb1-0badc0a97cfa.webp",
+    "generic": false
+  },
+  {
+    "slug": "richie-benaud",
+    "name": "Richie Benaud",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-richie-benaud-0-bef5e533-27a4-484b-a0dd-969e1a7e974d.webp",
+    "generic": false
+  },
+  {
+    "slug": "bill-oreilly",
+    "name": "Bill O'Reilly",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-bill-oreilly-0-e2ea2766-f495-4f86-9259-05f93dfd918c.webp",
+    "generic": false
+  },
+  {
+    "slug": "clarrie-grimmett",
+    "name": "Clarrie Grimmett",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-clarrie-grimmett-0-7ae4aad9-1874-4c90-ba50-854bfbd97e8e.webp",
+    "generic": false
+  },
+  {
+    "slug": "shane-warne",
+    "name": "Shane Warne",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-shane-warne-0-b4c2f421-63a0-47f7-982a-d464c0220d3d.webp",
+    "generic": false
+  },
+  {
+    "slug": "dennis-lillee",
+    "name": "Dennis Lillee",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-dennis-lillee-0-b0a8a4ef-9fea-4028-940c-d0d2d994a23e.webp",
+    "generic": false
+  },
+  {
+    "slug": "jeff-thomson",
+    "name": "Jeff Thomson",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-jeff-thomson-0-c31b49bb-6c62-4c04-a510-952c7f3ddeff.webp",
+    "generic": false
+  },
+  {
+    "slug": "merv-hughes",
+    "name": "Merv Hughes",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-merv-hughes-0-3d34ba5f-e50f-4d91-b707-4b8358e6f85d.webp",
+    "generic": false
+  },
+  {
+    "slug": "craig-mcdermott",
+    "name": "Craig McDermott",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-craig-mcdermott-0-60535dd3-6e2a-4446-a844-80ca336ae1d1.webp",
+    "generic": false
+  },
+  {
+    "slug": "terry-alderman",
+    "name": "Terry Alderman",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-terry-alderman-0-7def15d9-08f0-4137-a219-faaf36420db7.webp",
+    "generic": false
+  },
+  {
+    "slug": "bruce-reid",
+    "name": "Bruce Reid",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-bruce-reid-0-7b10a2f5-c9ae-4596-9afe-965e737473d0.webp",
+    "generic": false
+  },
+  {
+    "slug": "ray-lindwall",
+    "name": "Ray Lindwall",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-ray-lindwall-0-244d2a7f-6f6b-403a-9f1f-c0f3100e14f5.webp",
+    "generic": false
+  },
+  {
+    "slug": "bob-willis",
+    "name": "Bob Willis",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-bob-willis-0-4457ebd0-27ad-4588-bd2f-9975ee9afc30.webp",
+    "generic": false
+  },
+  {
+    "slug": "fred-trueman",
+    "name": "Fred Trueman",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-fred-trueman-0-94c78eca-6a08-45e4-a359-0e207dce107e.webp",
+    "generic": false
+  },
+  {
+    "slug": "jim-laker",
+    "name": "Jim Laker",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-jim-laker-0-0515578a-7ec2-4390-8517-c89bbf75a40f.webp",
+    "generic": false
+  },
+  {
+    "slug": "derek-underwood",
+    "name": "Derek Underwood",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-derek-underwood-0-4ccb9412-1821-46d8-8194-41858340172e.webp",
+    "generic": false
+  },
+  {
+    "slug": "john-snow",
+    "name": "John Snow",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-john-snow-0-21d5496b-16e3-4736-96cc-f77090637638.webp",
+    "generic": false
+  },
+  {
+    "slug": "alec-bedser",
+    "name": "Alec Bedser",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-alec-bedser-0-abbbfe85-73cc-4140-b7ec-39cf0ece968e.webp",
+    "generic": true
+  },
+  {
+    "slug": "brian-statham",
+    "name": "Brian Statham",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-brian-statham-0-94485b09-cac8-43a3-95d8-c475cc562779.webp",
+    "generic": false
+  },
+  {
+    "slug": "harold-larwood",
+    "name": "Harold Larwood",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-harold-larwood-0-abc456e6-5b71-480b-b9a7-a46ae90ef371.webp",
+    "generic": false
+  },
+  {
+    "slug": "sydney-barnes",
+    "name": "Sydney Barnes",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-sydney-barnes-0-362c6e0f-ed4f-4a03-8e0d-6fcbcb2319b6.webp",
+    "generic": false
+  },
+  {
+    "slug": "george-lohmann",
+    "name": "George Lohmann",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-george-lohmann-0-a445c901-0764-4115-9bf5-4f5b858a09c8.webp",
+    "generic": true
+  },
+  {
+    "slug": "wilfred-rhodes",
+    "name": "Wilfred Rhodes",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-wilfred-rhodes-0-f365bab9-1e36-4154-9b29-8b91781e955a.webp",
+    "generic": false
+  },
+  {
+    "slug": "hedley-verity",
+    "name": "Hedley Verity",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-hedley-verity-0-86bd412e-232d-47ec-8abb-e297caa9581a.webp",
+    "generic": false
+  },
+  {
+    "slug": "richard-hadlee",
+    "name": "Richard Hadlee",
+    "team": "New Zealand",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-richard-hadlee-0-6cd544ef-79ae-4e95-bf01-e2b7f806dc60.webp",
+    "generic": false
+  },
+  {
+    "slug": "martin-crowe",
+    "name": "Martin Crowe",
+    "team": "New Zealand",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-martin-crowe-0-4003f33b-9c2f-40c1-ad43-0fce42875ed0.webp",
+    "generic": false
+  },
+  {
+    "slug": "john-wright",
+    "name": "John Wright",
+    "team": "New Zealand",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-john-wright-0-5c2177e2-0f88-4179-a678-ebc4efb132d5.webp",
+    "generic": true
+  },
+  {
+    "slug": "glenn-turner",
+    "name": "Glenn Turner",
+    "team": "New Zealand",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-glenn-turner-0-85812cd8-9242-4395-abc8-14e4301b1a71.webp",
+    "generic": false
+  },
+  {
+    "slug": "bert-sutcliffe",
+    "name": "Bert Sutcliffe",
+    "team": "New Zealand",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-bert-sutcliffe-0-fb8a92ca-8805-47ee-a72b-25b15615398f.webp",
+    "generic": false
+  },
+  {
+    "slug": "intikhab-alam",
+    "name": "Intikhab Alam",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-intikhab-alam-0-b8890707-aa59-485c-89b5-8a8fddb331b0.webp",
+    "generic": false
+  },
+  {
+    "slug": "mushtaq-mohammad",
+    "name": "Mushtaq Mohammad",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-mushtaq-mohammad-0-ff49d687-4fe8-4813-850f-656e7cba39d6.webp",
+    "generic": false
+  },
+  {
+    "slug": "majid-khan",
+    "name": "Majid Khan",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-majid-khan-0-9d97500a-3df3-4e92-8261-3bb8e0dea99a.webp",
+    "generic": false
+  },
+  {
+    "slug": "sadiq-mohammad",
+    "name": "Sadiq Mohammad",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-sadiq-mohammad-0-685e7d77-b05f-4b88-956e-c6836e5a1c81.webp",
+    "generic": false
+  },
+  {
+    "slug": "asif-iqbal",
+    "name": "Asif Iqbal",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-asif-iqbal-0-3933e653-1d44-4c18-ae49-ea5237c3aa6b.webp",
+    "generic": false
+  },
+  {
+    "slug": "arjuna-ranatunga",
+    "name": "Arjuna Ranatunga",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-arjuna-ranatunga-0-fc9463a1-69b4-4ca6-8a00-cd115d0a69ff.webp",
+    "generic": false
+  },
+  {
+    "slug": "aravinda-de-silva",
+    "name": "Aravinda de Silva",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-aravinda-de-silva-0-b4b4a3ba-47e0-4665-8ce2-1ed5328ef488.webp",
+    "generic": false
+  },
+  {
+    "slug": "sanath-jayasuriya",
+    "name": "Sanath Jayasuriya",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-sanath-jayasuriya-0-df632512-66f2-4c34-af5e-9d853cd95ab1.webp",
+    "generic": false
+  },
+  {
+    "slug": "muttiah-muralitharan",
+    "name": "Muttiah Muralitharan",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-muttiah-muralitharan-0-babb042d-498a-4d08-8300-09c54b656359.webp",
+    "generic": false
+  },
+  {
+    "slug": "romesh-kaluwitharana",
+    "name": "Romesh Kaluwitharana",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-romesh-kaluwitharana-0-07bafc87-bc93-4ec4-840b-49b602b64efa.webp",
+    "generic": false
+  },
+  {
+    "slug": "roshan-mahanama",
+    "name": "Roshan Mahanama",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-roshan-mahanama-0-15429cb0-3a7b-4622-a671-f26a7e4f822d.webp",
+    "generic": false
+  },
+  {
+    "slug": "hashan-tillakaratne",
+    "name": "Hashan Tillakaratne",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-hashan-tillakaratne-0-c289b469-9c1a-441b-be7a-88e1509cf10d.webp",
+    "generic": false
+  },
+  {
+    "slug": "marvan-atapattu",
+    "name": "Marvan Atapattu",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-marvan-atapattu-0-35117fff-3275-412e-a838-ee350285502f.webp",
+    "generic": false
+  },
+  {
+    "slug": "russel-arnold",
+    "name": "Russel Arnold",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-russel-arnold-0-b2fe07f1-6987-466c-ac3b-4494214ad4bb.webp",
+    "generic": false
+  },
+  {
+    "slug": "heath-streak",
+    "name": "Heath Streak",
+    "team": "Zimbabwe",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-heath-streak-0-339840fc-17ce-4fb5-bd7a-a1308c1c5dfc.webp",
+    "generic": false
+  },
+  {
+    "slug": "andy-flower",
+    "name": "Andy Flower",
+    "team": "Zimbabwe",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-andy-flower-0-2def82ff-18ba-4517-a697-9ad0b7af72f7.webp",
+    "generic": false
+  },
+  {
+    "slug": "grant-flower",
+    "name": "Grant Flower",
+    "team": "Zimbabwe",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-grant-flower-0-7b9e72b7-853d-4a01-a196-f042c33a4473.webp",
+    "generic": false
+  },
+  {
+    "slug": "dave-houghton",
+    "name": "Dave Houghton",
+    "team": "Zimbabwe",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-dave-houghton-0-4b7968aa-3647-4f73-b731-b4a89e4b8f3d.webp",
+    "generic": false
+  },
+  {
+    "slug": "alistair-campbell",
+    "name": "Alistair Campbell",
+    "team": "Zimbabwe",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-alistair-campbell-0-6d304cce-8629-4056-98f9-033a800f2ad8.webp",
+    "generic": false
+  },
+  {
+    "slug": "tatenda-taibu",
+    "name": "Tatenda Taibu",
+    "team": "Zimbabwe",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-tatenda-taibu-0-91c26cd8-6687-443d-83da-dca0ba32e8ec.webp",
+    "generic": false
+  },
+  {
+    "slug": "jeff-dujon",
+    "name": "Jeff Dujon",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-jeff-dujon-0-6a3ed9aa-3595-4ffc-be3d-7c93f09c90b7.webp",
+    "generic": false
+  },
+  {
+    "slug": "ricky-ponting",
+    "name": "Ricky Ponting",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-ricky-ponting-0-99ee4f26-cfcd-4f8a-8c51-3c95d6eeb6c2.webp",
+    "generic": false
+  },
+  {
+    "slug": "rahul-dravid",
+    "name": "Rahul Dravid",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-rahul-dravid-0-0dd31dcc-377b-44a8-b711-4bde47a65c57.webp",
+    "generic": false
+  },
+  {
+    "slug": "jacques-kallis",
+    "name": "Jacques Kallis",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-jacques-kallis-0-aaa2ad18-f063-49cd-834c-97d08abc1572.webp",
+    "generic": false
+  },
+  {
+    "slug": "kumar-sangakkara",
+    "name": "Kumar Sangakkara",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-kumar-sangakkara-0-fda386d5-014e-4b06-bc2f-377e91debb4f.webp",
+    "generic": false
+  },
+  {
+    "slug": "mahela-jayawardene",
+    "name": "Mahela Jayawardene",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-mahela-jayawardene-0-bc3bcbcd-8e28-4831-b105-74fd0a3cecd6.webp",
+    "generic": false
+  },
+  {
+    "slug": "inzamam-ul-haq",
+    "name": "Inzamam-ul-Haq",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-inzamam-ul-haq-0-1fd1ce50-6b0a-44d8-8e34-af54aec93bcf.webp",
+    "generic": false
+  },
+  {
+    "slug": "younis-khan",
+    "name": "Younis Khan",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-younis-khan-0-eada155a-d8f7-42c5-b640-f4557bec7057.webp",
+    "generic": false
+  },
+  {
+    "slug": "mohammad-yousuf",
+    "name": "Mohammad Yousuf",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-mohammad-yousuf-0-d6d20368-6eeb-4cde-8072-35677fe00cf6.webp",
+    "generic": false
+  },
+  {
+    "slug": "waqar-younis",
+    "name": "Waqar Younis",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-waqar-younis-0-67c4d2b6-6bcb-4ce9-b2b7-2419595b097a.webp",
+    "generic": false
+  },
+  {
+    "slug": "glenn-mcgrath",
+    "name": "Glenn McGrath",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-glenn-mcgrath-0-d5a27b81-423d-420a-aafa-24a13fd38c31.webp",
+    "generic": true
+  },
+  {
+    "slug": "anil-kumble",
+    "name": "Anil Kumble",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-anil-kumble-0-bcf3c680-1e7e-47c0-8225-a58b8ec3bd18.webp",
+    "generic": false
+  },
+  {
+    "slug": "javagal-srinath",
+    "name": "Javagal Srinath",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-javagal-srinath-0-2946048e-6a4d-42d6-b362-3a5738238279.webp",
+    "generic": false
+  },
+  {
+    "slug": "chaminda-vaas",
+    "name": "Chaminda Vaas",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-chaminda-vaas-0-5aa6786d-6a20-4d9b-a53a-41e3ac9f4111.webp",
+    "generic": false
+  },
+  {
+    "slug": "stephen-fleming",
+    "name": "Stephen Fleming",
+    "team": "New Zealand",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-stephen-fleming-0-44c189b9-ecb6-439f-8f8c-1ccd8d268e8e.webp",
+    "generic": false
+  },
+  {
+    "slug": "daniel-vettori",
+    "name": "Daniel Vettori",
+    "team": "New Zealand",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-daniel-vettori-0-bae7e436-3419-4981-9656-d2e2d661621b.webp",
+    "generic": false
+  },
+  {
+    "slug": "chris-cairns",
+    "name": "Chris Cairns",
+    "team": "New Zealand",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-chris-cairns-0-448cacb0-696e-441d-962c-d4de02df0b42.webp",
+    "generic": false
+  },
+  {
+    "slug": "adam-gilchrist",
+    "name": "Adam Gilchrist",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-adam-gilchrist-0-3c2d7525-600c-4637-9ff7-55a9d3209e58.webp",
+    "generic": false
+  },
+  {
+    "slug": "matthew-hayden",
+    "name": "Matthew Hayden",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-matthew-hayden-0-5d4883ff-e337-4867-95b7-e934ddb98bd6.webp",
+    "generic": false
+  },
+  {
+    "slug": "justin-langer",
+    "name": "Justin Langer",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-justin-langer-0-7e3c4fb3-4e34-435f-8493-cbf680edb154.webp",
+    "generic": false
+  },
+  {
+    "slug": "michael-hussey",
+    "name": "Michael Hussey",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-michael-hussey-0-de29f715-0c95-4e68-908b-ab505620c95a.webp",
+    "generic": false
+  },
+  {
+    "slug": "michael-clarke",
+    "name": "Michael Clarke",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-michael-clarke-0-5ca50725-a5ea-484b-8e1d-494e43c048a8.webp",
+    "generic": true
+  },
+  {
+    "slug": "brett-lee",
+    "name": "Brett Lee",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-brett-lee-0-6493e17c-5f60-4c62-ba4c-33d77e33cf8b.webp",
+    "generic": false
+  },
+  {
+    "slug": "jason-gillespie",
+    "name": "Jason Gillespie",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-jason-gillespie-0-db253d8d-8753-41a6-b8d8-db83a8685066.webp",
+    "generic": false
+  },
+  {
+    "slug": "damien-martyn",
+    "name": "Damien Martyn",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-damien-martyn-0-5e875e5b-4162-4b08-b45e-52e5fb5a137f.webp",
+    "generic": false
+  },
+  {
+    "slug": "shane-watson",
+    "name": "Shane Watson",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-shane-watson-0-6d6153b7-9444-4148-8684-0c3567a2c2ef.webp",
+    "generic": false
+  },
+  {
+    "slug": "brad-haddin",
+    "name": "Brad Haddin",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-brad-haddin-0-a094a304-1d6f-4dda-9fda-9c39c4c7c210.webp",
+    "generic": true
+  },
+  {
+    "slug": "mitchell-johnson",
+    "name": "Mitchell Johnson",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-mitchell-johnson-0-2f8ef6a6-d150-43ba-84ad-4d50e7cf376d.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrew-symonds",
+    "name": "Andrew Symonds",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-andrew-symonds-0-f268b38a-e00a-4f24-9abe-523d170c9017.webp",
+    "generic": false
+  },
+  {
+    "slug": "stuart-macgill",
+    "name": "Stuart MacGill",
+    "team": "Australia",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-stuart-macgill-0-7045aac0-fc0d-4882-afef-25e45dead84a.webp",
+    "generic": false
+  },
+  {
+    "slug": "sourav-ganguly",
+    "name": "Sourav Ganguly",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-sourav-ganguly-0-964f0662-894b-47a8-bf0f-c7abe8a4a85b.webp",
+    "generic": false
+  },
+  {
+    "slug": "virender-sehwag",
+    "name": "Virender Sehwag",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-virender-sehwag-0-f2b00929-b298-411d-891f-010e38a56a8f.webp",
+    "generic": false
+  },
+  {
+    "slug": "vvs-laxman",
+    "name": "VVS Laxman",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-vvs-laxman-0-805846d1-194f-45aa-a92c-28a27e210712.webp",
+    "generic": false
+  },
+  {
+    "slug": "harbhajan-singh",
+    "name": "Harbhajan Singh",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-harbhajan-singh-0-81104725-0e7f-4ee8-a014-83ddbcd43862.webp",
+    "generic": false
+  },
+  {
+    "slug": "zaheer-khan",
+    "name": "Zaheer Khan",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-zaheer-khan-0-1f4c8d17-8372-4dc8-aa91-af3794896e9c.webp",
+    "generic": true
+  },
+  {
+    "slug": "ashish-nehra",
+    "name": "Ashish Nehra",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-ashish-nehra-0-054dec70-4c90-423f-8cc3-b14b15a9f394.webp",
+    "generic": false
+  },
+  {
+    "slug": "yuvraj-singh",
+    "name": "Yuvraj Singh",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-yuvraj-singh-0-0a89212a-eb6b-4d5c-8784-21b2719515ab.webp",
+    "generic": false
+  },
+  {
+    "slug": "ms-dhoni",
+    "name": "MS Dhoni",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-ms-dhoni-0-29b9b9ff-b43c-4f1e-9c64-7d6b75e5962b.webp",
+    "generic": false
+  },
+  {
+    "slug": "gautam-gambhir",
+    "name": "Gautam Gambhir",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-gautam-gambhir-0-784ec503-e7d9-48d4-97f4-35a1f85ddd46.webp",
+    "generic": false
+  },
+  {
+    "slug": "irfan-pathan",
+    "name": "Irfan Pathan",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-irfan-pathan-0-fe562a24-1b62-4bdd-a427-5cb82102a70f.webp",
+    "generic": false
+  },
+  {
+    "slug": "suresh-raina",
+    "name": "Suresh Raina",
+    "team": "India",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-suresh-raina-0-938db7bd-6c5e-4415-be41-9173c961a989.webp",
+    "generic": false
+  },
+  {
+    "slug": "shoaib-akhtar",
+    "name": "Shoaib Akhtar",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-shoaib-akhtar-0-b26ecc1e-9294-4868-9d3d-60737e990b8d.webp",
+    "generic": false
+  },
+  {
+    "slug": "shoaib-malik",
+    "name": "Shoaib Malik",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-shoaib-malik-0-f144114f-5cb9-4e8f-b3f6-50b8a7ea00a4.webp",
+    "generic": false
+  },
+  {
+    "slug": "shahid-afridi",
+    "name": "Shahid Afridi",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-shahid-afridi-0-52d4b2a4-4e37-4d6b-bdd8-da876903380f.webp",
+    "generic": false
+  },
+  {
+    "slug": "misbah-ul-haq",
+    "name": "Misbah-ul-Haq",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-misbah-ul-haq-0-034dd2c5-edc5-450a-9423-fc0647bfd2f3.webp",
+    "generic": false
+  },
+  {
+    "slug": "umar-gul",
+    "name": "Umar Gul",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-umar-gul-0-ec2f1dc6-22e8-4b5a-aeb0-db40691485e4.webp",
+    "generic": false
+  },
+  {
+    "slug": "saeed-ajmal",
+    "name": "Saeed Ajmal",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-saeed-ajmal-0-ac2a0a67-98e8-4bef-9ddd-081ceddcf519.webp",
+    "generic": false
+  },
+  {
+    "slug": "mohammad-hafeez",
+    "name": "Mohammad Hafeez",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-mohammad-hafeez-0-7c3b4a8f-2a32-4f55-bafc-3668ec32e405.webp",
+    "generic": false
+  },
+  {
+    "slug": "kamran-akmal",
+    "name": "Kamran Akmal",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-kamran-akmal-0-fcb89737-6d9c-49dc-8fa0-fee6e70359b9.webp",
+    "generic": false
+  },
+  {
+    "slug": "abdur-razzaq",
+    "name": "Abdur Razzaq",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-abdur-razzaq-0-674157ee-55f8-45db-98e5-d448ab801d83.webp",
+    "generic": false
+  },
+  {
+    "slug": "azhar-mahmood",
+    "name": "Azhar Mahmood",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-azhar-mahmood-0-49dac4d9-2fbf-46c4-951d-35f131d2dbbc.webp",
+    "generic": false
+  },
+  {
+    "slug": "salman-butt",
+    "name": "Salman Butt",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-salman-butt-0-372206b7-5874-496d-afd9-8fc2d39112b0.webp",
+    "generic": false
+  },
+  {
+    "slug": "danish-kaneria",
+    "name": "Danish Kaneria",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-danish-kaneria-0-6f41da81-97d8-4aac-ac7a-73a81e72711f.webp",
+    "generic": false
+  },
+  {
+    "slug": "mohammad-asif",
+    "name": "Mohammad Asif",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-mohammad-asif-0-f74c7dd3-cfc2-4181-8733-7d32b6bc9c5d.webp",
+    "generic": true
+  },
+  {
+    "slug": "mohammad-amir",
+    "name": "Mohammad Amir",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-mohammad-amir-0-951a9d1c-8c62-4b81-b995-63e7bd748c43.webp",
+    "generic": false
+  },
+  {
+    "slug": "wahab-riaz",
+    "name": "Wahab Riaz",
+    "team": "Pakistan",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-wahab-riaz-0-24d0c311-b171-489a-a786-83cfd356b426.webp",
+    "generic": false
+  },
+  {
+    "slug": "chris-gayle",
+    "name": "Chris Gayle",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-chris-gayle-0-fdf65387-a086-446c-b535-5407cb0bca70.webp",
+    "generic": false
+  },
+  {
+    "slug": "shivnarine-chanderpaul",
+    "name": "Shivnarine Chanderpaul",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-shivnarine-chanderpaul-0-d768533c-d0b2-4718-ba34-03d823ec1ce3.webp",
+    "generic": false
+  },
+  {
+    "slug": "ramnaresh-sarwan",
+    "name": "Ramnaresh Sarwan",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-ramnaresh-sarwan-0-09ffacda-47c0-4c72-b95a-22217cb5d66a.webp",
+    "generic": false
+  },
+  {
+    "slug": "dwayne-bravo",
+    "name": "Dwayne Bravo",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-dwayne-bravo-0-d98136ba-1708-4511-b22b-0ce907e527dd.webp",
+    "generic": true
+  },
+  {
+    "slug": "kieron-pollard",
+    "name": "Kieron Pollard",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-kieron-pollard-0-7dd7a700-2608-41bf-bcc4-7d5968dc5fa7.webp",
+    "generic": false
+  },
+  {
+    "slug": "marlon-samuels",
+    "name": "Marlon Samuels",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-marlon-samuels-0-a26ded89-195a-4fa1-8556-37ec08106e08.webp",
+    "generic": false
+  },
+  {
+    "slug": "darren-sammy",
+    "name": "Darren Sammy",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-darren-sammy-0-532e38ea-749d-45f5-9f51-202c130716c1.webp",
+    "generic": false
+  },
+  {
+    "slug": "denesh-ramdin",
+    "name": "Denesh Ramdin",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-denesh-ramdin-0-153f01e7-c132-4bd7-a1f3-c636a78085b8.webp",
+    "generic": false
+  },
+  {
+    "slug": "jerome-taylor",
+    "name": "Jerome Taylor",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-jerome-taylor-0-ae69ae95-ec5a-4c1b-bf35-0666f8fd3dae.webp",
+    "generic": false
+  },
+  {
+    "slug": "fidel-edwards",
+    "name": "Fidel Edwards",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-fidel-edwards-0-49bf7924-1513-4771-9f78-10c5c50bcaf8.webp",
+    "generic": false
+  },
+  {
+    "slug": "kemar-roach",
+    "name": "Kemar Roach",
+    "team": "West Indies",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-kemar-roach-0-ab422b9a-bd34-4916-a538-acb6cad6bfaf.webp",
+    "generic": false
+  },
+  {
+    "slug": "graeme-smith",
+    "name": "Graeme Smith",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-graeme-smith-0-68289327-e49d-4e17-868d-1af0d120f0fc.webp",
+    "generic": true
+  },
+  {
+    "slug": "hashim-amla",
+    "name": "Hashim Amla",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-hashim-amla-0-cf36e298-353d-429b-882d-6851dddad1b1.webp",
+    "generic": false
+  },
+  {
+    "slug": "ab-de-villiers",
+    "name": "AB de Villiers",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-ab-de-villiers-0-e505a9cc-9904-4480-8369-224aaffa930d.webp",
+    "generic": false
+  },
+  {
+    "slug": "herschelle-gibbs",
+    "name": "Herschelle Gibbs",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-herschelle-gibbs-0-95f3b974-8bd0-4ac0-98d7-5bb090f01b50.webp",
+    "generic": false
+  },
+  {
+    "slug": "gary-kirsten",
+    "name": "Gary Kirsten",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-gary-kirsten-0-4e1ca7a0-52d1-40b2-92b1-7757dcd29006.webp",
+    "generic": false
+  },
+  {
+    "slug": "mark-boucher",
+    "name": "Mark Boucher",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-mark-boucher-0-cb03d2c6-24d0-4fbf-ae69-6d57f50f986e.webp",
+    "generic": false
+  },
+  {
+    "slug": "dale-steyn",
+    "name": "Dale Steyn",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-dale-steyn-0-697ad730-f164-4a0b-818d-6055897b069c.webp",
+    "generic": false
+  },
+  {
+    "slug": "morne-morkel",
+    "name": "Morné Morkel",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-morne-morkel-0-b0145411-58b2-4485-ab7d-7fc325a11718.webp",
+    "generic": false
+  },
+  {
+    "slug": "makhaya-ntini",
+    "name": "Makhaya Ntini",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-makhaya-ntini-0-49648abc-ea0a-4942-b1a0-37d49629c5c4.webp",
+    "generic": false
+  },
+  {
+    "slug": "shaun-pollock",
+    "name": "Shaun Pollock",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-shaun-pollock-0-2281f4e9-e9d2-4ee1-be14-e6f2bbaaf1f3.webp",
+    "generic": false
+  },
+  {
+    "slug": "lance-klusener",
+    "name": "Lance Klusener",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-lance-klusener-0-ea9b41f6-a2d9-48d4-842e-df36911e704c.webp",
+    "generic": false
+  },
+  {
+    "slug": "jp-duminy",
+    "name": "JP Duminy",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-jp-duminy-0-defdea77-2817-4b7b-baba-d0b8a997a02e.webp",
+    "generic": false
+  },
+  {
+    "slug": "faf-du-plessis",
+    "name": "Faf du Plessis",
+    "team": "South Africa",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-faf-du-plessis-0-73115e89-ca9d-44bc-bd92-e5a031c4aca9.webp",
+    "generic": false
+  },
+  {
+    "slug": "alastair-cook",
+    "name": "Alastair Cook",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-alastair-cook-0-819e1aae-eac3-4495-903e-c45d5ba039d6.webp",
+    "generic": false
+  },
+  {
+    "slug": "kevin-pietersen",
+    "name": "Kevin Pietersen",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-kevin-pietersen-0-8b864a23-488f-4153-b791-e81b54985aea.webp",
+    "generic": false
+  },
+  {
+    "slug": "ian-bell",
+    "name": "Ian Bell",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-ian-bell-0-40004b7e-4531-410f-92d9-4f6fc0497dc8.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrew-strauss",
+    "name": "Andrew Strauss",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-andrew-strauss-0-9a42c28e-4fff-4e17-ae6c-73ba9f9270c8.webp",
+    "generic": false
+  },
+  {
+    "slug": "jonathan-trott",
+    "name": "Jonathan Trott",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-jonathan-trott-0-fc29fe74-f152-444c-a1f5-114c1d72aec0.webp",
+    "generic": false
+  },
+  {
+    "slug": "matt-prior",
+    "name": "Matt Prior",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-matt-prior-0-30f54fef-a735-45a3-a79e-aec6703f458b.webp",
+    "generic": false
+  },
+  {
+    "slug": "james-anderson",
+    "name": "James Anderson",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-james-anderson-0-dbfbfb4e-af85-4a3a-b5da-7b08b66dedf7.webp",
+    "generic": false
+  },
+  {
+    "slug": "stuart-broad",
+    "name": "Stuart Broad",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-stuart-broad-0-eb356e31-b6bb-41b1-85cf-0faef910f28c.webp",
+    "generic": false
+  },
+  {
+    "slug": "graeme-swann",
+    "name": "Graeme Swann",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-graeme-swann-0-39d9b999-6ea9-4664-be17-326ea2ed7085.webp",
+    "generic": false
+  },
+  {
+    "slug": "eoin-morgan",
+    "name": "Eoin Morgan",
+    "team": "England",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-eoin-morgan-0-0db9a188-698d-41cb-9aa2-2de07ae5bbf1.webp",
+    "generic": false
+  },
+  {
+    "slug": "brendon-mccullum",
+    "name": "Brendon McCullum",
+    "team": "New Zealand",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-brendon-mccullum-0-35b1012d-0b8a-46db-886b-d3a51d5ef51f.webp",
+    "generic": false
+  },
+  {
+    "slug": "ross-taylor",
+    "name": "Ross Taylor",
+    "team": "New Zealand",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-ross-taylor-0-94f7a8c3-b2dc-4876-a288-26560b83c6b3.webp",
+    "generic": false
+  },
+  {
+    "slug": "tim-southee",
+    "name": "Tim Southee",
+    "team": "New Zealand",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-tim-southee-0-28ac10b6-b756-4a07-942a-58e1ed6e69ed.webp",
+    "generic": false
+  },
+  {
+    "slug": "trent-boult",
+    "name": "Trent Boult",
+    "team": "New Zealand",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-trent-boult-0-b88ddcb6-bfb9-4ce9-ac45-d7d32b5812d9.webp",
+    "generic": false
+  },
+  {
+    "slug": "tillakaratne-dilshan",
+    "name": "Tillakaratne Dilshan",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-tillakaratne-dilshan-0-f1c7e635-cf6c-4173-bf8a-659a96bec7de.webp",
+    "generic": false
+  },
+  {
+    "slug": "lasith-malinga",
+    "name": "Lasith Malinga",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-lasith-malinga-0-8a4b6c4c-231a-46cd-b861-3989ba6b4436.webp",
+    "generic": false
+  },
+  {
+    "slug": "rangana-herath",
+    "name": "Rangana Herath",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-rangana-herath-0-2850a1fd-8ee2-4a82-a6af-214fda0fa32a.webp",
+    "generic": false
+  },
+  {
+    "slug": "angelo-mathews",
+    "name": "Angelo Mathews",
+    "team": "Sri Lanka",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-angelo-mathews-0-f8009b30-4890-45e1-8604-5e939e35ee95.webp",
+    "generic": false
+  },
+  {
+    "slug": "tamim-iqbal",
+    "name": "Tamim Iqbal",
+    "team": "Bangladesh",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-tamim-iqbal-0-bbb0bb30-c507-4e90-a523-65802cf9311c.webp",
+    "generic": false
+  },
+  {
+    "slug": "mashrafe-mortaza",
+    "name": "Mashrafe Mortaza",
+    "team": "Bangladesh",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-mashrafe-mortaza-0-1054bde2-a313-4539-ae2e-e698144a47ca.webp",
+    "generic": false
+  },
+  {
+    "slug": "mahmudullah",
+    "name": "Mahmudullah",
+    "team": "Bangladesh",
+    "era": "Legend",
+    "image": "/cricket-pokemon/media-generation-mahmudullah-0-377b1c99-2901-499a-9e12-16ae94ed6bfb.webp",
+    "generic": true
+  },
+  {
+    "slug": "rohit-sharma",
+    "name": "Rohit Sharma",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-rohit-sharma-0-0dbc8ec0-0b00-4125-9c66-8800a28080c0.webp",
+    "generic": false
+  },
+  {
+    "slug": "virat-kohli",
+    "name": "Virat Kohli",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-virat-kohli-0-5e104679-d1ee-4dc2-89fc-f6e381b1910d.webp",
+    "generic": false
+  },
+  {
+    "slug": "jasprit-bumrah",
+    "name": "Jasprit Bumrah",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-jasprit-bumrah-0-d6558777-a3ab-40a0-8ce3-cc0413a311f4.webp",
+    "generic": false
+  },
+  {
+    "slug": "ravindra-jadeja",
+    "name": "Ravindra Jadeja",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-ravindra-jadeja-0-40f47ef0-f471-4cc1-9ecb-9b60b0e0ef63.webp",
+    "generic": false
+  },
+  {
+    "slug": "ravichandran-ashwin",
+    "name": "Ravichandran Ashwin",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-ravichandran-ashwin-0-1d4fa05d-da50-40e0-8ddb-fb87f17e76bb.webp",
+    "generic": false
+  },
+  {
+    "slug": "kl-rahul",
+    "name": "KL Rahul",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-kl-rahul-0-83498919-6bc4-4988-9620-8c7e4e176ca8.webp",
+    "generic": false
+  },
+  {
+    "slug": "shubman-gill",
+    "name": "Shubman Gill",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-shubman-gill-0-24dbd5d4-23ed-457b-9425-f55b0332eba1.webp",
+    "generic": false
+  },
+  {
+    "slug": "rishabh-pant",
+    "name": "Rishabh Pant",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-rishabh-pant-0-caeb3169-2538-48f7-b26d-084291a6216f.webp",
+    "generic": false
+  },
+  {
+    "slug": "hardik-pandya",
+    "name": "Hardik Pandya",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-hardik-pandya-0-1528eac4-3ac9-4ecc-943a-579cbbcbf8d7.webp",
+    "generic": false
+  },
+  {
+    "slug": "mohammed-siraj",
+    "name": "Mohammed Siraj",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-mohammed-siraj-0-e2ac6beb-16b0-45fe-a08e-faf9ba31b887.webp",
+    "generic": false
+  },
+  {
+    "slug": "mohammed-shami",
+    "name": "Mohammed Shami",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-mohammed-shami-0-2d6a9f7f-da63-4476-a4be-b5392d3b2bcd.webp",
+    "generic": false
+  },
+  {
+    "slug": "kuldeep-yadav",
+    "name": "Kuldeep Yadav",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-kuldeep-yadav-0-f15e6226-ec31-4ba2-9386-96ba1c2e0a4c.webp",
+    "generic": false
+  },
+  {
+    "slug": "axar-patel",
+    "name": "Axar Patel",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-axar-patel-0-0734a488-9ab8-429a-8037-618560461f73.webp",
+    "generic": false
+  },
+  {
+    "slug": "suryakumar-yadav",
+    "name": "Suryakumar Yadav",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-suryakumar-yadav-0-60255dd7-fb77-4bb3-a2c8-4c10bcb15758.webp",
+    "generic": false
+  },
+  {
+    "slug": "shreyas-iyer",
+    "name": "Shreyas Iyer",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-shreyas-iyer-0-4a874329-0274-405e-af2e-3f7b7d05b30e.webp",
+    "generic": false
+  },
+  {
+    "slug": "sanju-samson",
+    "name": "Sanju Samson",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-sanju-samson-0-34d18df0-aa75-4580-9c84-97b8aa7d77de.webp",
+    "generic": false
+  },
+  {
+    "slug": "ishan-kishan",
+    "name": "Ishan Kishan",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-ishan-kishan-0-2a3bd935-5334-4094-a9e2-34f3a318cfb1.webp",
+    "generic": false
+  },
+  {
+    "slug": "washington-sundar",
+    "name": "Washington Sundar",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-washington-sundar-0-0a0e7009-8b4f-40b2-bad5-dbfa436b4836.webp",
+    "generic": false
+  },
+  {
+    "slug": "babar-azam",
+    "name": "Babar Azam",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-babar-azam-0-6c0fc4de-2aa3-4b77-ae26-2a2d560fc962.webp",
+    "generic": false
+  },
+  {
+    "slug": "mohammad-rizwan",
+    "name": "Mohammad Rizwan",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-mohammad-rizwan-0-65d5a1e0-ecd6-4ec5-a3e8-3ed5cc79175f.webp",
+    "generic": false
+  },
+  {
+    "slug": "shaheen-shah-afridi",
+    "name": "Shaheen Shah Afridi",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-shaheen-shah-afridi-0-fb06ad27-86dc-4985-8bac-8b55495e1db3.webp",
+    "generic": false
+  },
+  {
+    "slug": "naseem-shah",
+    "name": "Naseem Shah",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-naseem-shah-0-ec8fd0c3-d14d-46cd-aa2e-65cead704f9b.webp",
+    "generic": false
+  },
+  {
+    "slug": "haris-rauf",
+    "name": "Haris Rauf",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-haris-rauf-0-b8a74d1d-6a2d-4a0a-8e51-6dbf321db89a.webp",
+    "generic": false
+  },
+  {
+    "slug": "shadab-khan",
+    "name": "Shadab Khan",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-shadab-khan-0-4d2a0d87-bca9-40b4-84f0-f13fa324ac06.webp",
+    "generic": false
+  },
+  {
+    "slug": "fakhar-zaman",
+    "name": "Fakhar Zaman",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-fakhar-zaman-0-d4b89b23-d5b8-4319-bbcf-6ad4274c46ba.webp",
+    "generic": false
+  },
+  {
+    "slug": "imam-ul-haq",
+    "name": "Imam-ul-Haq",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-imam-ul-haq-0-14054088-d0bd-4364-9334-f1a47192031f.webp",
+    "generic": false
+  },
+  {
+    "slug": "shan-masood",
+    "name": "Shan Masood",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-shan-masood-0-feb91865-808e-4c39-a358-2bb6a2e8995c.webp",
+    "generic": false
+  },
+  {
+    "slug": "saud-shakeel",
+    "name": "Saud Shakeel",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-saud-shakeel-0-e700a8fe-3194-4faa-a7f0-f780e53f7a34.webp",
+    "generic": false
+  },
+  {
+    "slug": "salman-ali-agha",
+    "name": "Salman Ali Agha",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-salman-ali-agha-0-192e3df6-97f6-4f98-b36a-dee2c43a22a6.webp",
+    "generic": false
+  },
+  {
+    "slug": "abrar-ahmed",
+    "name": "Abrar Ahmed",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-abrar-ahmed-0-c1492558-65bb-4e23-b09a-953c60e82198.webp",
+    "generic": false
+  },
+  {
+    "slug": "pat-cummins",
+    "name": "Pat Cummins",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-pat-cummins-0-f0efc823-e9aa-41ba-be72-825f9af8253a.webp",
+    "generic": false
+  },
+  {
+    "slug": "steve-smith",
+    "name": "Steve Smith",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-steve-smith-0-0fb0d813-dbe3-4590-bd51-89ddb384d418.webp",
+    "generic": true
+  },
+  {
+    "slug": "david-warner",
+    "name": "David Warner",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-david-warner-0-d78a8cfb-273a-4ca2-8185-64a3a82082cb.webp",
+    "generic": true
+  },
+  {
+    "slug": "mitchell-starc",
+    "name": "Mitchell Starc",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-mitchell-starc-0-21b898fa-a8f2-4c61-96a3-ccf1b63776b3.webp",
+    "generic": false
+  },
+  {
+    "slug": "josh-hazlewood",
+    "name": "Josh Hazlewood",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-josh-hazlewood-0-989c0ae8-2576-484f-8c3e-8085633a751c.webp",
+    "generic": false
+  },
+  {
+    "slug": "nathan-lyon",
+    "name": "Nathan Lyon",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-nathan-lyon-0-b94875fe-7c22-437f-8f6b-a6e29c96dc43.webp",
+    "generic": false
+  },
+  {
+    "slug": "travis-head",
+    "name": "Travis Head",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-travis-head-0-034edf94-02d5-4575-91a6-e6ae15f94074.webp",
+    "generic": false
+  },
+  {
+    "slug": "marnus-labuschagne",
+    "name": "Marnus Labuschagne",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-marnus-labuschagne-0-699d3339-2198-47d5-a8f1-4daac7474f19.webp",
+    "generic": false
+  },
+  {
+    "slug": "glenn-maxwell",
+    "name": "Glenn Maxwell",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-glenn-maxwell-0-26ddb047-853f-4050-a877-fc2b813ee4d1.webp",
+    "generic": false
+  },
+  {
+    "slug": "alex-carey",
+    "name": "Alex Carey",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-alex-carey-0-9f648111-9b69-4c1d-865e-c21d7fd87327.webp",
+    "generic": false
+  },
+  {
+    "slug": "usman-khawaja",
+    "name": "Usman Khawaja",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-usman-khawaja-0-0fb44ba6-830e-4509-b8f6-4b2de85d1411.webp",
+    "generic": false
+  },
+  {
+    "slug": "cameron-green",
+    "name": "Cameron Green",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-cameron-green-0-6f71337e-6ea9-42d7-a65b-4b685d5640c2.webp",
+    "generic": false
+  },
+  {
+    "slug": "joe-root",
+    "name": "Joe Root",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-joe-root-0-6ae4d350-fbd1-41af-b5cf-736acbeab7d6.webp",
+    "generic": false
+  },
+  {
+    "slug": "ben-stokes",
+    "name": "Ben Stokes",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-ben-stokes-0-cc3ab9c1-2cd7-4b6d-aad0-24d1f893ef10.webp",
+    "generic": false
+  },
+  {
+    "slug": "jos-buttler",
+    "name": "Jos Buttler",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-jos-buttler-0-a83aa70d-9fc3-4643-93fe-d2e4e273af22.webp",
+    "generic": false
+  },
+  {
+    "slug": "jofra-archer",
+    "name": "Jofra Archer",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-jofra-archer-0-9e887191-f700-451c-a46a-a6307d24b1da.webp",
+    "generic": false
+  },
+  {
+    "slug": "mark-wood",
+    "name": "Mark Wood",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-mark-wood-0-2264d8aa-bb47-4ebe-9fb1-89803a2095a6.webp",
+    "generic": false
+  },
+  {
+    "slug": "jonny-bairstow",
+    "name": "Jonny Bairstow",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-jonny-bairstow-0-c5f5e21e-218a-43bb-a990-2a400493b734.webp",
+    "generic": false
+  },
+  {
+    "slug": "harry-brook",
+    "name": "Harry Brook",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-harry-brook-0-068b98c7-2ed7-4e2b-a610-6e813c42eea8.webp",
+    "generic": false
+  },
+  {
+    "slug": "ollie-pope",
+    "name": "Ollie Pope",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-ollie-pope-0-4b932dfd-df0e-4714-ae49-3a936ad8fc4e.webp",
+    "generic": true
+  },
+  {
+    "slug": "chris-woakes",
+    "name": "Chris Woakes",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-chris-woakes-0-f5aac23b-956a-4e71-b096-7aa36ae9087c.webp",
+    "generic": false
+  },
+  {
+    "slug": "adil-rashid",
+    "name": "Adil Rashid",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-adil-rashid-0-ab6020aa-5326-4fb5-8b9d-95c2df562118.webp",
+    "generic": false
+  },
+  {
+    "slug": "kane-williamson",
+    "name": "Kane Williamson",
+    "team": "New Zealand",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-kane-williamson-0-addc245e-60e1-4ae3-bd18-9c0c53a33d9f.webp",
+    "generic": false
+  },
+  {
+    "slug": "devon-conway",
+    "name": "Devon Conway",
+    "team": "New Zealand",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-devon-conway-0-a6ee235c-e904-4e0f-8454-03b0c278cbe6.webp",
+    "generic": false
+  },
+  {
+    "slug": "daryl-mitchell",
+    "name": "Daryl Mitchell",
+    "team": "New Zealand",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-daryl-mitchell-0-bcbc0633-6e3f-4621-9b54-1080dd414012.webp",
+    "generic": false
+  },
+  {
+    "slug": "glenn-phillips",
+    "name": "Glenn Phillips",
+    "team": "New Zealand",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-glenn-phillips-0-a974109c-40eb-4dd2-b61a-87d05cb8c0af.webp",
+    "generic": false
+  },
+  {
+    "slug": "mitchell-santner",
+    "name": "Mitchell Santner",
+    "team": "New Zealand",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-mitchell-santner-0-cb1e1827-a67b-4470-b69a-ce0565a3b65d.webp",
+    "generic": false
+  },
+  {
+    "slug": "rachin-ravindra",
+    "name": "Rachin Ravindra",
+    "team": "New Zealand",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-rachin-ravindra-0-777c9b21-aca2-4f60-894b-da626b2900cc.webp",
+    "generic": false
+  },
+  {
+    "slug": "matt-henry",
+    "name": "Matt Henry",
+    "team": "New Zealand",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-matt-henry-0-47fb0088-78fc-478b-a848-a592f876e778.webp",
+    "generic": false
+  },
+  {
+    "slug": "kyle-jamieson",
+    "name": "Kyle Jamieson",
+    "team": "New Zealand",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-kyle-jamieson-0-26424962-5015-433f-a0fe-66c8eba8e983.webp",
+    "generic": false
+  },
+  {
+    "slug": "kagiso-rabada",
+    "name": "Kagiso Rabada",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-kagiso-rabada-0-b4d0ddac-228b-4db9-8043-d7ed2304af2f.webp",
+    "generic": false
+  },
+  {
+    "slug": "quinton-de-kock",
+    "name": "Quinton de Kock",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-quinton-de-kock-0-740e0def-2d8e-4ee1-a1c7-efb6c38955b9.webp",
+    "generic": false
+  },
+  {
+    "slug": "aiden-markram",
+    "name": "Aiden Markram",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-aiden-markram-0-38bbf572-e0aa-40d1-8fd5-01a0b97be339.webp",
+    "generic": false
+  },
+  {
+    "slug": "heinrich-klaasen",
+    "name": "Heinrich Klaasen",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-heinrich-klaasen-0-a7e1e41c-d6c5-4eb3-a9b6-81de1c527d27.webp",
+    "generic": false
+  },
+  {
+    "slug": "david-miller",
+    "name": "David Miller",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-david-miller-0-0de568ac-a0a3-4dae-b5c0-645c30f9963b.webp",
+    "generic": false
+  },
+  {
+    "slug": "rassie-van-der-dussen",
+    "name": "Rassie van der Dussen",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-rassie-van-der-dussen-0-ef07149e-4101-4c13-9568-b349efa1a7e1.webp",
+    "generic": false
+  },
+  {
+    "slug": "anrich-nortje",
+    "name": "Anrich Nortje",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-anrich-nortje-0-8072069e-3fdd-49c3-af58-65727e723440.webp",
+    "generic": true
+  },
+  {
+    "slug": "keshav-maharaj",
+    "name": "Keshav Maharaj",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-keshav-maharaj-0-53b92ee2-2332-42b5-ac25-df12aa3ec79d.webp",
+    "generic": false
+  },
+  {
+    "slug": "marco-jansen",
+    "name": "Marco Jansen",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-marco-jansen-0-5b41505f-64f7-4101-93a1-41cee1a593cc.webp",
+    "generic": false
+  },
+  {
+    "slug": "tabraiz-shamsi",
+    "name": "Tabraiz Shamsi",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-tabraiz-shamsi-0-9882d317-475e-4ef1-89c4-befb952f6526.webp",
+    "generic": false
+  },
+  {
+    "slug": "nicholas-pooran",
+    "name": "Nicholas Pooran",
+    "team": "West Indies",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-nicholas-pooran-0-52981f82-95a4-456c-8d53-dda1d8c190de.webp",
+    "generic": false
+  },
+  {
+    "slug": "shai-hope",
+    "name": "Shai Hope",
+    "team": "West Indies",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-shai-hope-0-4d12f20d-2fdc-4b94-bfba-ca944a2ff6f0.webp",
+    "generic": false
+  },
+  {
+    "slug": "jason-holder",
+    "name": "Jason Holder",
+    "team": "West Indies",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-jason-holder-0-2a04adf7-fae6-49b1-bd4e-c6374a2bd2c8.webp",
+    "generic": false
+  },
+  {
+    "slug": "andre-russell",
+    "name": "Andre Russell",
+    "team": "West Indies",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-andre-russell-0-45222d28-3ff5-48ed-9783-20f9bec3d6ee.webp",
+    "generic": false
+  },
+  {
+    "slug": "rovman-powell",
+    "name": "Rovman Powell",
+    "team": "West Indies",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-rovman-powell-0-d9f022f2-fd5b-4456-8352-2a6045cd8c63.webp",
+    "generic": false
+  },
+  {
+    "slug": "alzarri-joseph",
+    "name": "Alzarri Joseph",
+    "team": "West Indies",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-alzarri-joseph-0-f11fc4aa-fcee-4b3f-8df9-06725062d29d.webp",
+    "generic": false
+  },
+  {
+    "slug": "shimron-hetmyer",
+    "name": "Shimron Hetmyer",
+    "team": "West Indies",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-shimron-hetmyer-0-621bc0f6-76b2-4741-8ab0-b15583774870.webp",
+    "generic": false
+  },
+  {
+    "slug": "akeal-hosein",
+    "name": "Akeal Hosein",
+    "team": "West Indies",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-akeal-hosein-0-92c39f50-5549-46e6-913a-dd13258fd05c.webp",
+    "generic": false
+  },
+  {
+    "slug": "dinesh-chandimal",
+    "name": "Dinesh Chandimal",
+    "team": "Sri Lanka",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-dinesh-chandimal-0-dfc43df5-68e3-4005-9dff-2a8112d90261.webp",
+    "generic": false
+  },
+  {
+    "slug": "kusal-mendis",
+    "name": "Kusal Mendis",
+    "team": "Sri Lanka",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-kusal-mendis-0-11ada9cb-bf91-4dbd-a8a4-b34083648688.webp",
+    "generic": false
+  },
+  {
+    "slug": "wanindu-hasaranga",
+    "name": "Wanindu Hasaranga",
+    "team": "Sri Lanka",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-wanindu-hasaranga-0-28a23aa6-6775-4909-a68e-d4f501ba1792.webp",
+    "generic": false
+  },
+  {
+    "slug": "dimuth-karunaratne",
+    "name": "Dimuth Karunaratne",
+    "team": "Sri Lanka",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-dimuth-karunaratne-0-0743bb9d-17c6-48d8-88b5-e3ef4231996d.webp",
+    "generic": false
+  },
+  {
+    "slug": "lahiru-kumara",
+    "name": "Lahiru Kumara",
+    "team": "Sri Lanka",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-lahiru-kumara-0-ca2d8b7c-79fe-4866-a34c-f57913134b33.webp",
+    "generic": false
+  },
+  {
+    "slug": "shakib-al-hasan",
+    "name": "Shakib Al Hasan",
+    "team": "Bangladesh",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-shakib-al-hasan-0-4e1bf3b9-0d17-42fb-b0cc-17a3526c4322.webp",
+    "generic": false
+  },
+  {
+    "slug": "mushfiqur-rahim",
+    "name": "Mushfiqur Rahim",
+    "team": "Bangladesh",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-mushfiqur-rahim-0-82a5f7c9-5e08-4114-995d-3ae09c8301b3.webp",
+    "generic": false
+  },
+  {
+    "slug": "mustafizur-rahman",
+    "name": "Mustafizur Rahman",
+    "team": "Bangladesh",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-mustafizur-rahman-0-6f4b02ac-6b83-41b7-9f7a-7a56229df770.webp",
+    "generic": true
+  },
+  {
+    "slug": "liton-das",
+    "name": "Liton Das",
+    "team": "Bangladesh",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-liton-das-0-d4cad3d6-5a1e-4c93-8fb8-6bc9f678a767.webp",
+    "generic": true
+  },
+  {
+    "slug": "mehidy-hasan-miraz",
+    "name": "Mehidy Hasan Miraz",
+    "team": "Bangladesh",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-mehidy-hasan-miraz-0-6580a1d1-6113-4251-bd7b-ad8cbc4ec875.webp",
+    "generic": false
+  },
+  {
+    "slug": "rashid-khan",
+    "name": "Rashid Khan",
+    "team": "Afghanistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-rashid-khan-0-158624d7-b42c-48ef-adc8-72ff99cde77b.webp",
+    "generic": false
+  },
+  {
+    "slug": "mohammad-nabi",
+    "name": "Mohammad Nabi",
+    "team": "Afghanistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-mohammad-nabi-0-8232880f-1753-497c-8b5c-45bf3f3c30db.webp",
+    "generic": false
+  },
+  {
+    "slug": "yashasvi-jaiswal",
+    "name": "Yashasvi Jaiswal",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-yashasvi-jaiswal-0-2eca1b40-eec5-4da1-8496-59a2f5f4601e.webp",
+    "generic": false
+  },
+  {
+    "slug": "abhishek-sharma",
+    "name": "Abhishek Sharma",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-abhishek-sharma-0-72ff4c94-c89b-47f3-9dac-863c13eacb5a.webp",
+    "generic": false
+  },
+  {
+    "slug": "tilak-varma",
+    "name": "Tilak Varma",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-tilak-varma-0-68009bec-c80b-4d7d-aba4-a884ce3b66a6.webp",
+    "generic": false
+  },
+  {
+    "slug": "rinku-singh",
+    "name": "Rinku Singh",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-rinku-singh-0-735c4e05-309c-4be4-8a0f-e80870957f92.webp",
+    "generic": true
+  },
+  {
+    "slug": "dhruv-jurel",
+    "name": "Dhruv Jurel",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-dhruv-jurel-0-aea13288-e6f7-4f0d-a3a5-625c26ecdcf4.webp",
+    "generic": true
+  },
+  {
+    "slug": "sai-sudharsan",
+    "name": "Sai Sudharsan",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-sai-sudharsan-0-3386e826-2805-4f5b-b8bc-4f33958f9d37.webp",
+    "generic": false
+  },
+  {
+    "slug": "nitish-kumar-reddy",
+    "name": "Nitish Kumar Reddy",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-nitish-kumar-reddy-0-053e5346-07e7-46ae-8c6c-d583ad90c6c1.webp",
+    "generic": true
+  },
+  {
+    "slug": "harshit-rana",
+    "name": "Harshit Rana",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-harshit-rana-0-c3e585da-0265-497e-a3f0-69f8a63db2f2.webp",
+    "generic": true
+  },
+  {
+    "slug": "arshdeep-singh",
+    "name": "Arshdeep Singh",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-arshdeep-singh-0-29bb4c91-51b7-46f1-aece-0b0ecaea3562.webp",
+    "generic": false
+  },
+  {
+    "slug": "prasidh-krishna",
+    "name": "Prasidh Krishna",
+    "team": "India",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-prasidh-krishna-0-5b5fdd56-8acb-438d-b0cc-89504a93e6af.webp",
+    "generic": false
+  },
+  {
+    "slug": "saim-ayub",
+    "name": "Saim Ayub",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-saim-ayub-0-0377891a-a5a8-42cb-adb9-7ce70e2624ab.webp",
+    "generic": false
+  },
+  {
+    "slug": "haseebullah-khan",
+    "name": "Haseebullah Khan",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-haseebullah-khan-0-d6f8b42f-aadc-44bb-b191-cf4c84498672.webp",
+    "generic": false
+  },
+  {
+    "slug": "mohammad-haris",
+    "name": "Mohammad Haris",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-mohammad-haris-0-c1c7b4c6-ef3d-46f1-b01a-bc2fbd3203b0.webp",
+    "generic": false
+  },
+  {
+    "slug": "irfan-khan",
+    "name": "Irfan Khan",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-irfan-khan-0-a9e45e3f-144d-40d6-9142-2e78806fe759.webp",
+    "generic": false
+  },
+  {
+    "slug": "abbas-afridi",
+    "name": "Abbas Afridi",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-abbas-afridi-0-d394e4bd-f3d7-497f-b1d2-a5b9f1fadf37.webp",
+    "generic": false
+  },
+  {
+    "slug": "sufiyan-muqeem",
+    "name": "Sufiyan Muqeem",
+    "team": "Pakistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-sufiyan-muqeem-0-8945fc68-2571-4a1d-a147-df0ac717ddf6.webp",
+    "generic": true
+  },
+  {
+    "slug": "jake-fraser-mcgurk",
+    "name": "Jake Fraser-McGurk",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-jake-fraser-mcgurk-0-91d250c8-27bc-445c-9229-7c1dbbd99362.webp",
+    "generic": false
+  },
+  {
+    "slug": "cooper-connolly",
+    "name": "Cooper Connolly",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-cooper-connolly-0-1abd73b8-56f0-4e6c-a604-b6c89b3ca6e6.webp",
+    "generic": false
+  },
+  {
+    "slug": "nathan-ellis",
+    "name": "Nathan Ellis",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-nathan-ellis-0-033f6ad0-67f5-4e7f-b398-52d5d70a839f.webp",
+    "generic": false
+  },
+  {
+    "slug": "xavier-bartlett",
+    "name": "Xavier Bartlett",
+    "team": "Australia",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-xavier-bartlett-0-6b74526a-9c51-4161-8a61-d67ffdcfc30a.webp",
+    "generic": true
+  },
+  {
+    "slug": "jacob-bethell",
+    "name": "Jacob Bethell",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-jacob-bethell-0-8f0a13c0-316d-4515-935a-08c790ee4ec7.webp",
+    "generic": false
+  },
+  {
+    "slug": "jamie-smith",
+    "name": "Jamie Smith",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-jamie-smith-0-99fd571e-8ee3-4f82-866f-de7adf7eba7f.webp",
+    "generic": false
+  },
+  {
+    "slug": "gus-atkinson",
+    "name": "Gus Atkinson",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-gus-atkinson-0-6409ec3f-b0ae-40cf-b449-11b09afb4316.webp",
+    "generic": false
+  },
+  {
+    "slug": "brydon-carse",
+    "name": "Brydon Carse",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-brydon-carse-0-021779ab-26a6-4947-b3b9-4f07efef6759.webp",
+    "generic": false
+  },
+  {
+    "slug": "rehan-ahmed",
+    "name": "Rehan Ahmed",
+    "team": "England",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-rehan-ahmed-0-375e891b-cfc9-448e-9ba1-bd1b4ec3c529.webp",
+    "generic": false
+  },
+  {
+    "slug": "bevon-jacobs",
+    "name": "Bevon Jacobs",
+    "team": "New Zealand",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-bevon-jacobs-0-88309877-25c3-4a88-9fce-94ab07da3c56.webp",
+    "generic": true
+  },
+  {
+    "slug": "zak-foulkes",
+    "name": "Zak Foulkes",
+    "team": "New Zealand",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-zak-foulkes-0-225167a4-9901-4913-982f-38f7c87e1e4e.webp",
+    "generic": false
+  },
+  {
+    "slug": "william-orourke",
+    "name": "William O'Rourke",
+    "team": "New Zealand",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-william-orourke-0-975a0db8-ebae-430c-8751-819335cf2cc5.webp",
+    "generic": false
+  },
+  {
+    "slug": "dewald-brevis",
+    "name": "Dewald Brevis",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-dewald-brevis-0-581e002a-7d5f-4a76-994c-24dbd238499c.webp",
+    "generic": false
+  },
+  {
+    "slug": "tristan-stubbs",
+    "name": "Tristan Stubbs",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-tristan-stubbs-0-9a771db9-3d07-48bd-9a38-79dda6b9acad.webp",
+    "generic": false
+  },
+  {
+    "slug": "ryan-rickelton",
+    "name": "Ryan Rickelton",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-ryan-rickelton-0-12942108-609e-48bf-8f99-5973fd98b78d.webp",
+    "generic": false
+  },
+  {
+    "slug": "kwena-maphaka",
+    "name": "Kwena Maphaka",
+    "team": "South Africa",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-kwena-maphaka-0-39e62f64-2dc7-4b0c-9532-7dc0ce8013b3.webp",
+    "generic": true
+  },
+  {
+    "slug": "shamar-joseph",
+    "name": "Shamar Joseph",
+    "team": "West Indies",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-shamar-joseph-0-762bfda5-3774-403d-a7ed-ba5ef75905da.webp",
+    "generic": true
+  },
+  {
+    "slug": "jayden-seales",
+    "name": "Jayden Seales",
+    "team": "West Indies",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-jayden-seales-0-eaad2814-55f3-49e4-954b-ac6ce920949b.webp",
+    "generic": false
+  },
+  {
+    "slug": "jewel-andrew",
+    "name": "Jewel Andrew",
+    "team": "West Indies",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-jewel-andrew-0-fd6e5fce-a06c-4309-81c0-98040e91d35f.webp",
+    "generic": false
+  },
+  {
+    "slug": "dunith-wellalage",
+    "name": "Dunith Wellalage",
+    "team": "Sri Lanka",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-dunith-wellalage-0-9ee8deba-2b37-4fe4-a9e6-82f90812899d.webp",
+    "generic": false
+  },
+  {
+    "slug": "matheesha-pathirana",
+    "name": "Matheesha Pathirana",
+    "team": "Sri Lanka",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-matheesha-pathirana-0-ed0bd28e-3194-416b-9747-8e6bfffacda9.webp",
+    "generic": true
+  },
+  {
+    "slug": "tanzid-hasan",
+    "name": "Tanzid Hasan",
+    "team": "Bangladesh",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-tanzid-hasan-0-a81358a5-47f6-4871-8d91-b3cb4212dc25.webp",
+    "generic": false
+  },
+  {
+    "slug": "tanzim-hasan-sakib",
+    "name": "Tanzim Hasan Sakib",
+    "team": "Bangladesh",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-tanzim-hasan-sakib-0-69576a63-1d84-4470-a01a-0125758b7884.webp",
+    "generic": false
+  },
+  {
+    "slug": "allah-mohammad-ghazanfar",
+    "name": "Allah Mohammad Ghazanfar",
+    "team": "Afghanistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-allah-mohammad-ghazanfar-0-67a6ac58-814e-4a0a-bcb2-5fcccbc50e1d.webp",
+    "generic": false
+  },
+  {
+    "slug": "sediqullah-atal",
+    "name": "Sediqullah Atal",
+    "team": "Afghanistan",
+    "era": "Current",
+    "image": "/cricket-pokemon/media-generation-sediqullah-atal-0-dc141935-2705-4c47-9bbd-8079d987dc2c.webp",
+    "generic": false
+  }
+]

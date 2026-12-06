@@ -1,0 +1,2459 @@
+[
+  {
+    "slug": "sakuramon",
+    "name": "Sakuramon",
+    "style": "school",
+    "outfit": "navy sailor uniform with red ribbon, pleated skirt",
+    "hair": "brown long twin-tails with bows with purple bows"
+  },
+  {
+    "slug": "sakuraelle",
+    "name": "Sakuraelle",
+    "style": "school",
+    "outfit": "black sailor uniform with red ribbon, pleated skirt",
+    "hair": "black long twin-tails with bows with purple bows"
+  },
+  {
+    "slug": "sakurabell",
+    "name": "Sakurabell",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with red ribbon, pleated skirt",
+    "hair": "blonde long twin-tails with bows with purple bows"
+  },
+  {
+    "slug": "sakurachan",
+    "name": "Sakurachan",
+    "style": "school",
+    "outfit": "dark green sailor uniform with red ribbon, pleated skirt",
+    "hair": "auburn long twin-tails with bows with purple bows"
+  },
+  {
+    "slug": "sakurapix",
+    "name": "Sakurapix",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with red ribbon, pleated skirt",
+    "hair": "chestnut long twin-tails with bows with purple bows"
+  },
+  {
+    "slug": "hanamon",
+    "name": "Hanamon",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with red ribbon, pleated skirt",
+    "hair": "dark brown long twin-tails with bows with purple bows"
+  },
+  {
+    "slug": "hanaelle",
+    "name": "Hanaelle",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with red ribbon, pleated skirt",
+    "hair": "honey blonde long twin-tails with bows with purple bows"
+  },
+  {
+    "slug": "hanabell",
+    "name": "Hanabell",
+    "style": "school",
+    "outfit": "forest green sailor uniform with red ribbon, pleated skirt",
+    "hair": "copper long twin-tails with bows with purple bows"
+  },
+  {
+    "slug": "hanachan",
+    "name": "Hanachan",
+    "style": "school",
+    "outfit": "navy sailor uniform with pink ribbon, pleated skirt",
+    "hair": "brown short bob with headband with purple bows"
+  },
+  {
+    "slug": "hanapix",
+    "name": "Hanapix",
+    "style": "school",
+    "outfit": "black sailor uniform with pink ribbon, pleated skirt",
+    "hair": "black short bob with headband with purple bows"
+  },
+  {
+    "slug": "momomon",
+    "name": "Momomon",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with pink ribbon, pleated skirt",
+    "hair": "blonde short bob with headband with purple bows"
+  },
+  {
+    "slug": "momoelle",
+    "name": "Momoelle",
+    "style": "school",
+    "outfit": "dark green sailor uniform with pink ribbon, pleated skirt",
+    "hair": "auburn short bob with headband with purple bows"
+  },
+  {
+    "slug": "momobell",
+    "name": "Momobell",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with pink ribbon, pleated skirt",
+    "hair": "chestnut short bob with headband with purple bows"
+  },
+  {
+    "slug": "momochan",
+    "name": "Momochan",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with pink ribbon, pleated skirt",
+    "hair": "dark brown short bob with headband with purple bows"
+  },
+  {
+    "slug": "momopix",
+    "name": "Momopix",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with pink ribbon, pleated skirt",
+    "hair": "honey blonde short bob with headband with purple bows"
+  },
+  {
+    "slug": "yukimon",
+    "name": "Yukimon",
+    "style": "school",
+    "outfit": "forest green sailor uniform with pink ribbon, pleated skirt",
+    "hair": "copper short bob with headband with purple bows"
+  },
+  {
+    "slug": "yukielle",
+    "name": "Yukielle",
+    "style": "school",
+    "outfit": "navy sailor uniform with blue ribbon, pleated skirt",
+    "hair": "brown long straight with ribbon with purple bows"
+  },
+  {
+    "slug": "yukibell",
+    "name": "Yukibell",
+    "style": "school",
+    "outfit": "black sailor uniform with blue ribbon, pleated skirt",
+    "hair": "black long straight with ribbon with purple bows"
+  },
+  {
+    "slug": "yukichan",
+    "name": "Yukichan",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with blue ribbon, pleated skirt",
+    "hair": "blonde long straight with ribbon with purple bows"
+  },
+  {
+    "slug": "yukipix",
+    "name": "Yukipix",
+    "style": "school",
+    "outfit": "dark green sailor uniform with blue ribbon, pleated skirt",
+    "hair": "auburn long straight with ribbon with purple bows"
+  },
+  {
+    "slug": "rinmon",
+    "name": "Rinmon",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with blue ribbon, pleated skirt",
+    "hair": "chestnut long straight with ribbon with purple bows"
+  },
+  {
+    "slug": "rinelle",
+    "name": "Rinelle",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with blue ribbon, pleated skirt",
+    "hair": "dark brown long straight with ribbon with purple bows"
+  },
+  {
+    "slug": "rinbell",
+    "name": "Rinbell",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with blue ribbon, pleated skirt",
+    "hair": "honey blonde long straight with ribbon with purple bows"
+  },
+  {
+    "slug": "rinchan",
+    "name": "Rinchan",
+    "style": "school",
+    "outfit": "forest green sailor uniform with blue ribbon, pleated skirt",
+    "hair": "copper long straight with ribbon with purple bows"
+  },
+  {
+    "slug": "rinpix",
+    "name": "Rinpix",
+    "style": "school",
+    "outfit": "navy sailor uniform with yellow ribbon, pleated skirt",
+    "hair": "brown high ponytail with purple bows"
+  },
+  {
+    "slug": "meimon",
+    "name": "Meimon",
+    "style": "school",
+    "outfit": "black sailor uniform with yellow ribbon, pleated skirt",
+    "hair": "black high ponytail with purple bows"
+  },
+  {
+    "slug": "meielle",
+    "name": "Meielle",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with yellow ribbon, pleated skirt",
+    "hair": "blonde high ponytail with purple bows"
+  },
+  {
+    "slug": "meibell",
+    "name": "Meibell",
+    "style": "school",
+    "outfit": "dark green sailor uniform with yellow ribbon, pleated skirt",
+    "hair": "auburn high ponytail with purple bows"
+  },
+  {
+    "slug": "meichan",
+    "name": "Meichan",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with yellow ribbon, pleated skirt",
+    "hair": "chestnut high ponytail with purple bows"
+  },
+  {
+    "slug": "meipix",
+    "name": "Meipix",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with yellow ribbon, pleated skirt",
+    "hair": "dark brown high ponytail with purple bows"
+  },
+  {
+    "slug": "kiramon",
+    "name": "Kiramon",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with yellow ribbon, pleated skirt",
+    "hair": "honey blonde high ponytail with purple bows"
+  },
+  {
+    "slug": "kiraelle",
+    "name": "Kiraelle",
+    "style": "school",
+    "outfit": "forest green sailor uniform with yellow ribbon, pleated skirt",
+    "hair": "copper high ponytail with purple bows"
+  },
+  {
+    "slug": "kirabell",
+    "name": "Kirabell",
+    "style": "school",
+    "outfit": "navy sailor uniform with purple ribbon, pleated skirt",
+    "hair": "brown braided pigtails with purple bows"
+  },
+  {
+    "slug": "kirachan",
+    "name": "Kirachan",
+    "style": "school",
+    "outfit": "black sailor uniform with purple ribbon, pleated skirt",
+    "hair": "black braided pigtails with purple bows"
+  },
+  {
+    "slug": "kirapix",
+    "name": "Kirapix",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with purple ribbon, pleated skirt",
+    "hair": "blonde braided pigtails with purple bows"
+  },
+  {
+    "slug": "aoimon",
+    "name": "Aoimon",
+    "style": "school",
+    "outfit": "dark green sailor uniform with purple ribbon, pleated skirt",
+    "hair": "auburn braided pigtails with purple bows"
+  },
+  {
+    "slug": "aoielle",
+    "name": "Aoielle",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with purple ribbon, pleated skirt",
+    "hair": "chestnut braided pigtails with purple bows"
+  },
+  {
+    "slug": "aoibell",
+    "name": "Aoibell",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with purple ribbon, pleated skirt",
+    "hair": "dark brown braided pigtails with purple bows"
+  },
+  {
+    "slug": "aoichan",
+    "name": "Aoichan",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with purple ribbon, pleated skirt",
+    "hair": "honey blonde braided pigtails with purple bows"
+  },
+  {
+    "slug": "aoipix",
+    "name": "Aoipix",
+    "style": "school",
+    "outfit": "forest green sailor uniform with purple ribbon, pleated skirt",
+    "hair": "copper braided pigtails with purple bows"
+  },
+  {
+    "slug": "soramon",
+    "name": "Soramon",
+    "style": "school",
+    "outfit": "navy sailor uniform with green ribbon, pleated skirt",
+    "hair": "brown shoulder-length with side clip with purple bows"
+  },
+  {
+    "slug": "soraelle",
+    "name": "Soraelle",
+    "style": "school",
+    "outfit": "black sailor uniform with green ribbon, pleated skirt",
+    "hair": "black shoulder-length with side clip with purple bows"
+  },
+  {
+    "slug": "sorabell",
+    "name": "Sorabell",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with green ribbon, pleated skirt",
+    "hair": "blonde shoulder-length with side clip with purple bows"
+  },
+  {
+    "slug": "sorachan",
+    "name": "Sorachan",
+    "style": "school",
+    "outfit": "dark green sailor uniform with green ribbon, pleated skirt",
+    "hair": "auburn shoulder-length with side clip with purple bows"
+  },
+  {
+    "slug": "sorapix",
+    "name": "Sorapix",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with green ribbon, pleated skirt",
+    "hair": "chestnut shoulder-length with side clip with purple bows"
+  },
+  {
+    "slug": "namimon",
+    "name": "Namimon",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with green ribbon, pleated skirt",
+    "hair": "dark brown shoulder-length with side clip with purple bows"
+  },
+  {
+    "slug": "namielle",
+    "name": "Namielle",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with green ribbon, pleated skirt",
+    "hair": "honey blonde shoulder-length with side clip with purple bows"
+  },
+  {
+    "slug": "namibell",
+    "name": "Namibell",
+    "style": "school",
+    "outfit": "forest green sailor uniform with green ribbon, pleated skirt",
+    "hair": "copper shoulder-length with side clip with purple bows"
+  },
+  {
+    "slug": "namichan",
+    "name": "Namichan",
+    "style": "school",
+    "outfit": "navy sailor uniform with white ribbon, pleated skirt",
+    "hair": "brown curly twin-tails with purple bows"
+  },
+  {
+    "slug": "namipix",
+    "name": "Namipix",
+    "style": "school",
+    "outfit": "black sailor uniform with white ribbon, pleated skirt",
+    "hair": "black curly twin-tails with purple bows"
+  },
+  {
+    "slug": "yuimon",
+    "name": "Yuimon",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with white ribbon, pleated skirt",
+    "hair": "blonde curly twin-tails with purple bows"
+  },
+  {
+    "slug": "yuielle",
+    "name": "Yuielle",
+    "style": "school",
+    "outfit": "dark green sailor uniform with white ribbon, pleated skirt",
+    "hair": "auburn curly twin-tails with purple bows"
+  },
+  {
+    "slug": "yuibell",
+    "name": "Yuibell",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with white ribbon, pleated skirt",
+    "hair": "chestnut curly twin-tails with purple bows"
+  },
+  {
+    "slug": "yuichan",
+    "name": "Yuichan",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with white ribbon, pleated skirt",
+    "hair": "dark brown curly twin-tails with purple bows"
+  },
+  {
+    "slug": "yuipix",
+    "name": "Yuipix",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with white ribbon, pleated skirt",
+    "hair": "honey blonde curly twin-tails with purple bows"
+  },
+  {
+    "slug": "mikamon",
+    "name": "Mikamon",
+    "style": "school",
+    "outfit": "forest green sailor uniform with white ribbon, pleated skirt",
+    "hair": "copper curly twin-tails with purple bows"
+  },
+  {
+    "slug": "mikaelle",
+    "name": "Mikaelle",
+    "style": "school",
+    "outfit": "navy sailor uniform with orange ribbon, pleated skirt",
+    "hair": "brown long wavy with bow with purple bows"
+  },
+  {
+    "slug": "mikabell",
+    "name": "Mikabell",
+    "style": "school",
+    "outfit": "black sailor uniform with orange ribbon, pleated skirt",
+    "hair": "black long wavy with bow with purple bows"
+  },
+  {
+    "slug": "mikachan",
+    "name": "Mikachan",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with orange ribbon, pleated skirt",
+    "hair": "blonde long wavy with bow with purple bows"
+  },
+  {
+    "slug": "mikapix",
+    "name": "Mikapix",
+    "style": "school",
+    "outfit": "dark green sailor uniform with orange ribbon, pleated skirt",
+    "hair": "auburn long wavy with bow with purple bows"
+  },
+  {
+    "slug": "emimon",
+    "name": "Emimon",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with orange ribbon, pleated skirt",
+    "hair": "chestnut long wavy with bow with purple bows"
+  },
+  {
+    "slug": "emielle",
+    "name": "Emielle",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with orange ribbon, pleated skirt",
+    "hair": "dark brown long wavy with bow with purple bows"
+  },
+  {
+    "slug": "emibell",
+    "name": "Emibell",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with orange ribbon, pleated skirt",
+    "hair": "honey blonde long wavy with bow with purple bows"
+  },
+  {
+    "slug": "emichan",
+    "name": "Emichan",
+    "style": "school",
+    "outfit": "forest green sailor uniform with orange ribbon, pleated skirt",
+    "hair": "copper long wavy with bow with purple bows"
+  },
+  {
+    "slug": "emipix",
+    "name": "Emipix",
+    "style": "school",
+    "outfit": "navy sailor uniform with red ribbon, checkered skirt",
+    "hair": "brown long twin-tails with bows with red ribbons"
+  },
+  {
+    "slug": "ayamon",
+    "name": "Ayamon",
+    "style": "school",
+    "outfit": "black sailor uniform with red ribbon, checkered skirt",
+    "hair": "black long twin-tails with bows with red ribbons"
+  },
+  {
+    "slug": "ayaelle",
+    "name": "Ayaelle",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with red ribbon, checkered skirt",
+    "hair": "blonde long twin-tails with bows with red ribbons"
+  },
+  {
+    "slug": "ayabell",
+    "name": "Ayabell",
+    "style": "school",
+    "outfit": "dark green sailor uniform with red ribbon, checkered skirt",
+    "hair": "auburn long twin-tails with bows with red ribbons"
+  },
+  {
+    "slug": "ayachan",
+    "name": "Ayachan",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with red ribbon, checkered skirt",
+    "hair": "chestnut long twin-tails with bows with red ribbons"
+  },
+  {
+    "slug": "ayapix",
+    "name": "Ayapix",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with red ribbon, checkered skirt",
+    "hair": "dark brown long twin-tails with bows with red ribbons"
+  },
+  {
+    "slug": "rikomon",
+    "name": "Rikomon",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with red ribbon, checkered skirt",
+    "hair": "honey blonde long twin-tails with bows with red ribbons"
+  },
+  {
+    "slug": "rikoelle",
+    "name": "Rikoelle",
+    "style": "school",
+    "outfit": "forest green sailor uniform with red ribbon, checkered skirt",
+    "hair": "copper long twin-tails with bows with red ribbons"
+  },
+  {
+    "slug": "rikobell",
+    "name": "Rikobell",
+    "style": "school",
+    "outfit": "navy sailor uniform with pink ribbon, checkered skirt",
+    "hair": "brown short bob with headband with red ribbons"
+  },
+  {
+    "slug": "rikochan",
+    "name": "Rikochan",
+    "style": "school",
+    "outfit": "black sailor uniform with pink ribbon, checkered skirt",
+    "hair": "black short bob with headband with red ribbons"
+  },
+  {
+    "slug": "rikopix",
+    "name": "Rikopix",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with pink ribbon, checkered skirt",
+    "hair": "blonde short bob with headband with red ribbons"
+  },
+  {
+    "slug": "hinamon",
+    "name": "Hinamon",
+    "style": "school",
+    "outfit": "dark green sailor uniform with pink ribbon, checkered skirt",
+    "hair": "auburn short bob with headband with red ribbons"
+  },
+  {
+    "slug": "hinaelle",
+    "name": "Hinaelle",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with pink ribbon, checkered skirt",
+    "hair": "chestnut short bob with headband with red ribbons"
+  },
+  {
+    "slug": "hinabell",
+    "name": "Hinabell",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with pink ribbon, checkered skirt",
+    "hair": "dark brown short bob with headband with red ribbons"
+  },
+  {
+    "slug": "hinachan",
+    "name": "Hinachan",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with pink ribbon, checkered skirt",
+    "hair": "honey blonde short bob with headband with red ribbons"
+  },
+  {
+    "slug": "hinapix",
+    "name": "Hinapix",
+    "style": "school",
+    "outfit": "forest green sailor uniform with pink ribbon, checkered skirt",
+    "hair": "copper short bob with headband with red ribbons"
+  },
+  {
+    "slug": "sakimon",
+    "name": "Sakimon",
+    "style": "school",
+    "outfit": "navy sailor uniform with blue ribbon, checkered skirt",
+    "hair": "brown long straight with ribbon with red ribbons"
+  },
+  {
+    "slug": "sakielle",
+    "name": "Sakielle",
+    "style": "school",
+    "outfit": "black sailor uniform with blue ribbon, checkered skirt",
+    "hair": "black long straight with ribbon with red ribbons"
+  },
+  {
+    "slug": "sakibell",
+    "name": "Sakibell",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with blue ribbon, checkered skirt",
+    "hair": "blonde long straight with ribbon with red ribbons"
+  },
+  {
+    "slug": "sakichan",
+    "name": "Sakichan",
+    "style": "school",
+    "outfit": "dark green sailor uniform with blue ribbon, checkered skirt",
+    "hair": "auburn long straight with ribbon with red ribbons"
+  },
+  {
+    "slug": "sakipix",
+    "name": "Sakipix",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with blue ribbon, checkered skirt",
+    "hair": "chestnut long straight with ribbon with red ribbons"
+  },
+  {
+    "slug": "noamon",
+    "name": "Noamon",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with blue ribbon, checkered skirt",
+    "hair": "dark brown long straight with ribbon with red ribbons"
+  },
+  {
+    "slug": "noaelle",
+    "name": "Noaelle",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with blue ribbon, checkered skirt",
+    "hair": "honey blonde long straight with ribbon with red ribbons"
+  },
+  {
+    "slug": "noabell",
+    "name": "Noabell",
+    "style": "school",
+    "outfit": "forest green sailor uniform with blue ribbon, checkered skirt",
+    "hair": "copper long straight with ribbon with red ribbons"
+  },
+  {
+    "slug": "noachan",
+    "name": "Noachan",
+    "style": "school",
+    "outfit": "navy sailor uniform with yellow ribbon, checkered skirt",
+    "hair": "brown high ponytail with red ribbons"
+  },
+  {
+    "slug": "noapix",
+    "name": "Noapix",
+    "style": "school",
+    "outfit": "black sailor uniform with yellow ribbon, checkered skirt",
+    "hair": "black high ponytail with red ribbons"
+  },
+  {
+    "slug": "reimon",
+    "name": "Reimon",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with yellow ribbon, checkered skirt",
+    "hair": "blonde high ponytail with red ribbons"
+  },
+  {
+    "slug": "reielle",
+    "name": "Reielle",
+    "style": "school",
+    "outfit": "dark green sailor uniform with yellow ribbon, checkered skirt",
+    "hair": "auburn high ponytail with red ribbons"
+  },
+  {
+    "slug": "reibell",
+    "name": "Reibell",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with yellow ribbon, checkered skirt",
+    "hair": "chestnut high ponytail with red ribbons"
+  },
+  {
+    "slug": "reichan",
+    "name": "Reichan",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with yellow ribbon, checkered skirt",
+    "hair": "dark brown high ponytail with red ribbons"
+  },
+  {
+    "slug": "reipix",
+    "name": "Reipix",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with yellow ribbon, checkered skirt",
+    "hair": "honey blonde high ponytail with red ribbons"
+  },
+  {
+    "slug": "kanamon",
+    "name": "Kanamon",
+    "style": "school",
+    "outfit": "forest green sailor uniform with yellow ribbon, checkered skirt",
+    "hair": "copper high ponytail with red ribbons"
+  },
+  {
+    "slug": "kanaelle",
+    "name": "Kanaelle",
+    "style": "school",
+    "outfit": "navy sailor uniform with purple ribbon, checkered skirt",
+    "hair": "brown braided pigtails with red ribbons"
+  },
+  {
+    "slug": "kanabell",
+    "name": "Kanabell",
+    "style": "school",
+    "outfit": "black sailor uniform with purple ribbon, checkered skirt",
+    "hair": "black braided pigtails with red ribbons"
+  },
+  {
+    "slug": "kanachan",
+    "name": "Kanachan",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with purple ribbon, checkered skirt",
+    "hair": "blonde braided pigtails with red ribbons"
+  },
+  {
+    "slug": "kanapix",
+    "name": "Kanapix",
+    "style": "school",
+    "outfit": "dark green sailor uniform with purple ribbon, checkered skirt",
+    "hair": "auburn braided pigtails with red ribbons"
+  },
+  {
+    "slug": "mikimon",
+    "name": "Mikimon",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with purple ribbon, checkered skirt",
+    "hair": "chestnut braided pigtails with red ribbons"
+  },
+  {
+    "slug": "mikielle",
+    "name": "Mikielle",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with purple ribbon, checkered skirt",
+    "hair": "dark brown braided pigtails with red ribbons"
+  },
+  {
+    "slug": "mikibell",
+    "name": "Mikibell",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with purple ribbon, checkered skirt",
+    "hair": "honey blonde braided pigtails with red ribbons"
+  },
+  {
+    "slug": "mikichan",
+    "name": "Mikichan",
+    "style": "school",
+    "outfit": "forest green sailor uniform with purple ribbon, checkered skirt",
+    "hair": "copper braided pigtails with red ribbons"
+  },
+  {
+    "slug": "mikipix",
+    "name": "Mikipix",
+    "style": "school",
+    "outfit": "navy sailor uniform with green ribbon, checkered skirt",
+    "hair": "brown shoulder-length with side clip with red ribbons"
+  },
+  {
+    "slug": "yunamon",
+    "name": "Yunamon",
+    "style": "school",
+    "outfit": "black sailor uniform with green ribbon, checkered skirt",
+    "hair": "black shoulder-length with side clip with red ribbons"
+  },
+  {
+    "slug": "yunaelle",
+    "name": "Yunaelle",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with green ribbon, checkered skirt",
+    "hair": "blonde shoulder-length with side clip with red ribbons"
+  },
+  {
+    "slug": "yunabell",
+    "name": "Yunabell",
+    "style": "school",
+    "outfit": "dark green sailor uniform with green ribbon, checkered skirt",
+    "hair": "auburn shoulder-length with side clip with red ribbons"
+  },
+  {
+    "slug": "yunachan",
+    "name": "Yunachan",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with green ribbon, checkered skirt",
+    "hair": "chestnut shoulder-length with side clip with red ribbons"
+  },
+  {
+    "slug": "yunapix",
+    "name": "Yunapix",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with green ribbon, checkered skirt",
+    "hair": "dark brown shoulder-length with side clip with red ribbons"
+  },
+  {
+    "slug": "amimon",
+    "name": "Amimon",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with green ribbon, checkered skirt",
+    "hair": "honey blonde shoulder-length with side clip with red ribbons"
+  },
+  {
+    "slug": "amielle",
+    "name": "Amielle",
+    "style": "school",
+    "outfit": "forest green sailor uniform with green ribbon, checkered skirt",
+    "hair": "copper shoulder-length with side clip with red ribbons"
+  },
+  {
+    "slug": "amibell",
+    "name": "Amibell",
+    "style": "school",
+    "outfit": "navy sailor uniform with white ribbon, checkered skirt",
+    "hair": "brown curly twin-tails with red ribbons"
+  },
+  {
+    "slug": "amichan",
+    "name": "Amichan",
+    "style": "school",
+    "outfit": "black sailor uniform with white ribbon, checkered skirt",
+    "hair": "black curly twin-tails with red ribbons"
+  },
+  {
+    "slug": "amipix",
+    "name": "Amipix",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with white ribbon, checkered skirt",
+    "hair": "blonde curly twin-tails with red ribbons"
+  },
+  {
+    "slug": "erimon",
+    "name": "Erimon",
+    "style": "school",
+    "outfit": "dark green sailor uniform with white ribbon, checkered skirt",
+    "hair": "auburn curly twin-tails with red ribbons"
+  },
+  {
+    "slug": "erielle",
+    "name": "Erielle",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with white ribbon, checkered skirt",
+    "hair": "chestnut curly twin-tails with red ribbons"
+  },
+  {
+    "slug": "eribell",
+    "name": "Eribell",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with white ribbon, checkered skirt",
+    "hair": "dark brown curly twin-tails with red ribbons"
+  },
+  {
+    "slug": "erichan",
+    "name": "Erichan",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with white ribbon, checkered skirt",
+    "hair": "honey blonde curly twin-tails with red ribbons"
+  },
+  {
+    "slug": "eripix",
+    "name": "Eripix",
+    "style": "school",
+    "outfit": "forest green sailor uniform with white ribbon, checkered skirt",
+    "hair": "copper curly twin-tails with red ribbons"
+  },
+  {
+    "slug": "maomon",
+    "name": "Maomon",
+    "style": "school",
+    "outfit": "navy sailor uniform with orange ribbon, checkered skirt",
+    "hair": "brown long wavy with bow with red ribbons"
+  },
+  {
+    "slug": "maoelle",
+    "name": "Maoelle",
+    "style": "school",
+    "outfit": "black sailor uniform with orange ribbon, checkered skirt",
+    "hair": "black long wavy with bow with red ribbons"
+  },
+  {
+    "slug": "maobell",
+    "name": "Maobell",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with orange ribbon, checkered skirt",
+    "hair": "blonde long wavy with bow with red ribbons"
+  },
+  {
+    "slug": "maochan",
+    "name": "Maochan",
+    "style": "school",
+    "outfit": "dark green sailor uniform with orange ribbon, checkered skirt",
+    "hair": "auburn long wavy with bow with red ribbons"
+  },
+  {
+    "slug": "maopix",
+    "name": "Maopix",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with orange ribbon, checkered skirt",
+    "hair": "chestnut long wavy with bow with red ribbons"
+  },
+  {
+    "slug": "naomon",
+    "name": "Naomon",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with orange ribbon, checkered skirt",
+    "hair": "dark brown long wavy with bow with red ribbons"
+  },
+  {
+    "slug": "naoelle",
+    "name": "Naoelle",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with orange ribbon, checkered skirt",
+    "hair": "honey blonde long wavy with bow with red ribbons"
+  },
+  {
+    "slug": "naobell",
+    "name": "Naobell",
+    "style": "school",
+    "outfit": "forest green sailor uniform with orange ribbon, checkered skirt",
+    "hair": "copper long wavy with bow with red ribbons"
+  },
+  {
+    "slug": "naochan",
+    "name": "Naochan",
+    "style": "school",
+    "outfit": "navy sailor uniform with red ribbon, sailor collar",
+    "hair": "brown long twin-tails with bows with star clips"
+  },
+  {
+    "slug": "naopix",
+    "name": "Naopix",
+    "style": "school",
+    "outfit": "black sailor uniform with red ribbon, sailor collar",
+    "hair": "black long twin-tails with bows with star clips"
+  },
+  {
+    "slug": "rinamon",
+    "name": "Rinamon",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with red ribbon, sailor collar",
+    "hair": "blonde long twin-tails with bows with star clips"
+  },
+  {
+    "slug": "rinaelle",
+    "name": "Rinaelle",
+    "style": "school",
+    "outfit": "dark green sailor uniform with red ribbon, sailor collar",
+    "hair": "auburn long twin-tails with bows with star clips"
+  },
+  {
+    "slug": "rinabell",
+    "name": "Rinabell",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with red ribbon, sailor collar",
+    "hair": "chestnut long twin-tails with bows with star clips"
+  },
+  {
+    "slug": "rinachan",
+    "name": "Rinachan",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with red ribbon, sailor collar",
+    "hair": "dark brown long twin-tails with bows with star clips"
+  },
+  {
+    "slug": "rinapix",
+    "name": "Rinapix",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with red ribbon, sailor collar",
+    "hair": "honey blonde long twin-tails with bows with star clips"
+  },
+  {
+    "slug": "sayomon",
+    "name": "Sayomon",
+    "style": "school",
+    "outfit": "forest green sailor uniform with red ribbon, sailor collar",
+    "hair": "copper long twin-tails with bows with star clips"
+  },
+  {
+    "slug": "sayoelle",
+    "name": "Sayoelle",
+    "style": "school",
+    "outfit": "navy sailor uniform with pink ribbon, sailor collar",
+    "hair": "brown short bob with headband with star clips"
+  },
+  {
+    "slug": "sayobell",
+    "name": "Sayobell",
+    "style": "school",
+    "outfit": "black sailor uniform with pink ribbon, sailor collar",
+    "hair": "black short bob with headband with star clips"
+  },
+  {
+    "slug": "sayochan",
+    "name": "Sayochan",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with pink ribbon, sailor collar",
+    "hair": "blonde short bob with headband with star clips"
+  },
+  {
+    "slug": "sayopix",
+    "name": "Sayopix",
+    "style": "school",
+    "outfit": "dark green sailor uniform with pink ribbon, sailor collar",
+    "hair": "auburn short bob with headband with star clips"
+  },
+  {
+    "slug": "kahomon",
+    "name": "Kahomon",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with pink ribbon, sailor collar",
+    "hair": "chestnut short bob with headband with star clips"
+  },
+  {
+    "slug": "kahoelle",
+    "name": "Kahoelle",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with pink ribbon, sailor collar",
+    "hair": "dark brown short bob with headband with star clips"
+  },
+  {
+    "slug": "kahobell",
+    "name": "Kahobell",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with pink ribbon, sailor collar",
+    "hair": "honey blonde short bob with headband with star clips"
+  },
+  {
+    "slug": "kahochan",
+    "name": "Kahochan",
+    "style": "school",
+    "outfit": "forest green sailor uniform with pink ribbon, sailor collar",
+    "hair": "copper short bob with headband with star clips"
+  },
+  {
+    "slug": "kahopix",
+    "name": "Kahopix",
+    "style": "school",
+    "outfit": "navy sailor uniform with blue ribbon, sailor collar",
+    "hair": "brown long straight with ribbon with star clips"
+  },
+  {
+    "slug": "miumon",
+    "name": "Miumon",
+    "style": "school",
+    "outfit": "black sailor uniform with blue ribbon, sailor collar",
+    "hair": "black long straight with ribbon with star clips"
+  },
+  {
+    "slug": "miuelle",
+    "name": "Miuelle",
+    "style": "school",
+    "outfit": "charcoal sailor uniform with blue ribbon, sailor collar",
+    "hair": "blonde long straight with ribbon with star clips"
+  },
+  {
+    "slug": "miubell",
+    "name": "Miubell",
+    "style": "school",
+    "outfit": "dark green sailor uniform with blue ribbon, sailor collar",
+    "hair": "auburn long straight with ribbon with star clips"
+  },
+  {
+    "slug": "miuchan",
+    "name": "Miuchan",
+    "style": "school",
+    "outfit": "burgundy sailor uniform with blue ribbon, sailor collar",
+    "hair": "chestnut long straight with ribbon with star clips"
+  },
+  {
+    "slug": "miupix",
+    "name": "Miupix",
+    "style": "school",
+    "outfit": "dark brown sailor uniform with blue ribbon, sailor collar",
+    "hair": "dark brown long straight with ribbon with star clips"
+  },
+  {
+    "slug": "aikomon",
+    "name": "Aikomon",
+    "style": "school",
+    "outfit": "midnight blue sailor uniform with blue ribbon, sailor collar",
+    "hair": "honey blonde long straight with ribbon with star clips"
+  },
+  {
+    "slug": "florabell",
+    "name": "Florabell",
+    "style": "fairy",
+    "outfit": "pastel pink frilly layered dress with translucent pink wings",
+    "hair": "pink long wavy with flower crown"
+  },
+  {
+    "slug": "florawing",
+    "name": "Florawing",
+    "style": "fairy",
+    "outfit": "lavender frilly layered dress with translucent pink wings",
+    "hair": "blonde long wavy with flower crown"
+  },
+  {
+    "slug": "floralight",
+    "name": "Floralight",
+    "style": "fairy",
+    "outfit": "mint frilly layered dress with translucent pink wings",
+    "hair": "lavender long wavy with flower crown"
+  },
+  {
+    "slug": "florabloom",
+    "name": "Florabloom",
+    "style": "fairy",
+    "outfit": "sky blue frilly layered dress with translucent pink wings",
+    "hair": "mint long wavy with flower crown"
+  },
+  {
+    "slug": "florasprite",
+    "name": "Florasprite",
+    "style": "fairy",
+    "outfit": "peach frilly layered dress with translucent pink wings",
+    "hair": "peach long wavy with flower crown"
+  },
+  {
+    "slug": "petalbell",
+    "name": "Petalbell",
+    "style": "fairy",
+    "outfit": "lilac frilly layered dress with translucent pink wings",
+    "hair": "silver long wavy with flower crown"
+  },
+  {
+    "slug": "petalwing",
+    "name": "Petalwing",
+    "style": "fairy",
+    "outfit": "cream frilly layered dress with translucent pink wings",
+    "hair": "rose long wavy with flower crown"
+  },
+  {
+    "slug": "petallight",
+    "name": "Petallight",
+    "style": "fairy",
+    "outfit": "rose frilly layered dress with translucent pink wings",
+    "hair": "sky blue long wavy with flower crown"
+  },
+  {
+    "slug": "petalbloom",
+    "name": "Petalbloom",
+    "style": "fairy",
+    "outfit": "pastel pink petal-shaped dress with translucent pink wings",
+    "hair": "pink curly bob with flower crown"
+  },
+  {
+    "slug": "petalsprite",
+    "name": "Petalsprite",
+    "style": "fairy",
+    "outfit": "lavender petal-shaped dress with translucent pink wings",
+    "hair": "blonde curly bob with flower crown"
+  },
+  {
+    "slug": "twinklebell",
+    "name": "Twinklebell",
+    "style": "fairy",
+    "outfit": "mint petal-shaped dress with translucent pink wings",
+    "hair": "lavender curly bob with flower crown"
+  },
+  {
+    "slug": "twinklewing",
+    "name": "Twinklewing",
+    "style": "fairy",
+    "outfit": "sky blue petal-shaped dress with translucent pink wings",
+    "hair": "mint curly bob with flower crown"
+  },
+  {
+    "slug": "twinklelight",
+    "name": "Twinklelight",
+    "style": "fairy",
+    "outfit": "peach petal-shaped dress with translucent pink wings",
+    "hair": "peach curly bob with flower crown"
+  },
+  {
+    "slug": "twinklebloom",
+    "name": "Twinklebloom",
+    "style": "fairy",
+    "outfit": "lilac petal-shaped dress with translucent pink wings",
+    "hair": "silver curly bob with flower crown"
+  },
+  {
+    "slug": "twinklesprite",
+    "name": "Twinklesprite",
+    "style": "fairy",
+    "outfit": "cream petal-shaped dress with translucent pink wings",
+    "hair": "rose curly bob with flower crown"
+  },
+  {
+    "slug": "dewbell",
+    "name": "Dewbell",
+    "style": "fairy",
+    "outfit": "rose petal-shaped dress with translucent pink wings",
+    "hair": "sky blue curly bob with flower crown"
+  },
+  {
+    "slug": "dewwing",
+    "name": "Dewwing",
+    "style": "fairy",
+    "outfit": "pastel pink sparkly gown with translucent pink wings",
+    "hair": "pink braided crown with flower crown"
+  },
+  {
+    "slug": "dewlight",
+    "name": "Dewlight",
+    "style": "fairy",
+    "outfit": "lavender sparkly gown with translucent pink wings",
+    "hair": "blonde braided crown with flower crown"
+  },
+  {
+    "slug": "dewbloom",
+    "name": "Dewbloom",
+    "style": "fairy",
+    "outfit": "mint sparkly gown with translucent pink wings",
+    "hair": "lavender braided crown with flower crown"
+  },
+  {
+    "slug": "dewsprite",
+    "name": "Dewsprite",
+    "style": "fairy",
+    "outfit": "sky blue sparkly gown with translucent pink wings",
+    "hair": "mint braided crown with flower crown"
+  },
+  {
+    "slug": "blossombell",
+    "name": "Blossombell",
+    "style": "fairy",
+    "outfit": "peach sparkly gown with translucent pink wings",
+    "hair": "peach braided crown with flower crown"
+  },
+  {
+    "slug": "blossomwing",
+    "name": "Blossomwing",
+    "style": "fairy",
+    "outfit": "lilac sparkly gown with translucent pink wings",
+    "hair": "silver braided crown with flower crown"
+  },
+  {
+    "slug": "blossomlight",
+    "name": "Blossomlight",
+    "style": "fairy",
+    "outfit": "cream sparkly gown with translucent pink wings",
+    "hair": "rose braided crown with flower crown"
+  },
+  {
+    "slug": "blossombloom",
+    "name": "Blossombloom",
+    "style": "fairy",
+    "outfit": "rose sparkly gown with translucent pink wings",
+    "hair": "sky blue braided crown with flower crown"
+  },
+  {
+    "slug": "blossomsprite",
+    "name": "Blossomsprite",
+    "style": "fairy",
+    "outfit": "pastel pink flowing chiffon dress with translucent pink wings",
+    "hair": "pink flowing curls with flower crown"
+  },
+  {
+    "slug": "wispbell",
+    "name": "Wispbell",
+    "style": "fairy",
+    "outfit": "lavender flowing chiffon dress with translucent pink wings",
+    "hair": "blonde flowing curls with flower crown"
+  },
+  {
+    "slug": "wispwing",
+    "name": "Wispwing",
+    "style": "fairy",
+    "outfit": "mint flowing chiffon dress with translucent pink wings",
+    "hair": "lavender flowing curls with flower crown"
+  },
+  {
+    "slug": "wisplight",
+    "name": "Wisplight",
+    "style": "fairy",
+    "outfit": "sky blue flowing chiffon dress with translucent pink wings",
+    "hair": "mint flowing curls with flower crown"
+  },
+  {
+    "slug": "wispbloom",
+    "name": "Wispbloom",
+    "style": "fairy",
+    "outfit": "peach flowing chiffon dress with translucent pink wings",
+    "hair": "peach flowing curls with flower crown"
+  },
+  {
+    "slug": "wispsprite",
+    "name": "Wispsprite",
+    "style": "fairy",
+    "outfit": "lilac flowing chiffon dress with translucent pink wings",
+    "hair": "silver flowing curls with flower crown"
+  },
+  {
+    "slug": "glimmerbell",
+    "name": "Glimmerbell",
+    "style": "fairy",
+    "outfit": "cream flowing chiffon dress with translucent pink wings",
+    "hair": "rose flowing curls with flower crown"
+  },
+  {
+    "slug": "glimmerwing",
+    "name": "Glimmerwing",
+    "style": "fairy",
+    "outfit": "rose flowing chiffon dress with translucent pink wings",
+    "hair": "sky blue flowing curls with flower crown"
+  },
+  {
+    "slug": "glimmerlight",
+    "name": "Glimmerlight",
+    "style": "fairy",
+    "outfit": "pastel pink tulle tutu with translucent pink wings",
+    "hair": "pink short pixie cut with flower crown"
+  },
+  {
+    "slug": "glimmerbloom",
+    "name": "Glimmerbloom",
+    "style": "fairy",
+    "outfit": "lavender tulle tutu with translucent pink wings",
+    "hair": "blonde short pixie cut with flower crown"
+  },
+  {
+    "slug": "glimmersprite",
+    "name": "Glimmersprite",
+    "style": "fairy",
+    "outfit": "mint tulle tutu with translucent pink wings",
+    "hair": "lavender short pixie cut with flower crown"
+  },
+  {
+    "slug": "fayebell",
+    "name": "Fayebell",
+    "style": "fairy",
+    "outfit": "sky blue tulle tutu with translucent pink wings",
+    "hair": "mint short pixie cut with flower crown"
+  },
+  {
+    "slug": "fayewing",
+    "name": "Fayewing",
+    "style": "fairy",
+    "outfit": "peach tulle tutu with translucent pink wings",
+    "hair": "peach short pixie cut with flower crown"
+  },
+  {
+    "slug": "fayelight",
+    "name": "Fayelight",
+    "style": "fairy",
+    "outfit": "lilac tulle tutu with translucent pink wings",
+    "hair": "silver short pixie cut with flower crown"
+  },
+  {
+    "slug": "fayebloom",
+    "name": "Fayebloom",
+    "style": "fairy",
+    "outfit": "cream tulle tutu with translucent pink wings",
+    "hair": "rose short pixie cut with flower crown"
+  },
+  {
+    "slug": "fayesprite",
+    "name": "Fayesprite",
+    "style": "fairy",
+    "outfit": "rose tulle tutu with translucent pink wings",
+    "hair": "sky blue short pixie cut with flower crown"
+  },
+  {
+    "slug": "pixiebell",
+    "name": "Pixiebell",
+    "style": "fairy",
+    "outfit": "pastel pink flower-petal dress with translucent pink wings",
+    "hair": "pink long straight with flower crown"
+  },
+  {
+    "slug": "pixiewing",
+    "name": "Pixiewing",
+    "style": "fairy",
+    "outfit": "lavender flower-petal dress with translucent pink wings",
+    "hair": "blonde long straight with flower crown"
+  },
+  {
+    "slug": "pixielight",
+    "name": "Pixielight",
+    "style": "fairy",
+    "outfit": "mint flower-petal dress with translucent pink wings",
+    "hair": "lavender long straight with flower crown"
+  },
+  {
+    "slug": "pixiebloom",
+    "name": "Pixiebloom",
+    "style": "fairy",
+    "outfit": "sky blue flower-petal dress with translucent pink wings",
+    "hair": "mint long straight with flower crown"
+  },
+  {
+    "slug": "pixiesprite",
+    "name": "Pixiesprite",
+    "style": "fairy",
+    "outfit": "peach flower-petal dress with translucent pink wings",
+    "hair": "peach long straight with flower crown"
+  },
+  {
+    "slug": "lumabell",
+    "name": "Lumabell",
+    "style": "fairy",
+    "outfit": "lilac flower-petal dress with translucent pink wings",
+    "hair": "silver long straight with flower crown"
+  },
+  {
+    "slug": "lumawing",
+    "name": "Lumawing",
+    "style": "fairy",
+    "outfit": "cream flower-petal dress with translucent pink wings",
+    "hair": "rose long straight with flower crown"
+  },
+  {
+    "slug": "lumalight",
+    "name": "Lumalight",
+    "style": "fairy",
+    "outfit": "rose flower-petal dress with translucent pink wings",
+    "hair": "sky blue long straight with flower crown"
+  },
+  {
+    "slug": "lumabloom",
+    "name": "Lumabloom",
+    "style": "fairy",
+    "outfit": "pastel pink shimmering gown with translucent pink wings",
+    "hair": "pink loose bun with flowers with flower crown"
+  },
+  {
+    "slug": "lumasprite",
+    "name": "Lumasprite",
+    "style": "fairy",
+    "outfit": "lavender shimmering gown with translucent pink wings",
+    "hair": "blonde loose bun with flowers with flower crown"
+  },
+  {
+    "slug": "stellabell",
+    "name": "Stellabell",
+    "style": "fairy",
+    "outfit": "mint shimmering gown with translucent pink wings",
+    "hair": "lavender loose bun with flowers with flower crown"
+  },
+  {
+    "slug": "stellawing",
+    "name": "Stellawing",
+    "style": "fairy",
+    "outfit": "sky blue shimmering gown with translucent pink wings",
+    "hair": "mint loose bun with flowers with flower crown"
+  },
+  {
+    "slug": "stellalight",
+    "name": "Stellalight",
+    "style": "fairy",
+    "outfit": "peach shimmering gown with translucent pink wings",
+    "hair": "peach loose bun with flowers with flower crown"
+  },
+  {
+    "slug": "stellabloom",
+    "name": "Stellabloom",
+    "style": "fairy",
+    "outfit": "lilac shimmering gown with translucent pink wings",
+    "hair": "silver loose bun with flowers with flower crown"
+  },
+  {
+    "slug": "stellasprite",
+    "name": "Stellasprite",
+    "style": "fairy",
+    "outfit": "cream shimmering gown with translucent pink wings",
+    "hair": "rose loose bun with flowers with flower crown"
+  },
+  {
+    "slug": "aurorabell",
+    "name": "Aurorabell",
+    "style": "fairy",
+    "outfit": "rose shimmering gown with translucent pink wings",
+    "hair": "sky blue loose bun with flowers with flower crown"
+  },
+  {
+    "slug": "aurorawing",
+    "name": "Aurorawing",
+    "style": "fairy",
+    "outfit": "pastel pink lacy dress with translucent pink wings",
+    "hair": "pink side braid with flower crown"
+  },
+  {
+    "slug": "auroralight",
+    "name": "Auroralight",
+    "style": "fairy",
+    "outfit": "lavender lacy dress with translucent pink wings",
+    "hair": "blonde side braid with flower crown"
+  },
+  {
+    "slug": "aurorabloom",
+    "name": "Aurorabloom",
+    "style": "fairy",
+    "outfit": "mint lacy dress with translucent pink wings",
+    "hair": "lavender side braid with flower crown"
+  },
+  {
+    "slug": "aurorasprite",
+    "name": "Aurorasprite",
+    "style": "fairy",
+    "outfit": "sky blue lacy dress with translucent pink wings",
+    "hair": "mint side braid with flower crown"
+  },
+  {
+    "slug": "celestbell",
+    "name": "Celestbell",
+    "style": "fairy",
+    "outfit": "peach lacy dress with translucent pink wings",
+    "hair": "peach side braid with flower crown"
+  },
+  {
+    "slug": "celestwing",
+    "name": "Celestwing",
+    "style": "fairy",
+    "outfit": "lilac lacy dress with translucent pink wings",
+    "hair": "silver side braid with flower crown"
+  },
+  {
+    "slug": "celestlight",
+    "name": "Celestlight",
+    "style": "fairy",
+    "outfit": "cream lacy dress with translucent pink wings",
+    "hair": "rose side braid with flower crown"
+  },
+  {
+    "slug": "celestbloom",
+    "name": "Celestbloom",
+    "style": "fairy",
+    "outfit": "rose lacy dress with translucent pink wings",
+    "hair": "sky blue side braid with flower crown"
+  },
+  {
+    "slug": "celestsprite",
+    "name": "Celestsprite",
+    "style": "fairy",
+    "outfit": "pastel pink frilly layered dress with blue butterfly wings",
+    "hair": "pink long wavy with star wand"
+  },
+  {
+    "slug": "irisbell",
+    "name": "Irisbell",
+    "style": "fairy",
+    "outfit": "lavender frilly layered dress with blue butterfly wings",
+    "hair": "blonde long wavy with star wand"
+  },
+  {
+    "slug": "iriswing",
+    "name": "Iriswing",
+    "style": "fairy",
+    "outfit": "mint frilly layered dress with blue butterfly wings",
+    "hair": "lavender long wavy with star wand"
+  },
+  {
+    "slug": "irislight",
+    "name": "Irislight",
+    "style": "fairy",
+    "outfit": "sky blue frilly layered dress with blue butterfly wings",
+    "hair": "mint long wavy with star wand"
+  },
+  {
+    "slug": "irisbloom",
+    "name": "Irisbloom",
+    "style": "fairy",
+    "outfit": "peach frilly layered dress with blue butterfly wings",
+    "hair": "peach long wavy with star wand"
+  },
+  {
+    "slug": "irissprite",
+    "name": "Irissprite",
+    "style": "fairy",
+    "outfit": "lilac frilly layered dress with blue butterfly wings",
+    "hair": "silver long wavy with star wand"
+  },
+  {
+    "slug": "violetbell",
+    "name": "Violetbell",
+    "style": "fairy",
+    "outfit": "cream frilly layered dress with blue butterfly wings",
+    "hair": "rose long wavy with star wand"
+  },
+  {
+    "slug": "violetwing",
+    "name": "Violetwing",
+    "style": "fairy",
+    "outfit": "rose frilly layered dress with blue butterfly wings",
+    "hair": "sky blue long wavy with star wand"
+  },
+  {
+    "slug": "violetlight",
+    "name": "Violetlight",
+    "style": "fairy",
+    "outfit": "pastel pink petal-shaped dress with blue butterfly wings",
+    "hair": "pink curly bob with star wand"
+  },
+  {
+    "slug": "violetbloom",
+    "name": "Violetbloom",
+    "style": "fairy",
+    "outfit": "lavender petal-shaped dress with blue butterfly wings",
+    "hair": "blonde curly bob with star wand"
+  },
+  {
+    "slug": "violetsprite",
+    "name": "Violetsprite",
+    "style": "fairy",
+    "outfit": "mint petal-shaped dress with blue butterfly wings",
+    "hair": "lavender curly bob with star wand"
+  },
+  {
+    "slug": "rosiebell",
+    "name": "Rosiebell",
+    "style": "fairy",
+    "outfit": "sky blue petal-shaped dress with blue butterfly wings",
+    "hair": "mint curly bob with star wand"
+  },
+  {
+    "slug": "rosiewing",
+    "name": "Rosiewing",
+    "style": "fairy",
+    "outfit": "peach petal-shaped dress with blue butterfly wings",
+    "hair": "peach curly bob with star wand"
+  },
+  {
+    "slug": "rosielight",
+    "name": "Rosielight",
+    "style": "fairy",
+    "outfit": "lilac petal-shaped dress with blue butterfly wings",
+    "hair": "silver curly bob with star wand"
+  },
+  {
+    "slug": "rosiebloom",
+    "name": "Rosiebloom",
+    "style": "fairy",
+    "outfit": "cream petal-shaped dress with blue butterfly wings",
+    "hair": "rose curly bob with star wand"
+  },
+  {
+    "slug": "rosiesprite",
+    "name": "Rosiesprite",
+    "style": "fairy",
+    "outfit": "rose petal-shaped dress with blue butterfly wings",
+    "hair": "sky blue curly bob with star wand"
+  },
+  {
+    "slug": "daisybell",
+    "name": "Daisybell",
+    "style": "fairy",
+    "outfit": "pastel pink sparkly gown with blue butterfly wings",
+    "hair": "pink braided crown with star wand"
+  },
+  {
+    "slug": "daisywing",
+    "name": "Daisywing",
+    "style": "fairy",
+    "outfit": "lavender sparkly gown with blue butterfly wings",
+    "hair": "blonde braided crown with star wand"
+  },
+  {
+    "slug": "daisylight",
+    "name": "Daisylight",
+    "style": "fairy",
+    "outfit": "mint sparkly gown with blue butterfly wings",
+    "hair": "lavender braided crown with star wand"
+  },
+  {
+    "slug": "daisybloom",
+    "name": "Daisybloom",
+    "style": "fairy",
+    "outfit": "sky blue sparkly gown with blue butterfly wings",
+    "hair": "mint braided crown with star wand"
+  },
+  {
+    "slug": "daisysprite",
+    "name": "Daisysprite",
+    "style": "fairy",
+    "outfit": "peach sparkly gown with blue butterfly wings",
+    "hair": "peach braided crown with star wand"
+  },
+  {
+    "slug": "lilybell",
+    "name": "Lilybell",
+    "style": "fairy",
+    "outfit": "lilac sparkly gown with blue butterfly wings",
+    "hair": "silver braided crown with star wand"
+  },
+  {
+    "slug": "lilywing",
+    "name": "Lilywing",
+    "style": "fairy",
+    "outfit": "cream sparkly gown with blue butterfly wings",
+    "hair": "rose braided crown with star wand"
+  },
+  {
+    "slug": "lilylight",
+    "name": "Lilylight",
+    "style": "fairy",
+    "outfit": "rose sparkly gown with blue butterfly wings",
+    "hair": "sky blue braided crown with star wand"
+  },
+  {
+    "slug": "lilybloom",
+    "name": "Lilybloom",
+    "style": "fairy",
+    "outfit": "pastel pink flowing chiffon dress with blue butterfly wings",
+    "hair": "pink flowing curls with star wand"
+  },
+  {
+    "slug": "lilysprite",
+    "name": "Lilysprite",
+    "style": "fairy",
+    "outfit": "lavender flowing chiffon dress with blue butterfly wings",
+    "hair": "blonde flowing curls with star wand"
+  },
+  {
+    "slug": "poppybell",
+    "name": "Poppybell",
+    "style": "fairy",
+    "outfit": "mint flowing chiffon dress with blue butterfly wings",
+    "hair": "lavender flowing curls with star wand"
+  },
+  {
+    "slug": "poppywing",
+    "name": "Poppywing",
+    "style": "fairy",
+    "outfit": "sky blue flowing chiffon dress with blue butterfly wings",
+    "hair": "mint flowing curls with star wand"
+  },
+  {
+    "slug": "poppylight",
+    "name": "Poppylight",
+    "style": "fairy",
+    "outfit": "peach flowing chiffon dress with blue butterfly wings",
+    "hair": "peach flowing curls with star wand"
+  },
+  {
+    "slug": "poppybloom",
+    "name": "Poppybloom",
+    "style": "fairy",
+    "outfit": "lilac flowing chiffon dress with blue butterfly wings",
+    "hair": "silver flowing curls with star wand"
+  },
+  {
+    "slug": "poppysprite",
+    "name": "Poppysprite",
+    "style": "fairy",
+    "outfit": "cream flowing chiffon dress with blue butterfly wings",
+    "hair": "rose flowing curls with star wand"
+  },
+  {
+    "slug": "merrybell",
+    "name": "Merrybell",
+    "style": "fairy",
+    "outfit": "rose flowing chiffon dress with blue butterfly wings",
+    "hair": "sky blue flowing curls with star wand"
+  },
+  {
+    "slug": "merrywing",
+    "name": "Merrywing",
+    "style": "fairy",
+    "outfit": "pastel pink tulle tutu with blue butterfly wings",
+    "hair": "pink short pixie cut with star wand"
+  },
+  {
+    "slug": "merrylight",
+    "name": "Merrylight",
+    "style": "fairy",
+    "outfit": "lavender tulle tutu with blue butterfly wings",
+    "hair": "blonde short pixie cut with star wand"
+  },
+  {
+    "slug": "merrybloom",
+    "name": "Merrybloom",
+    "style": "fairy",
+    "outfit": "mint tulle tutu with blue butterfly wings",
+    "hair": "lavender short pixie cut with star wand"
+  },
+  {
+    "slug": "merrysprite",
+    "name": "Merrysprite",
+    "style": "fairy",
+    "outfit": "sky blue tulle tutu with blue butterfly wings",
+    "hair": "mint short pixie cut with star wand"
+  },
+  {
+    "slug": "aquamon",
+    "name": "Aquamon",
+    "style": "twintails",
+    "outfit": "lavender princess dress with white frills with small gold crown",
+    "hair": "blue long twin-tails with gold crown"
+  },
+  {
+    "slug": "aquaelle",
+    "name": "Aquaelle",
+    "style": "twintails",
+    "outfit": "royal purple princess dress with white frills with small gold crown",
+    "hair": "aqua long twin-tails with gold crown"
+  },
+  {
+    "slug": "aquabell",
+    "name": "Aquabell",
+    "style": "twintails",
+    "outfit": "deep blue princess dress with white frills with small gold crown",
+    "hair": "silver long twin-tails with gold crown"
+  },
+  {
+    "slug": "aquacrown",
+    "name": "Aquacrown",
+    "style": "twintails",
+    "outfit": "teal princess dress with white frills with small gold crown",
+    "hair": "violet long twin-tails with gold crown"
+  },
+  {
+    "slug": "aquastar",
+    "name": "Aquastar",
+    "style": "twintails",
+    "outfit": "magenta princess dress with white frills with small gold crown",
+    "hair": "teal long twin-tails with gold crown"
+  },
+  {
+    "slug": "marinamon",
+    "name": "Marinamon",
+    "style": "twintails",
+    "outfit": "violet princess dress with white frills with small gold crown",
+    "hair": "sky blue long twin-tails with gold crown"
+  },
+  {
+    "slug": "marinaelle",
+    "name": "Marinaelle",
+    "style": "twintails",
+    "outfit": "indigo princess dress with white frills with small gold crown",
+    "hair": "indigo long twin-tails with gold crown"
+  },
+  {
+    "slug": "marinabell",
+    "name": "Marinabell",
+    "style": "twintails",
+    "outfit": "plum princess dress with white frills with small gold crown",
+    "hair": "turquoise long twin-tails with gold crown"
+  },
+  {
+    "slug": "marinacrown",
+    "name": "Marinacrown",
+    "style": "twintails",
+    "outfit": "lavender royal gown with gold trim with small gold crown",
+    "hair": "blue high twin-tails with gold crown"
+  },
+  {
+    "slug": "marinastar",
+    "name": "Marinastar",
+    "style": "twintails",
+    "outfit": "royal purple royal gown with gold trim with small gold crown",
+    "hair": "aqua high twin-tails with gold crown"
+  },
+  {
+    "slug": "celestemon",
+    "name": "Celestemon",
+    "style": "twintails",
+    "outfit": "deep blue royal gown with gold trim with small gold crown",
+    "hair": "silver high twin-tails with gold crown"
+  },
+  {
+    "slug": "celesteelle",
+    "name": "Celesteelle",
+    "style": "twintails",
+    "outfit": "teal royal gown with gold trim with small gold crown",
+    "hair": "violet high twin-tails with gold crown"
+  },
+  {
+    "slug": "celestebell",
+    "name": "Celestebell",
+    "style": "twintails",
+    "outfit": "magenta royal gown with gold trim with small gold crown",
+    "hair": "teal high twin-tails with gold crown"
+  },
+  {
+    "slug": "celestecrown",
+    "name": "Celestecrown",
+    "style": "twintails",
+    "outfit": "violet royal gown with gold trim with small gold crown",
+    "hair": "sky blue high twin-tails with gold crown"
+  },
+  {
+    "slug": "celestestar",
+    "name": "Celestestar",
+    "style": "twintails",
+    "outfit": "indigo royal gown with gold trim with small gold crown",
+    "hair": "indigo high twin-tails with gold crown"
+  },
+  {
+    "slug": "sapphiremon",
+    "name": "Sapphiremon",
+    "style": "twintails",
+    "outfit": "plum royal gown with gold trim with small gold crown",
+    "hair": "turquoise high twin-tails with gold crown"
+  },
+  {
+    "slug": "sapphireelle",
+    "name": "Sapphireelle",
+    "style": "twintails",
+    "outfit": "lavender ballgown with lace with small gold crown",
+    "hair": "blue curly twin-tails with gold crown"
+  },
+  {
+    "slug": "sapphirebell",
+    "name": "Sapphirebell",
+    "style": "twintails",
+    "outfit": "royal purple ballgown with lace with small gold crown",
+    "hair": "aqua curly twin-tails with gold crown"
+  },
+  {
+    "slug": "sapphirecrown",
+    "name": "Sapphirecrown",
+    "style": "twintails",
+    "outfit": "deep blue ballgown with lace with small gold crown",
+    "hair": "silver curly twin-tails with gold crown"
+  },
+  {
+    "slug": "sapphirestar",
+    "name": "Sapphirestar",
+    "style": "twintails",
+    "outfit": "teal ballgown with lace with small gold crown",
+    "hair": "violet curly twin-tails with gold crown"
+  },
+  {
+    "slug": "azuremon",
+    "name": "Azuremon",
+    "style": "twintails",
+    "outfit": "magenta ballgown with lace with small gold crown",
+    "hair": "teal curly twin-tails with gold crown"
+  },
+  {
+    "slug": "azureelle",
+    "name": "Azureelle",
+    "style": "twintails",
+    "outfit": "violet ballgown with lace with small gold crown",
+    "hair": "sky blue curly twin-tails with gold crown"
+  },
+  {
+    "slug": "azurebell",
+    "name": "Azurebell",
+    "style": "twintails",
+    "outfit": "indigo ballgown with lace with small gold crown",
+    "hair": "indigo curly twin-tails with gold crown"
+  },
+  {
+    "slug": "azurecrown",
+    "name": "Azurecrown",
+    "style": "twintails",
+    "outfit": "plum ballgown with lace with small gold crown",
+    "hair": "turquoise curly twin-tails with gold crown"
+  },
+  {
+    "slug": "azurestar",
+    "name": "Azurestar",
+    "style": "twintails",
+    "outfit": "lavender elegant dress with sash with small gold crown",
+    "hair": "blue wavy twin-tails with gold crown"
+  },
+  {
+    "slug": "mistymon",
+    "name": "Mistymon",
+    "style": "twintails",
+    "outfit": "royal purple elegant dress with sash with small gold crown",
+    "hair": "aqua wavy twin-tails with gold crown"
+  },
+  {
+    "slug": "mistyelle",
+    "name": "Mistyelle",
+    "style": "twintails",
+    "outfit": "deep blue elegant dress with sash with small gold crown",
+    "hair": "silver wavy twin-tails with gold crown"
+  },
+  {
+    "slug": "mistybell",
+    "name": "Mistybell",
+    "style": "twintails",
+    "outfit": "teal elegant dress with sash with small gold crown",
+    "hair": "violet wavy twin-tails with gold crown"
+  },
+  {
+    "slug": "mistycrown",
+    "name": "Mistycrown",
+    "style": "twintails",
+    "outfit": "magenta elegant dress with sash with small gold crown",
+    "hair": "teal wavy twin-tails with gold crown"
+  },
+  {
+    "slug": "mistystar",
+    "name": "Mistystar",
+    "style": "twintails",
+    "outfit": "violet elegant dress with sash with small gold crown",
+    "hair": "sky blue wavy twin-tails with gold crown"
+  },
+  {
+    "slug": "lunamon",
+    "name": "Lunamon",
+    "style": "twintails",
+    "outfit": "indigo elegant dress with sash with small gold crown",
+    "hair": "indigo wavy twin-tails with gold crown"
+  },
+  {
+    "slug": "lunaelle",
+    "name": "Lunaelle",
+    "style": "twintails",
+    "outfit": "plum elegant dress with sash with small gold crown",
+    "hair": "turquoise wavy twin-tails with gold crown"
+  },
+  {
+    "slug": "lunabell",
+    "name": "Lunabell",
+    "style": "twintails",
+    "outfit": "lavender velvet dress with bow with small gold crown",
+    "hair": "blue braided twin-tails with gold crown"
+  },
+  {
+    "slug": "lunacrown",
+    "name": "Lunacrown",
+    "style": "twintails",
+    "outfit": "royal purple velvet dress with bow with small gold crown",
+    "hair": "aqua braided twin-tails with gold crown"
+  },
+  {
+    "slug": "lunastar",
+    "name": "Lunastar",
+    "style": "twintails",
+    "outfit": "deep blue velvet dress with bow with small gold crown",
+    "hair": "silver braided twin-tails with gold crown"
+  },
+  {
+    "slug": "serenamon",
+    "name": "Serenamon",
+    "style": "twintails",
+    "outfit": "teal velvet dress with bow with small gold crown",
+    "hair": "violet braided twin-tails with gold crown"
+  },
+  {
+    "slug": "serenaelle",
+    "name": "Serenaelle",
+    "style": "twintails",
+    "outfit": "magenta velvet dress with bow with small gold crown",
+    "hair": "teal braided twin-tails with gold crown"
+  },
+  {
+    "slug": "serenabell",
+    "name": "Serenabell",
+    "style": "twintails",
+    "outfit": "violet velvet dress with bow with small gold crown",
+    "hair": "sky blue braided twin-tails with gold crown"
+  },
+  {
+    "slug": "serenacrown",
+    "name": "Serenacrown",
+    "style": "twintails",
+    "outfit": "indigo velvet dress with bow with small gold crown",
+    "hair": "indigo braided twin-tails with gold crown"
+  },
+  {
+    "slug": "serenastar",
+    "name": "Serenastar",
+    "style": "twintails",
+    "outfit": "plum velvet dress with bow with small gold crown",
+    "hair": "turquoise braided twin-tails with gold crown"
+  },
+  {
+    "slug": "ariamon",
+    "name": "Ariamon",
+    "style": "twintails",
+    "outfit": "lavender satin dress with pearls with small gold crown",
+    "hair": "blue voluminous twin-tails with gold crown"
+  },
+  {
+    "slug": "ariaelle",
+    "name": "Ariaelle",
+    "style": "twintails",
+    "outfit": "royal purple satin dress with pearls with small gold crown",
+    "hair": "aqua voluminous twin-tails with gold crown"
+  },
+  {
+    "slug": "ariabell",
+    "name": "Ariabell",
+    "style": "twintails",
+    "outfit": "deep blue satin dress with pearls with small gold crown",
+    "hair": "silver voluminous twin-tails with gold crown"
+  },
+  {
+    "slug": "ariacrown",
+    "name": "Ariacrown",
+    "style": "twintails",
+    "outfit": "teal satin dress with pearls with small gold crown",
+    "hair": "violet voluminous twin-tails with gold crown"
+  },
+  {
+    "slug": "ariastar",
+    "name": "Ariastar",
+    "style": "twintails",
+    "outfit": "magenta satin dress with pearls with small gold crown",
+    "hair": "teal voluminous twin-tails with gold crown"
+  },
+  {
+    "slug": "melodymon",
+    "name": "Melodymon",
+    "style": "twintails",
+    "outfit": "violet satin dress with pearls with small gold crown",
+    "hair": "sky blue voluminous twin-tails with gold crown"
+  },
+  {
+    "slug": "melodyelle",
+    "name": "Melodyelle",
+    "style": "twintails",
+    "outfit": "indigo satin dress with pearls with small gold crown",
+    "hair": "indigo voluminous twin-tails with gold crown"
+  },
+  {
+    "slug": "melodybell",
+    "name": "Melodybell",
+    "style": "twintails",
+    "outfit": "plum satin dress with pearls with small gold crown",
+    "hair": "turquoise voluminous twin-tails with gold crown"
+  },
+  {
+    "slug": "melodycrown",
+    "name": "Melodycrown",
+    "style": "twintails",
+    "outfit": "lavender tiered dress with ribbons with small gold crown",
+    "hair": "blue short twin-tails with gold crown"
+  },
+  {
+    "slug": "melodystar",
+    "name": "Melodystar",
+    "style": "twintails",
+    "outfit": "royal purple tiered dress with ribbons with small gold crown",
+    "hair": "aqua short twin-tails with gold crown"
+  },
+  {
+    "slug": "harmonymon",
+    "name": "Harmonymon",
+    "style": "twintails",
+    "outfit": "deep blue tiered dress with ribbons with small gold crown",
+    "hair": "silver short twin-tails with gold crown"
+  },
+  {
+    "slug": "harmonyelle",
+    "name": "Harmonyelle",
+    "style": "twintails",
+    "outfit": "teal tiered dress with ribbons with small gold crown",
+    "hair": "violet short twin-tails with gold crown"
+  },
+  {
+    "slug": "harmonybell",
+    "name": "Harmonybell",
+    "style": "twintails",
+    "outfit": "magenta tiered dress with ribbons with small gold crown",
+    "hair": "teal short twin-tails with gold crown"
+  },
+  {
+    "slug": "harmonycrown",
+    "name": "Harmonycrown",
+    "style": "twintails",
+    "outfit": "violet tiered dress with ribbons with small gold crown",
+    "hair": "sky blue short twin-tails with gold crown"
+  },
+  {
+    "slug": "harmonystar",
+    "name": "Harmonystar",
+    "style": "twintails",
+    "outfit": "indigo tiered dress with ribbons with small gold crown",
+    "hair": "indigo short twin-tails with gold crown"
+  },
+  {
+    "slug": "oceanamon",
+    "name": "Oceanamon",
+    "style": "twintails",
+    "outfit": "plum tiered dress with ribbons with small gold crown",
+    "hair": "turquoise short twin-tails with gold crown"
+  },
+  {
+    "slug": "oceanaelle",
+    "name": "Oceanaelle",
+    "style": "twintails",
+    "outfit": "lavender gown with star embroidery with small gold crown",
+    "hair": "blue twin-tails with curls with gold crown"
+  },
+  {
+    "slug": "oceanabell",
+    "name": "Oceanabell",
+    "style": "twintails",
+    "outfit": "royal purple gown with star embroidery with small gold crown",
+    "hair": "aqua twin-tails with curls with gold crown"
+  },
+  {
+    "slug": "oceanacrown",
+    "name": "Oceanacrown",
+    "style": "twintails",
+    "outfit": "deep blue gown with star embroidery with small gold crown",
+    "hair": "silver twin-tails with curls with gold crown"
+  },
+  {
+    "slug": "oceanastar",
+    "name": "Oceanastar",
+    "style": "twintails",
+    "outfit": "teal gown with star embroidery with small gold crown",
+    "hair": "violet twin-tails with curls with gold crown"
+  },
+  {
+    "slug": "skyemon",
+    "name": "Skyemon",
+    "style": "twintails",
+    "outfit": "magenta gown with star embroidery with small gold crown",
+    "hair": "teal twin-tails with curls with gold crown"
+  },
+  {
+    "slug": "skyeelle",
+    "name": "Skyeelle",
+    "style": "twintails",
+    "outfit": "violet gown with star embroidery with small gold crown",
+    "hair": "sky blue twin-tails with curls with gold crown"
+  },
+  {
+    "slug": "skyebell",
+    "name": "Skyebell",
+    "style": "twintails",
+    "outfit": "indigo gown with star embroidery with small gold crown",
+    "hair": "indigo twin-tails with curls with gold crown"
+  },
+  {
+    "slug": "skyecrown",
+    "name": "Skyecrown",
+    "style": "twintails",
+    "outfit": "plum gown with star embroidery with small gold crown",
+    "hair": "turquoise twin-tails with curls with gold crown"
+  },
+  {
+    "slug": "skyestar",
+    "name": "Skyestar",
+    "style": "twintails",
+    "outfit": "lavender princess dress with white frills with silver tiara",
+    "hair": "blue long twin-tails with blue ribbons"
+  },
+  {
+    "slug": "pearlmon",
+    "name": "Pearlmon",
+    "style": "twintails",
+    "outfit": "royal purple princess dress with white frills with silver tiara",
+    "hair": "aqua long twin-tails with blue ribbons"
+  },
+  {
+    "slug": "pearlelle",
+    "name": "Pearlelle",
+    "style": "twintails",
+    "outfit": "deep blue princess dress with white frills with silver tiara",
+    "hair": "silver long twin-tails with blue ribbons"
+  },
+  {
+    "slug": "pearlbell",
+    "name": "Pearlbell",
+    "style": "twintails",
+    "outfit": "teal princess dress with white frills with silver tiara",
+    "hair": "violet long twin-tails with blue ribbons"
+  },
+  {
+    "slug": "pearlcrown",
+    "name": "Pearlcrown",
+    "style": "twintails",
+    "outfit": "magenta princess dress with white frills with silver tiara",
+    "hair": "teal long twin-tails with blue ribbons"
+  },
+  {
+    "slug": "pearlstar",
+    "name": "Pearlstar",
+    "style": "twintails",
+    "outfit": "violet princess dress with white frills with silver tiara",
+    "hair": "sky blue long twin-tails with blue ribbons"
+  },
+  {
+    "slug": "crystalmon",
+    "name": "Crystalmon",
+    "style": "twintails",
+    "outfit": "indigo princess dress with white frills with silver tiara",
+    "hair": "indigo long twin-tails with blue ribbons"
+  },
+  {
+    "slug": "crystalelle",
+    "name": "Crystalelle",
+    "style": "twintails",
+    "outfit": "plum princess dress with white frills with silver tiara",
+    "hair": "turquoise long twin-tails with blue ribbons"
+  },
+  {
+    "slug": "crystalbell",
+    "name": "Crystalbell",
+    "style": "twintails",
+    "outfit": "lavender royal gown with gold trim with silver tiara",
+    "hair": "blue high twin-tails with blue ribbons"
+  },
+  {
+    "slug": "crystalcrown",
+    "name": "Crystalcrown",
+    "style": "twintails",
+    "outfit": "royal purple royal gown with gold trim with silver tiara",
+    "hair": "aqua high twin-tails with blue ribbons"
+  },
+  {
+    "slug": "crystalstar",
+    "name": "Crystalstar",
+    "style": "twintails",
+    "outfit": "deep blue royal gown with gold trim with silver tiara",
+    "hair": "silver high twin-tails with blue ribbons"
+  },
+  {
+    "slug": "novamon",
+    "name": "Novamon",
+    "style": "twintails",
+    "outfit": "teal royal gown with gold trim with silver tiara",
+    "hair": "violet high twin-tails with blue ribbons"
+  },
+  {
+    "slug": "novaelle",
+    "name": "Novaelle",
+    "style": "twintails",
+    "outfit": "magenta royal gown with gold trim with silver tiara",
+    "hair": "teal high twin-tails with blue ribbons"
+  },
+  {
+    "slug": "novabell",
+    "name": "Novabell",
+    "style": "twintails",
+    "outfit": "violet royal gown with gold trim with silver tiara",
+    "hair": "sky blue high twin-tails with blue ribbons"
+  },
+  {
+    "slug": "novacrown",
+    "name": "Novacrown",
+    "style": "twintails",
+    "outfit": "indigo royal gown with gold trim with silver tiara",
+    "hair": "indigo high twin-tails with blue ribbons"
+  },
+  {
+    "slug": "novastar",
+    "name": "Novastar",
+    "style": "twintails",
+    "outfit": "plum royal gown with gold trim with silver tiara",
+    "hair": "turquoise high twin-tails with blue ribbons"
+  },
+  {
+    "slug": "rubymon",
+    "name": "Rubymon",
+    "style": "twintails",
+    "outfit": "lavender ballgown with lace with silver tiara",
+    "hair": "blue curly twin-tails with blue ribbons"
+  },
+  {
+    "slug": "rubyelle",
+    "name": "Rubyelle",
+    "style": "twintails",
+    "outfit": "royal purple ballgown with lace with silver tiara",
+    "hair": "aqua curly twin-tails with blue ribbons"
+  },
+  {
+    "slug": "rubybell",
+    "name": "Rubybell",
+    "style": "twintails",
+    "outfit": "deep blue ballgown with lace with silver tiara",
+    "hair": "silver curly twin-tails with blue ribbons"
+  },
+  {
+    "slug": "rubycrown",
+    "name": "Rubycrown",
+    "style": "twintails",
+    "outfit": "teal ballgown with lace with silver tiara",
+    "hair": "violet curly twin-tails with blue ribbons"
+  },
+  {
+    "slug": "rubystar",
+    "name": "Rubystar",
+    "style": "twintails",
+    "outfit": "magenta ballgown with lace with silver tiara",
+    "hair": "teal curly twin-tails with blue ribbons"
+  },
+  {
+    "slug": "jademon",
+    "name": "Jademon",
+    "style": "twintails",
+    "outfit": "violet ballgown with lace with silver tiara",
+    "hair": "sky blue curly twin-tails with blue ribbons"
+  },
+  {
+    "slug": "jadeelle",
+    "name": "Jadeelle",
+    "style": "twintails",
+    "outfit": "indigo ballgown with lace with silver tiara",
+    "hair": "indigo curly twin-tails with blue ribbons"
+  },
+  {
+    "slug": "jadebell",
+    "name": "Jadebell",
+    "style": "twintails",
+    "outfit": "plum ballgown with lace with silver tiara",
+    "hair": "turquoise curly twin-tails with blue ribbons"
+  },
+  {
+    "slug": "jadecrown",
+    "name": "Jadecrown",
+    "style": "twintails",
+    "outfit": "lavender elegant dress with sash with silver tiara",
+    "hair": "blue wavy twin-tails with blue ribbons"
+  },
+  {
+    "slug": "jadestar",
+    "name": "Jadestar",
+    "style": "twintails",
+    "outfit": "royal purple elegant dress with sash with silver tiara",
+    "hair": "aqua wavy twin-tails with blue ribbons"
+  },
+  {
+    "slug": "coralmon",
+    "name": "Coralmon",
+    "style": "twintails",
+    "outfit": "deep blue elegant dress with sash with silver tiara",
+    "hair": "silver wavy twin-tails with blue ribbons"
+  },
+  {
+    "slug": "coralelle",
+    "name": "Coralelle",
+    "style": "twintails",
+    "outfit": "teal elegant dress with sash with silver tiara",
+    "hair": "violet wavy twin-tails with blue ribbons"
+  },
+  {
+    "slug": "coralbell",
+    "name": "Coralbell",
+    "style": "twintails",
+    "outfit": "magenta elegant dress with sash with silver tiara",
+    "hair": "teal wavy twin-tails with blue ribbons"
+  },
+  {
+    "slug": "coralcrown",
+    "name": "Coralcrown",
+    "style": "twintails",
+    "outfit": "violet elegant dress with sash with silver tiara",
+    "hair": "sky blue wavy twin-tails with blue ribbons"
+  },
+  {
+    "slug": "coralstar",
+    "name": "Coralstar",
+    "style": "twintails",
+    "outfit": "indigo elegant dress with sash with silver tiara",
+    "hair": "indigo wavy twin-tails with blue ribbons"
+  },
+  {
+    "slug": "opalmon",
+    "name": "Opalmon",
+    "style": "twintails",
+    "outfit": "plum elegant dress with sash with silver tiara",
+    "hair": "turquoise wavy twin-tails with blue ribbons"
+  },
+  {
+    "slug": "opalelle",
+    "name": "Opalelle",
+    "style": "twintails",
+    "outfit": "lavender velvet dress with bow with silver tiara",
+    "hair": "blue braided twin-tails with blue ribbons"
+  },
+  {
+    "slug": "opalbell",
+    "name": "Opalbell",
+    "style": "twintails",
+    "outfit": "royal purple velvet dress with bow with silver tiara",
+    "hair": "aqua braided twin-tails with blue ribbons"
+  },
+  {
+    "slug": "opalcrown",
+    "name": "Opalcrown",
+    "style": "twintails",
+    "outfit": "deep blue velvet dress with bow with silver tiara",
+    "hair": "silver braided twin-tails with blue ribbons"
+  },
+  {
+    "slug": "opalstar",
+    "name": "Opalstar",
+    "style": "twintails",
+    "outfit": "teal velvet dress with bow with silver tiara",
+    "hair": "violet braided twin-tails with blue ribbons"
+  }
+]

@@ -1,0 +1,2108 @@
+[
+  {
+    "slug": "michael-jordan",
+    "name": "Michael Jordan",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "magic-johnson",
+    "name": "Magic Johnson",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "larry-bird",
+    "name": "Larry Bird",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "lebron-james",
+    "name": "LeBron James",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "kobe-bryant",
+    "name": "Kobe Bryant",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "kevin-durant",
+    "name": "Kevin Durant",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "stephen-curry",
+    "name": "Stephen Curry",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "carmelo-anthony",
+    "name": "Carmelo Anthony",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "dwyane-wade",
+    "name": "Dwyane Wade",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "chris-paul",
+    "name": "Chris Paul",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "kevin-garnett",
+    "name": "Kevin Garnett",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "tim-duncan",
+    "name": "Tim Duncan",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "shaquille-oneal",
+    "name": "Shaquille O'Neal",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "charles-barkley",
+    "name": "Charles Barkley",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "scottie-pippen",
+    "name": "Scottie Pippen",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "karl-malone",
+    "name": "Karl Malone",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "john-stockton",
+    "name": "John Stockton",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "david-robinson",
+    "name": "David Robinson",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "patrick-ewing",
+    "name": "Patrick Ewing",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "clyde-drexler",
+    "name": "Clyde Drexler",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "hakeem-olajuwon",
+    "name": "Hakeem Olajuwon",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "allen-iverson",
+    "name": "Allen Iverson",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "jason-kidd",
+    "name": "Jason Kidd",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "vince-carter",
+    "name": "Vince Carter",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "ray-allen",
+    "name": "Ray Allen",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "reggie-miller",
+    "name": "Reggie Miller",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "gary-payton",
+    "name": "Gary Payton",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "chris-mullin",
+    "name": "Chris Mullin",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "bill-russell",
+    "name": "Bill Russell",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "oscar-robertson",
+    "name": "Oscar Robertson",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "jerry-west",
+    "name": "Jerry West",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "anthony-davis",
+    "name": "Anthony Davis",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "kyrie-irving",
+    "name": "Kyrie Irving",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "james-harden",
+    "name": "James Harden",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "russell-westbrook",
+    "name": "Russell Westbrook",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "paul-george",
+    "name": "Paul George",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "jimmy-butler",
+    "name": "Jimmy Butler",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "kawhi-leonard",
+    "name": "Kawhi Leonard",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "damian-lillard",
+    "name": "Damian Lillard",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "jayson-tatum",
+    "name": "Jayson Tatum",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "devin-booker",
+    "name": "Devin Booker",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "bam-adebayo",
+    "name": "Bam Adebayo",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "jrue-holiday",
+    "name": "Jrue Holiday",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "tyrese-haliburton",
+    "name": "Tyrese Haliburton",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "anthony-edwards",
+    "name": "Anthony Edwards",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "joel-embiid",
+    "name": "Joel Embiid",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "khris-middleton",
+    "name": "Khris Middleton",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "demar-derozan",
+    "name": "DeMar DeRozan",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "andre-iguodala",
+    "name": "Andre Iguodala",
+    "team": "USA",
+    "era": "Legend"
+  },
+  {
+    "slug": "kevin-love",
+    "name": "Kevin Love",
+    "team": "USA",
+    "era": "Current"
+  },
+  {
+    "slug": "kareem-abdul-jabbar",
+    "name": "Kareem Abdul-Jabbar",
+    "team": "Los Angeles Lakers",
+    "era": "Legend"
+  },
+  {
+    "slug": "wilt-chamberlain",
+    "name": "Wilt Chamberlain",
+    "team": "Philadelphia 76ers",
+    "era": "Legend"
+  },
+  {
+    "slug": "elgin-baylor",
+    "name": "Elgin Baylor",
+    "team": "Los Angeles Lakers",
+    "era": "Legend"
+  },
+  {
+    "slug": "bob-cousy",
+    "name": "Bob Cousy",
+    "team": "Boston Celtics",
+    "era": "Legend"
+  },
+  {
+    "slug": "bob-pettit",
+    "name": "Bob Pettit",
+    "team": "St. Louis Hawks",
+    "era": "Legend"
+  },
+  {
+    "slug": "george-mikan",
+    "name": "George Mikan",
+    "team": "Minneapolis Lakers",
+    "era": "Legend"
+  },
+  {
+    "slug": "rick-barry",
+    "name": "Rick Barry",
+    "team": "Golden State Warriors",
+    "era": "Legend"
+  },
+  {
+    "slug": "john-havlicek",
+    "name": "John Havlicek",
+    "team": "Boston Celtics",
+    "era": "Legend"
+  },
+  {
+    "slug": "dave-cowens",
+    "name": "Dave Cowens",
+    "team": "Boston Celtics",
+    "era": "Legend"
+  },
+  {
+    "slug": "willis-reed",
+    "name": "Willis Reed",
+    "team": "New York Knicks",
+    "era": "Legend"
+  },
+  {
+    "slug": "walt-frazier",
+    "name": "Walt Frazier",
+    "team": "New York Knicks",
+    "era": "Legend"
+  },
+  {
+    "slug": "earl-monroe",
+    "name": "Earl Monroe",
+    "team": "New York Knicks",
+    "era": "Legend"
+  },
+  {
+    "slug": "nate-thurmond",
+    "name": "Nate Thurmond",
+    "team": "San Francisco Warriors",
+    "era": "Legend"
+  },
+  {
+    "slug": "wes-unseld",
+    "name": "Wes Unseld",
+    "team": "Washington Bullets",
+    "era": "Legend"
+  },
+  {
+    "slug": "elvin-hayes",
+    "name": "Elvin Hayes",
+    "team": "Washington Bullets",
+    "era": "Legend"
+  },
+  {
+    "slug": "artis-gilmore",
+    "name": "Artis Gilmore",
+    "team": "Chicago Bulls",
+    "era": "Legend"
+  },
+  {
+    "slug": "moses-malone",
+    "name": "Moses Malone",
+    "team": "Houston Rockets",
+    "era": "Legend"
+  },
+  {
+    "slug": "julius-erving",
+    "name": "Julius Erving",
+    "team": "Philadelphia 76ers",
+    "era": "Legend"
+  },
+  {
+    "slug": "george-gervin",
+    "name": "George Gervin",
+    "team": "San Antonio Spurs",
+    "era": "Legend"
+  },
+  {
+    "slug": "adrian-dantley",
+    "name": "Adrian Dantley",
+    "team": "Utah Jazz",
+    "era": "Legend"
+  },
+  {
+    "slug": "alex-english",
+    "name": "Alex English",
+    "team": "Denver Nuggets",
+    "era": "Legend"
+  },
+  {
+    "slug": "dominique-wilkins",
+    "name": "Dominique Wilkins",
+    "team": "Atlanta Hawks",
+    "era": "Legend"
+  },
+  {
+    "slug": "bernard-king",
+    "name": "Bernard King",
+    "team": "New York Knicks",
+    "era": "Legend"
+  },
+  {
+    "slug": "isiah-thomas",
+    "name": "Isiah Thomas",
+    "team": "Detroit Pistons",
+    "era": "Legend"
+  },
+  {
+    "slug": "joe-dumars",
+    "name": "Joe Dumars",
+    "team": "Detroit Pistons",
+    "era": "Legend"
+  },
+  {
+    "slug": "dennis-rodman",
+    "name": "Dennis Rodman",
+    "team": "Chicago Bulls",
+    "era": "Legend"
+  },
+  {
+    "slug": "robert-parish",
+    "name": "Robert Parish",
+    "team": "Boston Celtics",
+    "era": "Legend"
+  },
+  {
+    "slug": "kevin-mchale",
+    "name": "Kevin McHale",
+    "team": "Boston Celtics",
+    "era": "Legend"
+  },
+  {
+    "slug": "james-worthy",
+    "name": "James Worthy",
+    "team": "Los Angeles Lakers",
+    "era": "Legend"
+  },
+  {
+    "slug": "byron-scott",
+    "name": "Byron Scott",
+    "team": "Los Angeles Lakers",
+    "era": "Legend"
+  },
+  {
+    "slug": "sam-jones",
+    "name": "Sam Jones",
+    "team": "Boston Celtics",
+    "era": "Legend"
+  },
+  {
+    "slug": "bill-sharman",
+    "name": "Bill Sharman",
+    "team": "Boston Celtics",
+    "era": "Legend"
+  },
+  {
+    "slug": "tom-heinsohn",
+    "name": "Tom Heinsohn",
+    "team": "Boston Celtics",
+    "era": "Legend"
+  },
+  {
+    "slug": "dave-bing",
+    "name": "Dave Bing",
+    "team": "Detroit Pistons",
+    "era": "Legend"
+  },
+  {
+    "slug": "pete-maravich",
+    "name": "Pete Maravich",
+    "team": "New Orleans Jazz",
+    "era": "Legend"
+  },
+  {
+    "slug": "calvin-murphy",
+    "name": "Calvin Murphy",
+    "team": "Houston Rockets",
+    "era": "Legend"
+  },
+  {
+    "slug": "nate-archibald",
+    "name": "Nate Archibald",
+    "team": "Boston Celtics",
+    "era": "Legend"
+  },
+  {
+    "slug": "bob-lanier",
+    "name": "Bob Lanier",
+    "team": "Detroit Pistons",
+    "era": "Legend"
+  },
+  {
+    "slug": "dan-issel",
+    "name": "Dan Issel",
+    "team": "Denver Nuggets",
+    "era": "Legend"
+  },
+  {
+    "slug": "connie-hawkins",
+    "name": "Connie Hawkins",
+    "team": "Phoenix Suns",
+    "era": "Legend"
+  },
+  {
+    "slug": "spencer-haywood",
+    "name": "Spencer Haywood",
+    "team": "Seattle SuperSonics",
+    "era": "Legend"
+  },
+  {
+    "slug": "jack-sikma",
+    "name": "Jack Sikma",
+    "team": "Seattle SuperSonics",
+    "era": "Legend"
+  },
+  {
+    "slug": "sidney-moncrief",
+    "name": "Sidney Moncrief",
+    "team": "Milwaukee Bucks",
+    "era": "Legend"
+  },
+  {
+    "slug": "mark-aguirre",
+    "name": "Mark Aguirre",
+    "team": "Dallas Mavericks",
+    "era": "Legend"
+  },
+  {
+    "slug": "rolando-blackman",
+    "name": "Rolando Blackman",
+    "team": "Dallas Mavericks",
+    "era": "Legend"
+  },
+  {
+    "slug": "terry-cummings",
+    "name": "Terry Cummings",
+    "team": "Milwaukee Bucks",
+    "era": "Legend"
+  },
+  {
+    "slug": "larry-nance",
+    "name": "Larry Nance",
+    "team": "Phoenix Suns",
+    "era": "Legend"
+  },
+  {
+    "slug": "mark-eaton",
+    "name": "Mark Eaton",
+    "team": "Utah Jazz",
+    "era": "Legend"
+  },
+  {
+    "slug": "alonzo-mourning",
+    "name": "Alonzo Mourning",
+    "team": "Miami Heat",
+    "era": "Legend"
+  },
+  {
+    "slug": "chris-webber",
+    "name": "Chris Webber",
+    "team": "Sacramento Kings",
+    "era": "Legend"
+  },
+  {
+    "slug": "grant-hill",
+    "name": "Grant Hill",
+    "team": "Detroit Pistons",
+    "era": "Legend"
+  },
+  {
+    "slug": "penny-hardaway",
+    "name": "Penny Hardaway",
+    "team": "Orlando Magic",
+    "era": "Legend"
+  },
+  {
+    "slug": "shawn-kemp",
+    "name": "Shawn Kemp",
+    "team": "Seattle SuperSonics",
+    "era": "Legend"
+  },
+  {
+    "slug": "mitch-richmond",
+    "name": "Mitch Richmond",
+    "team": "Sacramento Kings",
+    "era": "Legend"
+  },
+  {
+    "slug": "tim-hardaway",
+    "name": "Tim Hardaway",
+    "team": "Golden State Warriors",
+    "era": "Legend"
+  },
+  {
+    "slug": "latrell-sprewell",
+    "name": "Latrell Sprewell",
+    "team": "Golden State Warriors",
+    "era": "Legend"
+  },
+  {
+    "slug": "glen-rice",
+    "name": "Glen Rice",
+    "team": "Miami Heat",
+    "era": "Legend"
+  },
+  {
+    "slug": "steve-smith",
+    "name": "Steve Smith",
+    "team": "Atlanta Hawks",
+    "era": "Legend"
+  },
+  {
+    "slug": "rasheed-wallace",
+    "name": "Rasheed Wallace",
+    "team": "Detroit Pistons",
+    "era": "Legend"
+  },
+  {
+    "slug": "ben-wallace",
+    "name": "Ben Wallace",
+    "team": "Detroit Pistons",
+    "era": "Legend"
+  },
+  {
+    "slug": "chauncey-billups",
+    "name": "Chauncey Billups",
+    "team": "Detroit Pistons",
+    "era": "Legend"
+  },
+  {
+    "slug": "richard-hamilton",
+    "name": "Richard Hamilton",
+    "team": "Detroit Pistons",
+    "era": "Legend"
+  },
+  {
+    "slug": "tayshaun-prince",
+    "name": "Tayshaun Prince",
+    "team": "Detroit Pistons",
+    "era": "Legend"
+  },
+  {
+    "slug": "jermaine-oneal",
+    "name": "Jermaine O'Neal",
+    "team": "Indiana Pacers",
+    "era": "Legend"
+  },
+  {
+    "slug": "ron-artest",
+    "name": "Ron Artest",
+    "team": "Indiana Pacers",
+    "era": "Legend"
+  },
+  {
+    "slug": "amare-stoudemire",
+    "name": "Amar'e Stoudemire",
+    "team": "Phoenix Suns",
+    "era": "Legend"
+  },
+  {
+    "slug": "shawn-marion",
+    "name": "Shawn Marion",
+    "team": "Phoenix Suns",
+    "era": "Legend"
+  },
+  {
+    "slug": "baron-davis",
+    "name": "Baron Davis",
+    "team": "Golden State Warriors",
+    "era": "Legend"
+  },
+  {
+    "slug": "elton-brand",
+    "name": "Elton Brand",
+    "team": "Los Angeles Clippers",
+    "era": "Legend"
+  },
+  {
+    "slug": "zach-randolph",
+    "name": "Zach Randolph",
+    "team": "Memphis Grizzlies",
+    "era": "Legend"
+  },
+  {
+    "slug": "lamar-odom",
+    "name": "Lamar Odom",
+    "team": "Los Angeles Lakers",
+    "era": "Legend"
+  },
+  {
+    "slug": "andrew-bynum",
+    "name": "Andrew Bynum",
+    "team": "Los Angeles Lakers",
+    "era": "Legend"
+  },
+  {
+    "slug": "dwight-howard",
+    "name": "Dwight Howard",
+    "team": "Orlando Magic",
+    "era": "Legend"
+  },
+  {
+    "slug": "deron-williams",
+    "name": "Deron Williams",
+    "team": "Utah Jazz",
+    "era": "Legend"
+  },
+  {
+    "slug": "carlos-boozer",
+    "name": "Carlos Boozer",
+    "team": "Utah Jazz",
+    "era": "Legend"
+  },
+  {
+    "slug": "tyson-chandler",
+    "name": "Tyson Chandler",
+    "team": "Dallas Mavericks",
+    "era": "Legend"
+  },
+  {
+    "slug": "david-west",
+    "name": "David West",
+    "team": "New Orleans Hornets",
+    "era": "Legend"
+  },
+  {
+    "slug": "chris-bosh",
+    "name": "Chris Bosh",
+    "team": "Miami Heat",
+    "era": "Legend"
+  },
+  {
+    "slug": "lamarcus-aldridge",
+    "name": "LaMarcus Aldridge",
+    "team": "Portland Trail Blazers",
+    "era": "Legend"
+  },
+  {
+    "slug": "blake-griffin",
+    "name": "Blake Griffin",
+    "team": "Los Angeles Clippers",
+    "era": "Legend"
+  },
+  {
+    "slug": "paul-pierce",
+    "name": "Paul Pierce",
+    "team": "Boston Celtics",
+    "era": "Legend"
+  },
+  {
+    "slug": "antoine-walker",
+    "name": "Antoine Walker",
+    "team": "Boston Celtics",
+    "era": "Legend"
+  },
+  {
+    "slug": "jamal-mashburn",
+    "name": "Jamal Mashburn",
+    "team": "Dallas Mavericks",
+    "era": "Legend"
+  },
+  {
+    "slug": "allan-houston",
+    "name": "Allan Houston",
+    "team": "New York Knicks",
+    "era": "Legend"
+  },
+  {
+    "slug": "stephon-marbury",
+    "name": "Stephon Marbury",
+    "team": "New York Knicks",
+    "era": "Legend"
+  },
+  {
+    "slug": "steve-francis",
+    "name": "Steve Francis",
+    "team": "Houston Rockets",
+    "era": "Legend"
+  },
+  {
+    "slug": "cuttino-mobley",
+    "name": "Cuttino Mobley",
+    "team": "Houston Rockets",
+    "era": "Legend"
+  },
+  {
+    "slug": "michael-finley",
+    "name": "Michael Finley",
+    "team": "Dallas Mavericks",
+    "era": "Legend"
+  },
+  {
+    "slug": "jason-terry",
+    "name": "Jason Terry",
+    "team": "Dallas Mavericks",
+    "era": "Legend"
+  },
+  {
+    "slug": "josh-howard",
+    "name": "Josh Howard",
+    "team": "Dallas Mavericks",
+    "era": "Legend"
+  },
+  {
+    "slug": "jerry-stackhouse",
+    "name": "Jerry Stackhouse",
+    "team": "Detroit Pistons",
+    "era": "Legend"
+  },
+  {
+    "slug": "shareef-abdur-rahim",
+    "name": "Shareef Abdur-Rahim",
+    "team": "Vancouver Grizzlies",
+    "era": "Legend"
+  },
+  {
+    "slug": "kenyon-martin",
+    "name": "Kenyon Martin",
+    "team": "New Jersey Nets",
+    "era": "Legend"
+  },
+  {
+    "slug": "antonio-mcdyess",
+    "name": "Antonio McDyess",
+    "team": "Denver Nuggets",
+    "era": "Legend"
+  },
+  {
+    "slug": "keith-van-horn",
+    "name": "Keith Van Horn",
+    "team": "New Jersey Nets",
+    "era": "Legend"
+  },
+  {
+    "slug": "rashard-lewis",
+    "name": "Rashard Lewis",
+    "team": "Seattle SuperSonics",
+    "era": "Legend"
+  },
+  {
+    "slug": "antawn-jamison",
+    "name": "Antawn Jamison",
+    "team": "Golden State Warriors",
+    "era": "Legend"
+  },
+  {
+    "slug": "jason-richardson",
+    "name": "Jason Richardson",
+    "team": "Golden State Warriors",
+    "era": "Legend"
+  },
+  {
+    "slug": "gilbert-arenas",
+    "name": "Gilbert Arenas",
+    "team": "Washington Wizards",
+    "era": "Legend"
+  },
+  {
+    "slug": "larry-hughes",
+    "name": "Larry Hughes",
+    "team": "Washington Wizards",
+    "era": "Legend"
+  },
+  {
+    "slug": "nikola-jokic",
+    "name": "Nikola Jokić",
+    "team": "Denver Nuggets",
+    "era": "Current"
+  },
+  {
+    "slug": "luka-doncic",
+    "name": "Luka Dončić",
+    "team": "Dallas Mavericks",
+    "era": "Current"
+  },
+  {
+    "slug": "giannis-antetokounmpo",
+    "name": "Giannis Antetokounmpo",
+    "team": "Milwaukee Bucks",
+    "era": "Current"
+  },
+  {
+    "slug": "shai-gilgeous-alexander",
+    "name": "Shai Gilgeous-Alexander",
+    "team": "Oklahoma City Thunder",
+    "era": "Current"
+  },
+  {
+    "slug": "victor-wembanyama",
+    "name": "Victor Wembanyama",
+    "team": "San Antonio Spurs",
+    "era": "Current"
+  },
+  {
+    "slug": "jalen-brunson",
+    "name": "Jalen Brunson",
+    "team": "New York Knicks",
+    "era": "Current"
+  },
+  {
+    "slug": "donovan-mitchell",
+    "name": "Donovan Mitchell",
+    "team": "Cleveland Cavaliers",
+    "era": "Current"
+  },
+  {
+    "slug": "trae-young",
+    "name": "Trae Young",
+    "team": "Atlanta Hawks",
+    "era": "Current"
+  },
+  {
+    "slug": "ja-morant",
+    "name": "Ja Morant",
+    "team": "Memphis Grizzlies",
+    "era": "Current"
+  },
+  {
+    "slug": "zion-williamson",
+    "name": "Zion Williamson",
+    "team": "New Orleans Pelicans",
+    "era": "Current"
+  },
+  {
+    "slug": "brandon-ingram",
+    "name": "Brandon Ingram",
+    "team": "New Orleans Pelicans",
+    "era": "Current"
+  },
+  {
+    "slug": "deaaron-fox",
+    "name": "De'Aaron Fox",
+    "team": "Sacramento Kings",
+    "era": "Current"
+  },
+  {
+    "slug": "domantas-sabonis",
+    "name": "Domantas Sabonis",
+    "team": "Sacramento Kings",
+    "era": "Current"
+  },
+  {
+    "slug": "bradley-beal",
+    "name": "Bradley Beal",
+    "team": "Washington Wizards",
+    "era": "Current"
+  },
+  {
+    "slug": "zach-lavine",
+    "name": "Zach LaVine",
+    "team": "Chicago Bulls",
+    "era": "Current"
+  },
+  {
+    "slug": "fred-vanvleet",
+    "name": "Fred VanVleet",
+    "team": "Toronto Raptors",
+    "era": "Current"
+  },
+  {
+    "slug": "pascal-siakam",
+    "name": "Pascal Siakam",
+    "team": "Indiana Pacers",
+    "era": "Current"
+  },
+  {
+    "slug": "jaylen-brown",
+    "name": "Jaylen Brown",
+    "team": "Boston Celtics",
+    "era": "Current"
+  },
+  {
+    "slug": "kristaps-porzingis",
+    "name": "Kristaps Porziņģis",
+    "team": "Boston Celtics",
+    "era": "Current"
+  },
+  {
+    "slug": "al-horford",
+    "name": "Al Horford",
+    "team": "Boston Celtics",
+    "era": "Current"
+  },
+  {
+    "slug": "klay-thompson",
+    "name": "Klay Thompson",
+    "team": "Dallas Mavericks",
+    "era": "Current"
+  },
+  {
+    "slug": "draymond-green",
+    "name": "Draymond Green",
+    "team": "Golden State Warriors",
+    "era": "Current"
+  },
+  {
+    "slug": "andrew-wiggins",
+    "name": "Andrew Wiggins",
+    "team": "Golden State Warriors",
+    "era": "Current"
+  },
+  {
+    "slug": "jordan-poole",
+    "name": "Jordan Poole",
+    "team": "Golden State Warriors",
+    "era": "Current"
+  },
+  {
+    "slug": "tyrese-maxey",
+    "name": "Tyrese Maxey",
+    "team": "Philadelphia 76ers",
+    "era": "Current"
+  },
+  {
+    "slug": "tobias-harris",
+    "name": "Tobias Harris",
+    "team": "Detroit Pistons",
+    "era": "Current"
+  },
+  {
+    "slug": "ben-simmons",
+    "name": "Ben Simmons",
+    "team": "Los Angeles Clippers",
+    "era": "Current"
+  },
+  {
+    "slug": "jamal-murray",
+    "name": "Jamal Murray",
+    "team": "Denver Nuggets",
+    "era": "Current"
+  },
+  {
+    "slug": "aaron-gordon",
+    "name": "Aaron Gordon",
+    "team": "Denver Nuggets",
+    "era": "Current"
+  },
+  {
+    "slug": "michael-porter-jr",
+    "name": "Michael Porter Jr.",
+    "team": "Denver Nuggets",
+    "era": "Current"
+  },
+  {
+    "slug": "rudy-gobert",
+    "name": "Rudy Gobert",
+    "team": "Minnesota Timberwolves",
+    "era": "Current"
+  },
+  {
+    "slug": "karl-anthony-towns",
+    "name": "Karl-Anthony Towns",
+    "team": "New York Knicks",
+    "era": "Current"
+  },
+  {
+    "slug": "jaden-mcdaniels",
+    "name": "Jaden McDaniels",
+    "team": "Minnesota Timberwolves",
+    "era": "Current"
+  },
+  {
+    "slug": "julius-randle",
+    "name": "Julius Randle",
+    "team": "New York Knicks",
+    "era": "Current"
+  },
+  {
+    "slug": "naz-reid",
+    "name": "Naz Reid",
+    "team": "Minnesota Timberwolves",
+    "era": "Current"
+  },
+  {
+    "slug": "chet-holmgren",
+    "name": "Chet Holmgren",
+    "team": "Oklahoma City Thunder",
+    "era": "Current"
+  },
+  {
+    "slug": "jalen-williams",
+    "name": "Jalen Williams",
+    "team": "Oklahoma City Thunder",
+    "era": "Current"
+  },
+  {
+    "slug": "luguentz-dort",
+    "name": "Luguentz Dort",
+    "team": "Oklahoma City Thunder",
+    "era": "Current"
+  },
+  {
+    "slug": "alex-caruso",
+    "name": "Alex Caruso",
+    "team": "Oklahoma City Thunder",
+    "era": "Current"
+  },
+  {
+    "slug": "isaiah-hartenstein",
+    "name": "Isaiah Hartenstein",
+    "team": "Oklahoma City Thunder",
+    "era": "Current"
+  },
+  {
+    "slug": "paolo-banchero",
+    "name": "Paolo Banchero",
+    "team": "Orlando Magic",
+    "era": "Current"
+  },
+  {
+    "slug": "franz-wagner",
+    "name": "Franz Wagner",
+    "team": "Orlando Magic",
+    "era": "Current"
+  },
+  {
+    "slug": "wendell-carter-jr",
+    "name": "Wendell Carter Jr.",
+    "team": "Orlando Magic",
+    "era": "Current"
+  },
+  {
+    "slug": "jalen-suggs",
+    "name": "Jalen Suggs",
+    "team": "Orlando Magic",
+    "era": "Current"
+  },
+  {
+    "slug": "desmond-bane",
+    "name": "Desmond Bane",
+    "team": "Memphis Grizzlies",
+    "era": "Current"
+  },
+  {
+    "slug": "scottie-barnes",
+    "name": "Scottie Barnes",
+    "team": "Toronto Raptors",
+    "era": "Current"
+  },
+  {
+    "slug": "rj-barrett",
+    "name": "RJ Barrett",
+    "team": "Toronto Raptors",
+    "era": "Current"
+  },
+  {
+    "slug": "immanuel-quickley",
+    "name": "Immanuel Quickley",
+    "team": "Toronto Raptors",
+    "era": "Current"
+  },
+  {
+    "slug": "gradey-dick",
+    "name": "Gradey Dick",
+    "team": "Toronto Raptors",
+    "era": "Current"
+  },
+  {
+    "slug": "darius-garland",
+    "name": "Darius Garland",
+    "team": "Cleveland Cavaliers",
+    "era": "Current"
+  },
+  {
+    "slug": "evan-mobley",
+    "name": "Evan Mobley",
+    "team": "Cleveland Cavaliers",
+    "era": "Current"
+  },
+  {
+    "slug": "jarrett-allen",
+    "name": "Jarrett Allen",
+    "team": "Cleveland Cavaliers",
+    "era": "Current"
+  },
+  {
+    "slug": "max-strus",
+    "name": "Max Strus",
+    "team": "Cleveland Cavaliers",
+    "era": "Current"
+  },
+  {
+    "slug": "deandre-hunter",
+    "name": "De'Andre Hunter",
+    "team": "Cleveland Cavaliers",
+    "era": "Current"
+  },
+  {
+    "slug": "lamelo-ball",
+    "name": "LaMelo Ball",
+    "team": "Charlotte Hornets",
+    "era": "Current"
+  },
+  {
+    "slug": "miles-bridges",
+    "name": "Miles Bridges",
+    "team": "Charlotte Hornets",
+    "era": "Current"
+  },
+  {
+    "slug": "brandon-miller",
+    "name": "Brandon Miller",
+    "team": "Charlotte Hornets",
+    "era": "Current"
+  },
+  {
+    "slug": "cameron-johnson",
+    "name": "Cameron Johnson",
+    "team": "Brooklyn Nets",
+    "era": "Current"
+  },
+  {
+    "slug": "mikal-bridges",
+    "name": "Mikal Bridges",
+    "team": "New York Knicks",
+    "era": "Current"
+  },
+  {
+    "slug": "og-anunoby",
+    "name": "OG Anunoby",
+    "team": "New York Knicks",
+    "era": "Current"
+  },
+  {
+    "slug": "josh-hart",
+    "name": "Josh Hart",
+    "team": "New York Knicks",
+    "era": "Current"
+  },
+  {
+    "slug": "mitchell-robinson",
+    "name": "Mitchell Robinson",
+    "team": "New York Knicks",
+    "era": "Current"
+  },
+  {
+    "slug": "norman-powell",
+    "name": "Norman Powell",
+    "team": "Los Angeles Clippers",
+    "era": "Current"
+  },
+  {
+    "slug": "tyler-herro",
+    "name": "Tyler Herro",
+    "team": "Miami Heat",
+    "era": "Current"
+  },
+  {
+    "slug": "jaime-jaquez-jr",
+    "name": "Jaime Jaquez Jr.",
+    "team": "Miami Heat",
+    "era": "Current"
+  },
+  {
+    "slug": "kelel-ware",
+    "name": "Kel'el Ware",
+    "team": "Miami Heat",
+    "era": "Current"
+  },
+  {
+    "slug": "nikola-jovic",
+    "name": "Nikola Jović",
+    "team": "Miami Heat",
+    "era": "Current"
+  },
+  {
+    "slug": "duncan-robinson",
+    "name": "Duncan Robinson",
+    "team": "Miami Heat",
+    "era": "Current"
+  },
+  {
+    "slug": "terry-rozier",
+    "name": "Terry Rozier",
+    "team": "Miami Heat",
+    "era": "Current"
+  },
+  {
+    "slug": "andrew-nembhard",
+    "name": "Andrew Nembhard",
+    "team": "Indiana Pacers",
+    "era": "Current"
+  },
+  {
+    "slug": "aaron-nesmith",
+    "name": "Aaron Nesmith",
+    "team": "Indiana Pacers",
+    "era": "Current"
+  },
+  {
+    "slug": "myles-turner",
+    "name": "Myles Turner",
+    "team": "Indiana Pacers",
+    "era": "Current"
+  },
+  {
+    "slug": "bennedict-mathurin",
+    "name": "Bennedict Mathurin",
+    "team": "Indiana Pacers",
+    "era": "Current"
+  },
+  {
+    "slug": "obi-toppin",
+    "name": "Obi Toppin",
+    "team": "Indiana Pacers",
+    "era": "Current"
+  },
+  {
+    "slug": "tj-mcconnell",
+    "name": "T.J. McConnell",
+    "team": "Indiana Pacers",
+    "era": "Current"
+  },
+  {
+    "slug": "cj-mccollum",
+    "name": "CJ McCollum",
+    "team": "Portland Trail Blazers",
+    "era": "Current"
+  },
+  {
+    "slug": "jordan-hawkins",
+    "name": "Jordan Hawkins",
+    "team": "New Orleans Pelicans",
+    "era": "Current"
+  },
+  {
+    "slug": "herb-jones",
+    "name": "Herb Jones",
+    "team": "New Orleans Pelicans",
+    "era": "Current"
+  },
+  {
+    "slug": "trey-murphy-iii",
+    "name": "Trey Murphy III",
+    "team": "New Orleans Pelicans",
+    "era": "Current"
+  },
+  {
+    "slug": "jose-alvarado",
+    "name": "Jose Alvarado",
+    "team": "New Orleans Pelicans",
+    "era": "Current"
+  },
+  {
+    "slug": "jonas-valanciunas",
+    "name": "Jonas Valančiūnas",
+    "team": "Toronto Raptors",
+    "era": "Current"
+  },
+  {
+    "slug": "keegan-murray",
+    "name": "Keegan Murray",
+    "team": "Sacramento Kings",
+    "era": "Current"
+  },
+  {
+    "slug": "cade-cunningham",
+    "name": "Cade Cunningham",
+    "team": "Detroit Pistons",
+    "era": "Current"
+  },
+  {
+    "slug": "jalen-duren",
+    "name": "Jalen Duren",
+    "team": "Detroit Pistons",
+    "era": "Current"
+  },
+  {
+    "slug": "ausar-thompson",
+    "name": "Ausar Thompson",
+    "team": "Detroit Pistons",
+    "era": "Current"
+  },
+  {
+    "slug": "jaden-ivey",
+    "name": "Jaden Ivey",
+    "team": "Detroit Pistons",
+    "era": "Current"
+  },
+  {
+    "slug": "amen-thompson",
+    "name": "Amen Thompson",
+    "team": "Houston Rockets",
+    "era": "Current"
+  },
+  {
+    "slug": "alperen-sengun",
+    "name": "Alperen Şengün",
+    "team": "Houston Rockets",
+    "era": "Current"
+  },
+  {
+    "slug": "jalen-green",
+    "name": "Jalen Green",
+    "team": "Houston Rockets",
+    "era": "Current"
+  },
+  {
+    "slug": "jabari-smith-jr",
+    "name": "Jabari Smith Jr.",
+    "team": "Houston Rockets",
+    "era": "Current"
+  },
+  {
+    "slug": "pau-gasol",
+    "name": "Pau Gasol",
+    "team": "Los Angeles Lakers",
+    "era": "Legend"
+  },
+  {
+    "slug": "marc-gasol",
+    "name": "Marc Gasol",
+    "team": "Memphis Grizzlies",
+    "era": "Legend"
+  },
+  {
+    "slug": "jose-calderon",
+    "name": "José Calderón",
+    "team": "Toronto Raptors",
+    "era": "Legend"
+  },
+  {
+    "slug": "juan-carlos-navarro",
+    "name": "Juan Carlos Navarro",
+    "team": "Spain",
+    "era": "Legend"
+  },
+  {
+    "slug": "rudy-fernandez",
+    "name": "Rudy Fernández",
+    "team": "Spain",
+    "era": "Legend"
+  },
+  {
+    "slug": "sergio-rodriguez",
+    "name": "Sergio Rodríguez",
+    "team": "Spain",
+    "era": "Legend"
+  },
+  {
+    "slug": "felipe-reyes",
+    "name": "Felipe Reyes",
+    "team": "Spain",
+    "era": "Legend"
+  },
+  {
+    "slug": "jorge-garbajosa",
+    "name": "Jorge Garbajosa",
+    "team": "Spain",
+    "era": "Legend"
+  },
+  {
+    "slug": "drazen-petrovic",
+    "name": "Dražen Petrović",
+    "team": "Croatia",
+    "era": "Legend"
+  },
+  {
+    "slug": "toni-kukoc",
+    "name": "Toni Kukoč",
+    "team": "Chicago Bulls",
+    "era": "Legend"
+  },
+  {
+    "slug": "dino-radja",
+    "name": "Dino Rađa",
+    "team": "Croatia",
+    "era": "Legend"
+  },
+  {
+    "slug": "stojko-vrankovic",
+    "name": "Stojko Vranković",
+    "team": "Croatia",
+    "era": "Legend"
+  },
+  {
+    "slug": "gordan-giricek",
+    "name": "Gordan Giriček",
+    "team": "Croatia",
+    "era": "Legend"
+  },
+  {
+    "slug": "vlade-divac",
+    "name": "Vlade Divac",
+    "team": "Sacramento Kings",
+    "era": "Legend"
+  },
+  {
+    "slug": "peja-stojakovic",
+    "name": "Peja Stojaković",
+    "team": "Sacramento Kings",
+    "era": "Legend"
+  },
+  {
+    "slug": "dejan-bodiroga",
+    "name": "Dejan Bodiroga",
+    "team": "Serbia",
+    "era": "Legend"
+  },
+  {
+    "slug": "zarko-paspalj",
+    "name": "Žarko Paspalj",
+    "team": "Serbia",
+    "era": "Legend"
+  },
+  {
+    "slug": "predrag-danilovic",
+    "name": "Predrag Danilović",
+    "team": "Serbia",
+    "era": "Legend"
+  },
+  {
+    "slug": "nenad-krstic",
+    "name": "Nenad Krstić",
+    "team": "Serbia",
+    "era": "Legend"
+  },
+  {
+    "slug": "darko-milicic",
+    "name": "Darko Miličić",
+    "team": "Serbia",
+    "era": "Legend"
+  },
+  {
+    "slug": "milos-teodosic",
+    "name": "Miloš Teodosić",
+    "team": "Serbia",
+    "era": "Legend"
+  },
+  {
+    "slug": "arvydas-sabonis",
+    "name": "Arvydas Sabonis",
+    "team": "Lithuania",
+    "era": "Legend"
+  },
+  {
+    "slug": "sarunas-marciulionis",
+    "name": "Šarūnas Marčiulionis",
+    "team": "Golden State Warriors",
+    "era": "Legend"
+  },
+  {
+    "slug": "zydrunas-ilgauskas",
+    "name": "Žydrūnas Ilgauskas",
+    "team": "Cleveland Cavaliers",
+    "era": "Legend"
+  },
+  {
+    "slug": "linas-kleiza",
+    "name": "Linas Kleiza",
+    "team": "Lithuania",
+    "era": "Legend"
+  },
+  {
+    "slug": "dirk-nowitzki",
+    "name": "Dirk Nowitzki",
+    "team": "Dallas Mavericks",
+    "era": "Legend"
+  },
+  {
+    "slug": "detlef-schrempf",
+    "name": "Detlef Schrempf",
+    "team": "Seattle SuperSonics",
+    "era": "Legend"
+  },
+  {
+    "slug": "manu-ginobili",
+    "name": "Manu Ginóbili",
+    "team": "San Antonio Spurs",
+    "era": "Legend"
+  },
+  {
+    "slug": "luis-scola",
+    "name": "Luis Scola",
+    "team": "Argentina",
+    "era": "Legend"
+  },
+  {
+    "slug": "andres-nocioni",
+    "name": "Andrés Nocioni",
+    "team": "Argentina",
+    "era": "Legend"
+  },
+  {
+    "slug": "carlos-delfino",
+    "name": "Carlos Delfino",
+    "team": "Argentina",
+    "era": "Legend"
+  },
+  {
+    "slug": "fabricio-oberto",
+    "name": "Fabricio Oberto",
+    "team": "San Antonio Spurs",
+    "era": "Legend"
+  },
+  {
+    "slug": "walter-herrmann",
+    "name": "Walter Herrmann",
+    "team": "Argentina",
+    "era": "Legend"
+  },
+  {
+    "slug": "leandro-barbosa",
+    "name": "Leandro Barbosa",
+    "team": "Phoenix Suns",
+    "era": "Legend"
+  },
+  {
+    "slug": "anderson-varejao",
+    "name": "Anderson Varejão",
+    "team": "Cleveland Cavaliers",
+    "era": "Legend"
+  },
+  {
+    "slug": "nene-hilario",
+    "name": "Nenê Hilário",
+    "team": "Denver Nuggets",
+    "era": "Legend"
+  },
+  {
+    "slug": "andrew-bogut",
+    "name": "Andrew Bogut",
+    "team": "Golden State Warriors",
+    "era": "Legend"
+  },
+  {
+    "slug": "yao-ming",
+    "name": "Yao Ming",
+    "team": "Houston Rockets",
+    "era": "Legend"
+  },
+  {
+    "slug": "wang-zhizhi",
+    "name": "Wang Zhizhi",
+    "team": "Dallas Mavericks",
+    "era": "Legend"
+  },
+  {
+    "slug": "yi-jianlian",
+    "name": "Yi Jianlian",
+    "team": "China",
+    "era": "Legend"
+  },
+  {
+    "slug": "andrei-kirilenko",
+    "name": "Andrei Kirilenko",
+    "team": "Utah Jazz",
+    "era": "Legend"
+  },
+  {
+    "slug": "mehmet-okur",
+    "name": "Mehmet Okur",
+    "team": "Utah Jazz",
+    "era": "Legend"
+  },
+  {
+    "slug": "hedo-turkoglu",
+    "name": "Hedo Türkoğlu",
+    "team": "Orlando Magic",
+    "era": "Legend"
+  },
+  {
+    "slug": "ersan-ilyasova",
+    "name": "Ersan İlyasova",
+    "team": "Milwaukee Bucks",
+    "era": "Legend"
+  },
+  {
+    "slug": "raso-nesterovic",
+    "name": "Rašo Nesterović",
+    "team": "Slovenia",
+    "era": "Legend"
+  },
+  {
+    "slug": "beno-udrih",
+    "name": "Beno Udrih",
+    "team": "Sacramento Kings",
+    "era": "Legend"
+  },
+  {
+    "slug": "primoz-brezec",
+    "name": "Primož Brezec",
+    "team": "Charlotte Bobcats",
+    "era": "Legend"
+  },
+  {
+    "slug": "nikos-galis",
+    "name": "Nikos Galis",
+    "team": "Greece",
+    "era": "Legend"
+  },
+  {
+    "slug": "panagiotis-giannakis",
+    "name": "Panagiotis Giannakis",
+    "team": "Greece",
+    "era": "Legend"
+  },
+  {
+    "slug": "theo-papaloukas",
+    "name": "Theo Papaloukas",
+    "team": "Greece",
+    "era": "Legend"
+  },
+  {
+    "slug": "dimitris-diamantidis",
+    "name": "Dimitris Diamantidis",
+    "team": "Greece",
+    "era": "Legend"
+  },
+  {
+    "slug": "vassilis-spanoulis",
+    "name": "Vassilis Spanoulis",
+    "team": "Greece",
+    "era": "Legend"
+  },
+  {
+    "slug": "tony-parker",
+    "name": "Tony Parker",
+    "team": "San Antonio Spurs",
+    "era": "Legend"
+  },
+  {
+    "slug": "boris-diaw",
+    "name": "Boris Diaw",
+    "team": "San Antonio Spurs",
+    "era": "Legend"
+  },
+  {
+    "slug": "mickael-pietrus",
+    "name": "Mickaël Piétrus",
+    "team": "France",
+    "era": "Legend"
+  },
+  {
+    "slug": "ronny-turiaf",
+    "name": "Ronny Turiaf",
+    "team": "France",
+    "era": "Legend"
+  },
+  {
+    "slug": "ian-mahinmi",
+    "name": "Ian Mahinmi",
+    "team": "France",
+    "era": "Legend"
+  },
+  {
+    "slug": "joakim-noah",
+    "name": "Joakim Noah",
+    "team": "France",
+    "era": "Legend"
+  },
+  {
+    "slug": "kevin-seraphin",
+    "name": "Kevin Séraphin",
+    "team": "France",
+    "era": "Legend"
+  },
+  {
+    "slug": "nando-de-colo",
+    "name": "Nando de Colo",
+    "team": "France",
+    "era": "Current"
+  },
+  {
+    "slug": "danilo-gallinari",
+    "name": "Danilo Gallinari",
+    "team": "Italy",
+    "era": "Current"
+  },
+  {
+    "slug": "andrea-bargnani",
+    "name": "Andrea Bargnani",
+    "team": "Italy",
+    "era": "Legend"
+  },
+  {
+    "slug": "marco-belinelli",
+    "name": "Marco Belinelli",
+    "team": "Italy",
+    "era": "Current"
+  },
+  {
+    "slug": "dikembe-mutombo",
+    "name": "Dikembe Mutombo",
+    "team": "Denver Nuggets",
+    "era": "Legend"
+  },
+  {
+    "slug": "steve-nash",
+    "name": "Steve Nash",
+    "team": "Phoenix Suns",
+    "era": "Legend"
+  },
+  {
+    "slug": "bogdan-bogdanovic",
+    "name": "Bogdan Bogdanović",
+    "team": "Los Angeles Clippers",
+    "era": "Current"
+  },
+  {
+    "slug": "vasilije-micic",
+    "name": "Vasilije Micić",
+    "team": "Serbia",
+    "era": "Current"
+  },
+  {
+    "slug": "aleksej-pokusevski",
+    "name": "Aleksej Pokuševski",
+    "team": "Serbia",
+    "era": "Current"
+  },
+  {
+    "slug": "filip-petrusev",
+    "name": "Filip Petrušev",
+    "team": "Serbia",
+    "era": "Current"
+  },
+  {
+    "slug": "ognjen-dobric",
+    "name": "Ognjen Dobrić",
+    "team": "Serbia",
+    "era": "Current"
+  },
+  {
+    "slug": "marko-guduric",
+    "name": "Marko Gudurić",
+    "team": "Serbia",
+    "era": "Current"
+  },
+  {
+    "slug": "vanja-marinkovic",
+    "name": "Vanja Marinković",
+    "team": "Serbia",
+    "era": "Current"
+  },
+  {
+    "slug": "nikola-vucevic",
+    "name": "Nikola Vučević",
+    "team": "Chicago Bulls",
+    "era": "Current"
+  },
+  {
+    "slug": "rokas-jokubaitis",
+    "name": "Rokas Jokubaitis",
+    "team": "Lithuania",
+    "era": "Current"
+  },
+  {
+    "slug": "marius-grigonis",
+    "name": "Marius Grigonis",
+    "team": "Lithuania",
+    "era": "Current"
+  },
+  {
+    "slug": "ignas-brazdeikis",
+    "name": "Ignas Brazdeikis",
+    "team": "Lithuania",
+    "era": "Current"
+  },
+  {
+    "slug": "davis-bertans",
+    "name": "Dāvis Bertāns",
+    "team": "Latvia",
+    "era": "Current"
+  },
+  {
+    "slug": "rodions-kurucs",
+    "name": "Rodions Kurucs",
+    "team": "Latvia",
+    "era": "Current"
+  },
+  {
+    "slug": "willy-hernangomez",
+    "name": "Willy Hernangómez",
+    "team": "Spain",
+    "era": "Current"
+  },
+  {
+    "slug": "juancho-hernangomez",
+    "name": "Juancho Hernangómez",
+    "team": "Spain",
+    "era": "Current"
+  },
+  {
+    "slug": "usman-garuba",
+    "name": "Usman Garuba",
+    "team": "Spain",
+    "era": "Current"
+  },
+  {
+    "slug": "santi-aldama",
+    "name": "Santi Aldama",
+    "team": "Memphis Grizzlies",
+    "era": "Current"
+  },
+  {
+    "slug": "alex-abrines",
+    "name": "Álex Abrines",
+    "team": "Spain",
+    "era": "Current"
+  },
+  {
+    "slug": "evan-fournier",
+    "name": "Evan Fournier",
+    "team": "France",
+    "era": "Current"
+  },
+  {
+    "slug": "frank-ntilikina",
+    "name": "Frank Ntilikina",
+    "team": "France",
+    "era": "Current"
+  },
+  {
+    "slug": "theo-maledon",
+    "name": "Théo Maledon",
+    "team": "France",
+    "era": "Current"
+  },
+  {
+    "slug": "killian-hayes",
+    "name": "Killian Hayes",
+    "team": "France",
+    "era": "Current"
+  },
+  {
+    "slug": "elie-okobo",
+    "name": "Élie Okobo",
+    "team": "France",
+    "era": "Current"
+  },
+  {
+    "slug": "isaia-cordinier",
+    "name": "Isaïa Cordinier",
+    "team": "France",
+    "era": "Current"
+  },
+  {
+    "slug": "moritz-wagner",
+    "name": "Moritz Wagner",
+    "team": "Orlando Magic",
+    "era": "Current"
+  },
+  {
+    "slug": "daniel-theis",
+    "name": "Daniel Theis",
+    "team": "Germany",
+    "era": "Current"
+  },
+  {
+    "slug": "dennis-schroder",
+    "name": "Dennis Schröder",
+    "team": "Sacramento Kings",
+    "era": "Current"
+  },
+  {
+    "slug": "isaac-bonga",
+    "name": "Isaac Bonga",
+    "team": "Germany",
+    "era": "Current"
+  },
+  {
+    "slug": "johannes-voigtmann",
+    "name": "Johannes Voigtmann",
+    "team": "Germany",
+    "era": "Current"
+  },
+  {
+    "slug": "dillon-brooks",
+    "name": "Dillon Brooks",
+    "team": "Phoenix Suns",
+    "era": "Current"
+  },
+  {
+    "slug": "kelly-olynyk",
+    "name": "Kelly Olynyk",
+    "team": "San Antonio Spurs",
+    "era": "Current"
+  },
+  {
+    "slug": "dwight-powell",
+    "name": "Dwight Powell",
+    "team": "Dallas Mavericks",
+    "era": "Current"
+  },
+  {
+    "slug": "trey-lyles",
+    "name": "Trey Lyles",
+    "team": "Sacramento Kings",
+    "era": "Current"
+  },
+  {
+    "slug": "chris-boucher",
+    "name": "Chris Boucher",
+    "team": "Boston Celtics",
+    "era": "Current"
+  },
+  {
+    "slug": "patty-mills",
+    "name": "Patty Mills",
+    "team": "Los Angeles Clippers",
+    "era": "Current"
+  },
+  {
+    "slug": "joe-ingles",
+    "name": "Joe Ingles",
+    "team": "Minnesota Timberwolves",
+    "era": "Current"
+  },
+  {
+    "slug": "josh-giddey",
+    "name": "Josh Giddey",
+    "team": "Chicago Bulls",
+    "era": "Current"
+  },
+  {
+    "slug": "dyson-daniels",
+    "name": "Dyson Daniels",
+    "team": "Atlanta Hawks",
+    "era": "Current"
+  },
+  {
+    "slug": "jock-landale",
+    "name": "Jock Landale",
+    "team": "Memphis Grizzlies",
+    "era": "Current"
+  },
+  {
+    "slug": "kostas-sloukas",
+    "name": "Kostas Sloukas",
+    "team": "Greece",
+    "era": "Current"
+  },
+  {
+    "slug": "nick-calathes",
+    "name": "Nick Calathes",
+    "team": "Greece",
+    "era": "Current"
+  },
+  {
+    "slug": "simone-fontecchio",
+    "name": "Simone Fontecchio",
+    "team": "Miami Heat",
+    "era": "Current"
+  },
+  {
+    "slug": "cedi-osman",
+    "name": "Cedi Osman",
+    "team": "Turkey",
+    "era": "Current"
+  },
+  {
+    "slug": "gui-santos",
+    "name": "Gui Santos",
+    "team": "Golden State Warriors",
+    "era": "Current"
+  },
+  {
+    "slug": "facundo-campazzo",
+    "name": "Facundo Campazzo",
+    "team": "Argentina",
+    "era": "Current"
+  },
+  {
+    "slug": "vlatko-cancar",
+    "name": "Vlatko Čančar",
+    "team": "Denver Nuggets",
+    "era": "Current"
+  }
+]

@@ -1,0 +1,2810 @@
+[
+  {
+    "slug": "mike-modano",
+    "name": "Mike Modano",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-mike-modano-0-27b2d98c-4cde-4aeb-9b8f-9faf611a2d3a.webp",
+    "generic": false
+  },
+  {
+    "slug": "jeremy-roenick",
+    "name": "Jeremy Roenick",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jeremy-roenick-0-4a8ae5af-a00d-4754-9fbf-626fb0e294e0.webp",
+    "generic": false
+  },
+  {
+    "slug": "brian-leetch",
+    "name": "Brian Leetch",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-brian-leetch-0-e24cf838-a7bb-41f9-bb03-3dd4bd7fe877.webp",
+    "generic": false
+  },
+  {
+    "slug": "chris-chelios",
+    "name": "Chris Chelios",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-chris-chelios-0-55a5b10e-0a2a-4648-817c-b4f3d5598492.webp",
+    "generic": false
+  },
+  {
+    "slug": "brett-hull",
+    "name": "Brett Hull",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-brett-hull-0-1e40b5f8-bf2e-4e9a-9544-269ae08d0e33.webp",
+    "generic": false
+  },
+  {
+    "slug": "pat-lafontaine",
+    "name": "Pat LaFontaine",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-pat-lafontaine-0-c247296b-ad7b-4c58-ba29-4b635a55a26c.webp",
+    "generic": false
+  },
+  {
+    "slug": "mike-richter",
+    "name": "Mike Richter",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-mike-richter-0-ea9b7cb6-b2ba-4647-a30d-8465a19b8e72.webp",
+    "generic": false
+  },
+  {
+    "slug": "keith-tkachuk",
+    "name": "Keith Tkachuk",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-keith-tkachuk-0-3236a650-421b-455a-8b7e-d5e24d002e68.webp",
+    "generic": false
+  },
+  {
+    "slug": "bill-guerin",
+    "name": "Bill Guerin",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-bill-guerin-0-8788f5fd-efc0-4afe-a951-913ff9caacc9.webp",
+    "generic": false
+  },
+  {
+    "slug": "doug-weight",
+    "name": "Doug Weight",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-doug-weight-0-44d85fc3-c5f8-4ce1-9a2a-cca492afa27d.webp",
+    "generic": false
+  },
+  {
+    "slug": "tony-amonte",
+    "name": "Tony Amonte",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-tony-amonte-0-d15f7f08-a184-4ecc-8446-8b4f269363a2.webp",
+    "generic": false
+  },
+  {
+    "slug": "john-leclair",
+    "name": "John LeClair",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-john-leclair-0-bbbcd529-b199-4362-ba3e-c88dfe05f746.webp",
+    "generic": false
+  },
+  {
+    "slug": "phil-housley",
+    "name": "Phil Housley",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-phil-housley-0-d4a0f56f-852b-44ee-93b5-bf72c06f1d89.webp",
+    "generic": false
+  },
+  {
+    "slug": "neal-broten",
+    "name": "Neal Broten",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-neal-broten-0-18b2cc4b-9994-451b-a1ca-48e16a04660f.webp",
+    "generic": false
+  },
+  {
+    "slug": "mark-johnson",
+    "name": "Mark Johnson",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-mark-johnson-0-b199466e-4f72-4d26-9b52-5d395687b3d7.webp",
+    "generic": false
+  },
+  {
+    "slug": "mike-eruzione",
+    "name": "Mike Eruzione",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-mike-eruzione-0-541df1f9-f6df-48a1-8cf3-7c1d0ca8eef4.webp",
+    "generic": false
+  },
+  {
+    "slug": "jim-craig",
+    "name": "Jim Craig",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jim-craig-0-7b16121a-500d-4307-951a-4b17b4145671.webp",
+    "generic": true
+  },
+  {
+    "slug": "ken-morrow",
+    "name": "Ken Morrow",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-ken-morrow-0-a323d321-f43e-4e61-bd20-36af0f7d3991.webp",
+    "generic": false
+  },
+  {
+    "slug": "dave-christian",
+    "name": "Dave Christian",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-dave-christian-0-e9d0a724-1521-4bae-8694-772c57e45ca6.webp",
+    "generic": false
+  },
+  {
+    "slug": "jack-o-callahan",
+    "name": "Jack O'Callahan",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jack-o-callahan-0-51a91a3c-fe1b-4f60-a243-1385607e0ec6.webp",
+    "generic": false
+  },
+  {
+    "slug": "ryan-miller",
+    "name": "Ryan Miller",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-ryan-miller-0-517c31f4-c835-4920-8899-08bc8037bbfa.webp",
+    "generic": false
+  },
+  {
+    "slug": "brian-rafalski",
+    "name": "Brian Rafalski",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-brian-rafalski-0-c84893ed-ee5a-4c3d-b79f-efb1c6d07690.webp",
+    "generic": false
+  },
+  {
+    "slug": "scott-gomez",
+    "name": "Scott Gomez",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-scott-gomez-0-1ffd1683-9cdb-4445-abe4-361ab236bf7f.webp",
+    "generic": false
+  },
+  {
+    "slug": "zach-parise",
+    "name": "Zach Parise",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-zach-parise-0-822300f2-a50b-4f5f-b405-407d35924a46.webp",
+    "generic": false
+  },
+  {
+    "slug": "joe-pavelski",
+    "name": "Joe Pavelski",
+    "team": "USA",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-joe-pavelski-0-523c40fa-7d07-4313-8100-db3f7aeb9242.webp",
+    "generic": false
+  },
+  {
+    "slug": "auston-matthews",
+    "name": "Auston Matthews",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-auston-matthews-0-41178d25-bb72-4997-b41b-2809b2d1e920.webp",
+    "generic": false
+  },
+  {
+    "slug": "patrick-kane",
+    "name": "Patrick Kane",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-patrick-kane-0-19bfdeef-0464-4b49-ad2c-0502580c72a8.webp",
+    "generic": false
+  },
+  {
+    "slug": "jack-eichel",
+    "name": "Jack Eichel",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jack-eichel-0-83ac87bf-42fb-44cb-8b94-2be444751b85.webp",
+    "generic": false
+  },
+  {
+    "slug": "matthew-tkachuk",
+    "name": "Matthew Tkachuk",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-matthew-tkachuk-0-e005bc48-84cc-41fa-b825-7e2fd3ddccd0.webp",
+    "generic": false
+  },
+  {
+    "slug": "brady-tkachuk",
+    "name": "Brady Tkachuk",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-brady-tkachuk-0-0cbd1711-78e8-46b1-891c-c0a87a1ca6e5.webp",
+    "generic": false
+  },
+  {
+    "slug": "quinn-hughes",
+    "name": "Quinn Hughes",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-quinn-hughes-0-1361adeb-9a3c-4c5e-8d02-c5250f5e14c9.webp",
+    "generic": false
+  },
+  {
+    "slug": "jack-hughes",
+    "name": "Jack Hughes",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jack-hughes-0-367bc0ac-1fbc-481f-8b50-2a07472ed0e0.webp",
+    "generic": false
+  },
+  {
+    "slug": "adam-fox",
+    "name": "Adam Fox",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-adam-fox-0-fb4d9665-7269-406f-b051-9a38d3eca4b3.webp",
+    "generic": false
+  },
+  {
+    "slug": "charlie-mcavoy",
+    "name": "Charlie McAvoy",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-charlie-mcavoy-0-f46164aa-d95a-4b69-9443-601a20ae1ea4.webp",
+    "generic": false
+  },
+  {
+    "slug": "dylan-larkin",
+    "name": "Dylan Larkin",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-dylan-larkin-0-bb7e520e-9dd9-47af-b2d5-31469623f41d.webp",
+    "generic": false
+  },
+  {
+    "slug": "j-t-miller",
+    "name": "J.T. Miller",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-j-t-miller-0-25287d5b-aafd-4e00-874b-359441f86829.webp",
+    "generic": false
+  },
+  {
+    "slug": "brock-nelson",
+    "name": "Brock Nelson",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-brock-nelson-0-8cc5ffaa-ad92-4eab-9020-173bc02e5806.webp",
+    "generic": false
+  },
+  {
+    "slug": "vincent-trocheck",
+    "name": "Vincent Trocheck",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-vincent-trocheck-0-8f8bf787-ed48-4c01-abe5-de0713031d36.webp",
+    "generic": false
+  },
+  {
+    "slug": "alex-debrincat",
+    "name": "Alex DeBrincat",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-alex-debrincat-0-28d43618-3f65-4ed6-bb3a-546b3b91b914.webp",
+    "generic": false
+  },
+  {
+    "slug": "cole-caufield",
+    "name": "Cole Caufield",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-cole-caufield-0-b9f2d2b3-7923-475a-aef6-627316c72378.webp",
+    "generic": false
+  },
+  {
+    "slug": "jake-guentzel",
+    "name": "Jake Guentzel",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jake-guentzel-0-5ebcf7ff-d2c1-4ca9-86d8-0a3e232d14ce.webp",
+    "generic": false
+  },
+  {
+    "slug": "clayton-keller",
+    "name": "Clayton Keller",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-clayton-keller-0-554e7f75-562f-48c0-ba77-298ddf2a8d77.webp",
+    "generic": false
+  },
+  {
+    "slug": "tage-thompson",
+    "name": "Tage Thompson",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-tage-thompson-0-79089cce-14d2-4d35-9622-9ac91241a9a0.webp",
+    "generic": false
+  },
+  {
+    "slug": "connor-hellebuyck",
+    "name": "Connor Hellebuyck",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-connor-hellebuyck-0-b8553667-2bd0-4494-b904-4866fc3014ee.webp",
+    "generic": false
+  },
+  {
+    "slug": "thatcher-demko",
+    "name": "Thatcher Demko",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-thatcher-demko-0-93b71fe0-0f01-435a-a17e-f98dc0014e37.webp",
+    "generic": true
+  },
+  {
+    "slug": "jake-oettinger",
+    "name": "Jake Oettinger",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jake-oettinger-0-ed0f3148-3879-4d0d-81da-a736a9d62959.webp",
+    "generic": false
+  },
+  {
+    "slug": "jeremy-swayman",
+    "name": "Jeremy Swayman",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jeremy-swayman-0-4a27e027-cd79-4574-9ef4-7d58365a6000.webp",
+    "generic": false
+  },
+  {
+    "slug": "seth-jones",
+    "name": "Seth Jones",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-seth-jones-0-1b78756e-c901-4b63-8df3-e0ad8ee85520.webp",
+    "generic": true
+  },
+  {
+    "slug": "jacob-trouba",
+    "name": "Jacob Trouba",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jacob-trouba-0-9c1a6943-af82-429b-b39f-1b820661d6cb.webp",
+    "generic": false
+  },
+  {
+    "slug": "john-carlson",
+    "name": "John Carlson",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-john-carlson-0-af8324bf-9051-48ab-be10-cb2cfc0668b0.webp",
+    "generic": false
+  },
+  {
+    "slug": "kyle-connor",
+    "name": "Kyle Connor",
+    "team": "USA",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-kyle-connor-0-a657820e-bef7-4be4-8f33-65f14fe137c9.webp",
+    "generic": false
+  },
+  {
+    "slug": "wayne-gretzky",
+    "name": "Wayne Gretzky",
+    "team": "Edmonton Oilers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-wayne-gretzky-0-cd01f034-dfb4-4ce0-8686-13492ae0b289.webp",
+    "generic": false
+  },
+  {
+    "slug": "mario-lemieux",
+    "name": "Mario Lemieux",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-mario-lemieux-0-d8215d9a-3836-4f6b-85fe-6a21d4ffc6c7.webp",
+    "generic": false
+  },
+  {
+    "slug": "gordie-howe",
+    "name": "Gordie Howe",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-gordie-howe-0-98e2b5e0-9e6b-497e-9a05-2f99bdc4bd40.webp",
+    "generic": false
+  },
+  {
+    "slug": "bobby-orr",
+    "name": "Bobby Orr",
+    "team": "Boston Bruins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-bobby-orr-0-4df68faa-d893-4981-97fd-683e1a8eb4ab.webp",
+    "generic": false
+  },
+  {
+    "slug": "mark-messier",
+    "name": "Mark Messier",
+    "team": "Edmonton Oilers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-mark-messier-0-5c657751-a5bd-49a1-834c-2f3aeb41afed.webp",
+    "generic": false
+  },
+  {
+    "slug": "ray-bourque",
+    "name": "Ray Bourque",
+    "team": "Boston Bruins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-ray-bourque-0-6c8f8623-2769-428d-9f96-3a5348feb8f6.webp",
+    "generic": false
+  },
+  {
+    "slug": "patrick-roy",
+    "name": "Patrick Roy",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-patrick-roy-0-a058aeaf-e1be-481f-8461-d89ca1ae6cc8.webp",
+    "generic": true
+  },
+  {
+    "slug": "martin-brodeur",
+    "name": "Martin Brodeur",
+    "team": "New Jersey Devils",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-martin-brodeur-0-641300c0-e521-46ce-b303-53f0df87fdf1.webp",
+    "generic": false
+  },
+  {
+    "slug": "joe-sakic",
+    "name": "Joe Sakic",
+    "team": "Colorado Avalanche",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-joe-sakic-0-96926f2f-5207-4cb0-9041-3faef91a1b02.webp",
+    "generic": false
+  },
+  {
+    "slug": "steve-yzerman",
+    "name": "Steve Yzerman",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-steve-yzerman-0-3c28b1b4-2e18-48ff-baca-b8e05eb04ea1.webp",
+    "generic": false
+  },
+  {
+    "slug": "jean-beliveau",
+    "name": "Jean Beliveau",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jean-beliveau-0-70dda76d-8f5f-490d-abb9-67ef09327320.webp",
+    "generic": false
+  },
+  {
+    "slug": "maurice-richard",
+    "name": "Maurice Richard",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-maurice-richard-0-5e0df876-7d7c-4ea5-9fdf-b3289caeb735.webp",
+    "generic": false
+  },
+  {
+    "slug": "doug-harvey",
+    "name": "Doug Harvey",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-doug-harvey-0-a9282893-8cbc-49ee-9d2c-9a4245ae23b0.webp",
+    "generic": false
+  },
+  {
+    "slug": "howie-morenz",
+    "name": "Howie Morenz",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-howie-morenz-0-2e8b6138-8053-4cd8-8835-de226c318c0b.webp",
+    "generic": false
+  },
+  {
+    "slug": "ted-lindsay",
+    "name": "Ted Lindsay",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-ted-lindsay-0-2a0f7af1-f8e2-4773-86cf-db85d7041012.webp",
+    "generic": true
+  },
+  {
+    "slug": "red-kelly",
+    "name": "Red Kelly",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-red-kelly-0-0ee83b0e-ef5e-402a-b930-951d4d831e09.webp",
+    "generic": false
+  },
+  {
+    "slug": "alex-delvecchio",
+    "name": "Alex Delvecchio",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-alex-delvecchio-0-594efd0f-984e-49eb-9fe8-d55a2993699a.webp",
+    "generic": false
+  },
+  {
+    "slug": "norm-ullman",
+    "name": "Norm Ullman",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-norm-ullman-0-e8d9157e-2bfc-416d-9cbb-15ecac0409aa.webp",
+    "generic": false
+  },
+  {
+    "slug": "frank-mahovlich",
+    "name": "Frank Mahovlich",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-frank-mahovlich-0-7fd6afe5-eaad-4cf8-8a3d-7300a543a303.webp",
+    "generic": false
+  },
+  {
+    "slug": "guy-lafleur",
+    "name": "Guy Lafleur",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-guy-lafleur-0-8d7b7ef0-e6af-42d7-a2c8-e3965f26badd.webp",
+    "generic": false
+  },
+  {
+    "slug": "mike-bossy",
+    "name": "Mike Bossy",
+    "team": "New York Islanders",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-mike-bossy-0-d15ea431-a3c8-451a-94eb-b52eeb90fb66.webp",
+    "generic": false
+  },
+  {
+    "slug": "denis-potvin",
+    "name": "Denis Potvin",
+    "team": "New York Islanders",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-denis-potvin-0-ce3d6222-9613-4c21-8ce2-922f20bec56b.webp",
+    "generic": false
+  },
+  {
+    "slug": "bryan-trottier",
+    "name": "Bryan Trottier",
+    "team": "New York Islanders",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-bryan-trottier-0-7a0dbd01-72b3-4244-9caa-ce9cc615451b.webp",
+    "generic": false
+  },
+  {
+    "slug": "marcel-dionne",
+    "name": "Marcel Dionne",
+    "team": "Los Angeles Kings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-marcel-dionne-0-1384b353-8d4a-4a78-8741-9555ee326c6b.webp",
+    "generic": false
+  },
+  {
+    "slug": "phil-esposito",
+    "name": "Phil Esposito",
+    "team": "Boston Bruins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-phil-esposito-0-0a58de0d-51fe-4e99-b344-db68a5dcba96.webp",
+    "generic": false
+  },
+  {
+    "slug": "tony-esposito",
+    "name": "Tony Esposito",
+    "team": "Chicago Blackhawks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-tony-esposito-0-aadc13c6-6160-45fd-949e-f178eb8b905c.webp",
+    "generic": true
+  },
+  {
+    "slug": "bobby-clarke",
+    "name": "Bobby Clarke",
+    "team": "Philadelphia Flyers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-bobby-clarke-0-4f3e818b-876c-4389-8f68-d7ce6a12a1ea.webp",
+    "generic": false
+  },
+  {
+    "slug": "bernie-parent",
+    "name": "Bernie Parent",
+    "team": "Philadelphia Flyers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-bernie-parent-0-d220695d-62e5-4b14-8a10-46f477164ac6.webp",
+    "generic": false
+  },
+  {
+    "slug": "ken-dryden",
+    "name": "Ken Dryden",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-ken-dryden-0-383f0d93-786b-4844-b217-6889278fa90b.webp",
+    "generic": false
+  },
+  {
+    "slug": "larry-robinson",
+    "name": "Larry Robinson",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-larry-robinson-0-ff1f8966-d85a-498a-bcc7-2ab4fb8bcf5a.webp",
+    "generic": false
+  },
+  {
+    "slug": "serge-savard",
+    "name": "Serge Savard",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-serge-savard-0-80d170cc-b1f2-4fc6-9995-1323b1820c73.webp",
+    "generic": false
+  },
+  {
+    "slug": "paul-coffey",
+    "name": "Paul Coffey",
+    "team": "Edmonton Oilers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-paul-coffey-0-4497e60a-9747-4524-8f34-ddb9818925a0.webp",
+    "generic": false
+  },
+  {
+    "slug": "ron-francis",
+    "name": "Ron Francis",
+    "team": "Hartford Whalers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-ron-francis-0-ed1414e4-c73b-4710-921f-021bff9c8848.webp",
+    "generic": false
+  },
+  {
+    "slug": "adam-oates",
+    "name": "Adam Oates",
+    "team": "Boston Bruins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-adam-oates-0-736cf374-7f6c-4626-8755-dde6d1f176ab.webp",
+    "generic": false
+  },
+  {
+    "slug": "doug-gilmour",
+    "name": "Doug Gilmour",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-doug-gilmour-0-7f6f0b03-9654-4cfa-afeb-bdbecf2c540e.webp",
+    "generic": false
+  },
+  {
+    "slug": "dave-keon",
+    "name": "Dave Keon",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-dave-keon-0-7b2a9a60-1692-4626-bee6-9a6daf362739.webp",
+    "generic": false
+  },
+  {
+    "slug": "johnny-bower",
+    "name": "Johnny Bower",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-johnny-bower-0-b1eb857d-31d7-4174-b7dc-61881a715dae.webp",
+    "generic": false
+  },
+  {
+    "slug": "tim-horton",
+    "name": "Tim Horton",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-tim-horton-0-b8205c62-26f3-41e9-bfe6-c4cb75289bee.webp",
+    "generic": false
+  },
+  {
+    "slug": "darryl-sittler",
+    "name": "Darryl Sittler",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-darryl-sittler-0-f2ae9c72-64af-4bcd-bb79-cf5b916f61d3.webp",
+    "generic": false
+  },
+  {
+    "slug": "lanny-mcdonald",
+    "name": "Lanny McDonald",
+    "team": "Calgary Flames",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-lanny-mcdonald-0-238f14af-644f-4bb7-a73b-d520f7e568bd.webp",
+    "generic": false
+  },
+  {
+    "slug": "al-macinnis",
+    "name": "Al MacInnis",
+    "team": "Calgary Flames",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-al-macinnis-0-e88f85aa-004b-4068-b18a-1d0f8a392339.webp",
+    "generic": false
+  },
+  {
+    "slug": "joe-nieuwendyk",
+    "name": "Joe Nieuwendyk",
+    "team": "Calgary Flames",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-joe-nieuwendyk-0-12f11d9a-67d2-47a0-ac6d-65e94f3c5db3.webp",
+    "generic": false
+  },
+  {
+    "slug": "theoren-fleury",
+    "name": "Theoren Fleury",
+    "team": "Calgary Flames",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-theoren-fleury-0-db4fd88d-8141-4957-b085-25ac3303f25e.webp",
+    "generic": false
+  },
+  {
+    "slug": "glenn-anderson",
+    "name": "Glenn Anderson",
+    "team": "Edmonton Oilers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-glenn-anderson-0-fb2afa25-c042-4b83-a055-e6ced50163ef.webp",
+    "generic": true
+  },
+  {
+    "slug": "grant-fuhr",
+    "name": "Grant Fuhr",
+    "team": "Edmonton Oilers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-grant-fuhr-0-26e46781-c1e4-4655-a00b-bd9d52be35c9.webp",
+    "generic": false
+  },
+  {
+    "slug": "glenn-hall",
+    "name": "Glenn Hall",
+    "team": "Chicago Blackhawks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-glenn-hall-0-a083d49c-9c2b-4e66-a14e-65d8c65fb182.webp",
+    "generic": false
+  },
+  {
+    "slug": "mark-recchi",
+    "name": "Mark Recchi",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-mark-recchi-0-d6a7e912-47ce-4124-b96e-29edc10df3ed.webp",
+    "generic": false
+  },
+  {
+    "slug": "brendan-shanahan",
+    "name": "Brendan Shanahan",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-brendan-shanahan-0-2cf6a5c9-55e2-4bd9-a336-9771065e986b.webp",
+    "generic": false
+  },
+  {
+    "slug": "luc-robitaille",
+    "name": "Luc Robitaille",
+    "team": "Los Angeles Kings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-luc-robitaille-0-ae205541-9e96-47d9-bfc6-803e12917fa9.webp",
+    "generic": false
+  },
+  {
+    "slug": "dale-hawerchuk",
+    "name": "Dale Hawerchuk",
+    "team": "Winnipeg Jets",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-dale-hawerchuk-0-889f6e09-b55a-477d-84db-04bcb7602f9d.webp",
+    "generic": false
+  },
+  {
+    "slug": "gilbert-perreault",
+    "name": "Gilbert Perreault",
+    "team": "Buffalo Sabres",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-gilbert-perreault-0-79fb7a60-d71a-446b-9ed4-290bc79a9d39.webp",
+    "generic": false
+  },
+  {
+    "slug": "rick-martin",
+    "name": "Rick Martin",
+    "team": "Buffalo Sabres",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-rick-martin-0-8fcd1e26-0bac-4ed1-b735-8566c81f333d.webp",
+    "generic": false
+  },
+  {
+    "slug": "mike-gartner",
+    "name": "Mike Gartner",
+    "team": "Washington Capitals",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-mike-gartner-0-4543daff-d6c6-4de2-952e-b02d02ec290c.webp",
+    "generic": false
+  },
+  {
+    "slug": "michel-goulet",
+    "name": "Michel Goulet",
+    "team": "Quebec Nordiques",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-michel-goulet-0-8a6945f2-0893-4dce-8d4d-3d05adaeb7a6.webp",
+    "generic": false
+  },
+  {
+    "slug": "peter-stastny",
+    "name": "Peter Stastny",
+    "team": "Quebec Nordiques",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-peter-stastny-0-8c0c1ca3-ac74-4729-ac8d-3a89cc6fa69e.webp",
+    "generic": false
+  },
+  {
+    "slug": "bob-gainey",
+    "name": "Bob Gainey",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-bob-gainey-0-c8377584-6c65-477d-bf9a-0604d27abdf8.webp",
+    "generic": false
+  },
+  {
+    "slug": "yvan-cournoyer",
+    "name": "Yvan Cournoyer",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-yvan-cournoyer-0-c61927eb-1020-4337-b30a-2ae3d3c857a6.webp",
+    "generic": false
+  },
+  {
+    "slug": "henri-richard",
+    "name": "Henri Richard",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-henri-richard-0-3644773c-9f58-45da-b10c-c7b784a3d44f.webp",
+    "generic": false
+  },
+  {
+    "slug": "jacques-lemaire",
+    "name": "Jacques Lemaire",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jacques-lemaire-0-0616d359-a0a8-48af-998b-eb7d99bc6b24.webp",
+    "generic": false
+  },
+  {
+    "slug": "guy-lapointe",
+    "name": "Guy Lapointe",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-guy-lapointe-0-09950c31-b47b-4ab5-8c1f-dbd89adf45c0.webp",
+    "generic": true
+  },
+  {
+    "slug": "jacques-plante",
+    "name": "Jacques Plante",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jacques-plante-0-591cc57d-8b64-4dff-8ea6-2b57c677647e.webp",
+    "generic": true
+  },
+  {
+    "slug": "terry-sawchuk",
+    "name": "Terry Sawchuk",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-terry-sawchuk-0-2eb06e32-5be6-4bb9-8f65-ac636f658965.webp",
+    "generic": false
+  },
+  {
+    "slug": "johnny-bucyk",
+    "name": "Johnny Bucyk",
+    "team": "Boston Bruins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-johnny-bucyk-0-86f77a92-7d15-4c47-aa9f-15822e606a1b.webp",
+    "generic": false
+  },
+  {
+    "slug": "cam-neely",
+    "name": "Cam Neely",
+    "team": "Boston Bruins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-cam-neely-0-521cd039-80b2-4bab-9e4e-b49a3a7421c2.webp",
+    "generic": false
+  },
+  {
+    "slug": "jean-ratelle",
+    "name": "Jean Ratelle",
+    "team": "New York Rangers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jean-ratelle-0-2455701a-1722-497d-a98f-7d99fc73dc0a.webp",
+    "generic": false
+  },
+  {
+    "slug": "rod-gilbert",
+    "name": "Rod Gilbert",
+    "team": "New York Rangers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-rod-gilbert-0-0683e265-fdae-4ea7-b081-e0c678d6ab1f.webp",
+    "generic": false
+  },
+  {
+    "slug": "brad-park",
+    "name": "Brad Park",
+    "team": "New York Rangers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-brad-park-0-bcc689af-9dbc-441c-aa01-76cca9f8ba73.webp",
+    "generic": false
+  },
+  {
+    "slug": "denis-savard",
+    "name": "Denis Savard",
+    "team": "Chicago Blackhawks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-denis-savard-0-9f146bd4-7016-4060-8b2e-0e34374f457c.webp",
+    "generic": false
+  },
+  {
+    "slug": "stan-mikita",
+    "name": "Stan Mikita",
+    "team": "Chicago Blackhawks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-stan-mikita-0-ac4e9bb0-ab82-46fc-ad1d-c957486f67b2.webp",
+    "generic": false
+  },
+  {
+    "slug": "bobby-hull",
+    "name": "Bobby Hull",
+    "team": "Chicago Blackhawks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-bobby-hull-0-a98b00ec-c176-456f-aa35-858beef251e6.webp",
+    "generic": false
+  },
+  {
+    "slug": "vladislav-tretiak",
+    "name": "Vladislav Tretiak",
+    "team": "Soviet Union",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-vladislav-tretiak-0-a101e69e-54d1-4352-9805-86aabafa9765.webp",
+    "generic": false
+  },
+  {
+    "slug": "valeri-kharlamov",
+    "name": "Valeri Kharlamov",
+    "team": "Soviet Union",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-valeri-kharlamov-0-1a3dcf4a-a717-439f-a377-4a3d07c52c4d.webp",
+    "generic": false
+  },
+  {
+    "slug": "boris-mikhailov",
+    "name": "Boris Mikhailov",
+    "team": "Soviet Union",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-boris-mikhailov-0-babf6ce6-044f-446e-ab6d-b7c271aa48e2.webp",
+    "generic": false
+  },
+  {
+    "slug": "vladimir-petrov",
+    "name": "Vladimir Petrov",
+    "team": "Soviet Union",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-vladimir-petrov-0-511e78d6-0d55-43f9-a2e7-ed2f04fe413e.webp",
+    "generic": true
+  },
+  {
+    "slug": "alexander-maltsev",
+    "name": "Alexander Maltsev",
+    "team": "Soviet Union",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-alexander-maltsev-0-7dab27d3-bbaa-4a63-ab58-de3aa396c1b7.webp",
+    "generic": false
+  },
+  {
+    "slug": "vyacheslav-fetisov",
+    "name": "Vyacheslav Fetisov",
+    "team": "Soviet Union",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-vyacheslav-fetisov-0-1866637e-0d7d-40d3-a414-30fd49e227e5.webp",
+    "generic": false
+  },
+  {
+    "slug": "igor-larionov",
+    "name": "Igor Larionov",
+    "team": "Soviet Union",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-igor-larionov-0-13872294-aa17-478f-8b3d-81cd99107cf3.webp",
+    "generic": false
+  },
+  {
+    "slug": "sergei-makarov",
+    "name": "Sergei Makarov",
+    "team": "Soviet Union",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-sergei-makarov-0-7807f4ff-2671-437e-a697-a3e9ea9c23dc.webp",
+    "generic": true
+  },
+  {
+    "slug": "vladimir-krutov",
+    "name": "Vladimir Krutov",
+    "team": "Soviet Union",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-vladimir-krutov-0-fae5f4c3-7dc8-4f70-9c22-03235e8136a5.webp",
+    "generic": false
+  },
+  {
+    "slug": "alexei-kasatonov",
+    "name": "Alexei Kasatonov",
+    "team": "Soviet Union",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-alexei-kasatonov-0-c4b303cb-8e1b-48a4-8820-52f752304830.webp",
+    "generic": false
+  },
+  {
+    "slug": "sergei-fedorov",
+    "name": "Sergei Fedorov",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-sergei-fedorov-0-b2c4155a-2551-413a-ab8e-a613f9136351.webp",
+    "generic": false
+  },
+  {
+    "slug": "pavel-bure",
+    "name": "Pavel Bure",
+    "team": "Vancouver Canucks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-pavel-bure-0-334cbea4-e39f-4406-9984-94c08f0c8827.webp",
+    "generic": false
+  },
+  {
+    "slug": "alexander-mogilny",
+    "name": "Alexander Mogilny",
+    "team": "Buffalo Sabres",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-alexander-mogilny-0-ccaff4b2-622e-4e04-8078-75db7ec00091.webp",
+    "generic": false
+  },
+  {
+    "slug": "valeri-kamensky",
+    "name": "Valeri Kamensky",
+    "team": "Colorado Avalanche",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-valeri-kamensky-0-a976fbb5-7d82-48b6-aa23-e1d8556f78d7.webp",
+    "generic": false
+  },
+  {
+    "slug": "sergei-zubov",
+    "name": "Sergei Zubov",
+    "team": "Dallas Stars",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-sergei-zubov-0-9560d389-9d85-46d6-a4d8-32fd36dbdab8.webp",
+    "generic": false
+  },
+  {
+    "slug": "nicklas-lidstrom",
+    "name": "Nicklas Lidstrom",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-nicklas-lidstrom-0-c3b1111a-106f-401f-833a-633567700485.webp",
+    "generic": false
+  },
+  {
+    "slug": "peter-forsberg",
+    "name": "Peter Forsberg",
+    "team": "Colorado Avalanche",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-peter-forsberg-0-e38615ed-7d3b-4dd6-9326-992295389243.webp",
+    "generic": false
+  },
+  {
+    "slug": "mats-sundin",
+    "name": "Mats Sundin",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-mats-sundin-0-eeab26a8-b9ae-4af9-a33d-76900afc0320.webp",
+    "generic": false
+  },
+  {
+    "slug": "borje-salming",
+    "name": "Borje Salming",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-borje-salming-0-92a71d70-4a48-4ade-912c-f61eed671dfa.webp",
+    "generic": false
+  },
+  {
+    "slug": "daniel-alfredsson",
+    "name": "Daniel Alfredsson",
+    "team": "Ottawa Senators",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-daniel-alfredsson-0-2940490f-65c5-457d-b4f5-377234e1eafc.webp",
+    "generic": false
+  },
+  {
+    "slug": "henrik-lundqvist",
+    "name": "Henrik Lundqvist",
+    "team": "New York Rangers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-henrik-lundqvist-0-78530313-0284-458c-8c12-35a939062154.webp",
+    "generic": false
+  },
+  {
+    "slug": "mats-naslund",
+    "name": "Mats Naslund",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-mats-naslund-0-bef9b80e-19ee-413c-ac46-c68bbde5f618.webp",
+    "generic": false
+  },
+  {
+    "slug": "pelle-lindbergh",
+    "name": "Pelle Lindbergh",
+    "team": "Philadelphia Flyers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-pelle-lindbergh-0-5f74ce50-4802-4182-83a8-c0083b7d1c32.webp",
+    "generic": false
+  },
+  {
+    "slug": "hakan-loob",
+    "name": "Hakan Loob",
+    "team": "Calgary Flames",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-hakan-loob-0-4a26c82e-f733-416b-92e8-a60e95b568aa.webp",
+    "generic": false
+  },
+  {
+    "slug": "thomas-steen",
+    "name": "Thomas Steen",
+    "team": "Winnipeg Jets",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-thomas-steen-0-93ada634-d665-4fac-a66b-a95e07707645.webp",
+    "generic": false
+  },
+  {
+    "slug": "kent-nilsson",
+    "name": "Kent Nilsson",
+    "team": "Calgary Flames",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-kent-nilsson-0-40303694-d870-497e-bca1-fa1388adb08e.webp",
+    "generic": false
+  },
+  {
+    "slug": "ulf-samuelsson",
+    "name": "Ulf Samuelsson",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-ulf-samuelsson-0-5bf3c214-ac2b-4d00-b54b-76262505e499.webp",
+    "generic": false
+  },
+  {
+    "slug": "jari-kurri",
+    "name": "Jari Kurri",
+    "team": "Edmonton Oilers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jari-kurri-0-ee56705c-72fc-4cbf-a93f-d722aac525ca.webp",
+    "generic": false
+  },
+  {
+    "slug": "teemu-selanne",
+    "name": "Teemu Selanne",
+    "team": "Anaheim Ducks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-teemu-selanne-0-02158a10-6c06-4c76-9671-e47db5de2f16.webp",
+    "generic": false
+  },
+  {
+    "slug": "saku-koivu",
+    "name": "Saku Koivu",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-saku-koivu-0-c836086d-c747-4eed-b76f-f4f009153e00.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikko-koivu",
+    "name": "Mikko Koivu",
+    "team": "Minnesota Wild",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-mikko-koivu-0-80f77fc4-039d-4215-a0a7-1133fab2a4e2.webp",
+    "generic": false
+  },
+  {
+    "slug": "jere-lehtinen",
+    "name": "Jere Lehtinen",
+    "team": "Dallas Stars",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jere-lehtinen-0-abd13c46-7de8-4873-8161-c57c5a35a6bf.webp",
+    "generic": false
+  },
+  {
+    "slug": "kimmo-timonen",
+    "name": "Kimmo Timonen",
+    "team": "Philadelphia Flyers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-kimmo-timonen-0-185a7496-4f01-4be7-97bd-3c55055741a7.webp",
+    "generic": false
+  },
+  {
+    "slug": "teppo-numminen",
+    "name": "Teppo Numminen",
+    "team": "Winnipeg Jets",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-teppo-numminen-0-3f6563c8-f4bb-4736-a156-1677ca12aad9.webp",
+    "generic": false
+  },
+  {
+    "slug": "miikka-kiprusoff",
+    "name": "Miikka Kiprusoff",
+    "team": "Calgary Flames",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-miikka-kiprusoff-0-9bfca744-cca5-4b6c-9aeb-199d2fe71fc1.webp",
+    "generic": false
+  },
+  {
+    "slug": "dominik-hasek",
+    "name": "Dominik Hasek",
+    "team": "Buffalo Sabres",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-dominik-hasek-0-b7256e8f-d24d-41ae-b6dc-4e2729e805c9.webp",
+    "generic": false
+  },
+  {
+    "slug": "jaromir-jagr",
+    "name": "Jaromir Jagr",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jaromir-jagr-0-abdb48b1-e835-4efa-b1ae-bece25b465ef.webp",
+    "generic": false
+  },
+  {
+    "slug": "patrik-elias",
+    "name": "Patrik Elias",
+    "team": "New Jersey Devils",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-patrik-elias-0-ba09a9df-91c0-4eb4-a161-5daa188f974b.webp",
+    "generic": false
+  },
+  {
+    "slug": "milan-hejduk",
+    "name": "Milan Hejduk",
+    "team": "Colorado Avalanche",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-milan-hejduk-0-dc290b64-6ac4-4425-b08d-d2459ff99bb3.webp",
+    "generic": false
+  },
+  {
+    "slug": "petr-nedved",
+    "name": "Petr Nedved",
+    "team": "New York Rangers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-petr-nedved-0-67cc5c11-e04b-4d12-a335-b3158b46328c.webp",
+    "generic": false
+  },
+  {
+    "slug": "martin-straka",
+    "name": "Martin Straka",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-martin-straka-0-fcde9af5-ab5b-45b0-83c9-444f0c9bb239.webp",
+    "generic": false
+  },
+  {
+    "slug": "robert-lang",
+    "name": "Robert Lang",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-robert-lang-0-0616c29e-6310-4f15-bb6b-f3cd01e15371.webp",
+    "generic": false
+  },
+  {
+    "slug": "tomas-kaberle",
+    "name": "Tomas Kaberle",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-tomas-kaberle-0-fc940e8c-3d1e-4a56-934d-ae57abd8dcd8.webp",
+    "generic": false
+  },
+  {
+    "slug": "petr-svoboda",
+    "name": "Petr Svoboda",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-petr-svoboda-0-9c320df3-6d70-4b9d-9aed-c645fce9c121.webp",
+    "generic": true
+  },
+  {
+    "slug": "bobby-holik",
+    "name": "Bobby Holik",
+    "team": "New Jersey Devils",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-bobby-holik-0-b4a2d536-23d1-4741-8c72-c927584888ff.webp",
+    "generic": false
+  },
+  {
+    "slug": "peter-bondra",
+    "name": "Peter Bondra",
+    "team": "Washington Capitals",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-peter-bondra-0-517cb6f6-1420-4a6f-be29-1ac2fde94220.webp",
+    "generic": false
+  },
+  {
+    "slug": "pavol-demitra",
+    "name": "Pavol Demitra",
+    "team": "St. Louis Blues",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-pavol-demitra-0-12bac630-5a3f-4aa3-95d7-999127d0126d.webp",
+    "generic": false
+  },
+  {
+    "slug": "miroslav-satan",
+    "name": "Miroslav Satan",
+    "team": "Buffalo Sabres",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-miroslav-satan-0-764f4e49-b06d-4925-bf15-c012d476e56c.webp",
+    "generic": false
+  },
+  {
+    "slug": "zigmund-palffy",
+    "name": "Zigmund Palffy",
+    "team": "New York Islanders",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-zigmund-palffy-0-4cbd15d5-ddde-4903-b6ca-85825490a445.webp",
+    "generic": false
+  },
+  {
+    "slug": "lubomir-visnovsky",
+    "name": "Lubomir Visnovsky",
+    "team": "Los Angeles Kings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-lubomir-visnovsky-0-b3040354-66d7-42c4-833b-4df900edc0bb.webp",
+    "generic": false
+  },
+  {
+    "slug": "sidney-crosby",
+    "name": "Sidney Crosby",
+    "team": "Pittsburgh Penguins",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-sidney-crosby-0-9a8cdeee-d356-4f82-b5e9-23409ee85ec9.webp",
+    "generic": false
+  },
+  {
+    "slug": "jonathan-toews",
+    "name": "Jonathan Toews",
+    "team": "Chicago Blackhawks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jonathan-toews-0-11ebd881-f33e-4555-ac2d-fd60360c382d.webp",
+    "generic": false
+  },
+  {
+    "slug": "duncan-keith",
+    "name": "Duncan Keith",
+    "team": "Chicago Blackhawks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-duncan-keith-0-69e18d49-3cd9-4e35-9d62-590ec04ab1cb.webp",
+    "generic": false
+  },
+  {
+    "slug": "drew-doughty",
+    "name": "Drew Doughty",
+    "team": "Los Angeles Kings",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-drew-doughty-0-0ef17707-1bd1-4120-ad2f-4ff229d6bdbe.webp",
+    "generic": false
+  },
+  {
+    "slug": "p-k-subban",
+    "name": "P.K. Subban",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-p-k-subban-0-e09d2279-66fc-4655-8922-779f061a28b7.webp",
+    "generic": false
+  },
+  {
+    "slug": "carey-price",
+    "name": "Carey Price",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-carey-price-0-f03c8739-86de-4f9d-bedb-6bd0ee09d810.webp",
+    "generic": false
+  },
+  {
+    "slug": "patrice-bergeron",
+    "name": "Patrice Bergeron",
+    "team": "Boston Bruins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-patrice-bergeron-0-4202d5ef-c446-46b1-b92a-ec3992828f27.webp",
+    "generic": false
+  },
+  {
+    "slug": "ryan-getzlaf",
+    "name": "Ryan Getzlaf",
+    "team": "Anaheim Ducks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-ryan-getzlaf-0-584eda68-302f-40dd-97c3-651876e32f88.webp",
+    "generic": false
+  },
+  {
+    "slug": "corey-perry",
+    "name": "Corey Perry",
+    "team": "Anaheim Ducks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-corey-perry-0-b567d066-223b-40be-8596-2dd33b2630d4.webp",
+    "generic": false
+  },
+  {
+    "slug": "brent-burns",
+    "name": "Brent Burns",
+    "team": "San Jose Sharks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-brent-burns-0-b86f8bb6-0308-465d-ae72-77898dc50343.webp",
+    "generic": false
+  },
+  {
+    "slug": "kris-letang",
+    "name": "Kris Letang",
+    "team": "Pittsburgh Penguins",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-kris-letang-0-4cfe437b-f521-48c5-a7ca-c332fa472f73.webp",
+    "generic": false
+  },
+  {
+    "slug": "alex-pietrangelo",
+    "name": "Alex Pietrangelo",
+    "team": "St. Louis Blues",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-alex-pietrangelo-0-123690c0-3741-497e-adb3-bd25cdafae31.webp",
+    "generic": false
+  },
+  {
+    "slug": "shea-weber",
+    "name": "Shea Weber",
+    "team": "Nashville Predators",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-shea-weber-0-8e94374a-b00c-4ec9-a13e-7131bea0780f.webp",
+    "generic": false
+  },
+  {
+    "slug": "steven-stamkos",
+    "name": "Steven Stamkos",
+    "team": "Tampa Bay Lightning",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-steven-stamkos-0-eb787204-7f78-41d5-b8c6-0dcf8b514315.webp",
+    "generic": false
+  },
+  {
+    "slug": "john-tavares",
+    "name": "John Tavares",
+    "team": "Toronto Maple Leafs",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-john-tavares-0-89ee21d3-3fd9-47eb-bd9d-57e6d48682d8.webp",
+    "generic": false
+  },
+  {
+    "slug": "claude-giroux",
+    "name": "Claude Giroux",
+    "team": "Philadelphia Flyers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-claude-giroux-0-bca8bf62-0ccf-48f4-8dff-adff6bbcb2c2.webp",
+    "generic": false
+  },
+  {
+    "slug": "mark-scheifele",
+    "name": "Mark Scheifele",
+    "team": "Winnipeg Jets",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-mark-scheifele-0-e507971c-9c6e-483e-9c39-a3df930f59eb.webp",
+    "generic": false
+  },
+  {
+    "slug": "ryan-o-reilly",
+    "name": "Ryan O'Reilly",
+    "team": "St. Louis Blues",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-ryan-o-reilly-0-83cb66d5-91ea-428e-b44f-53362c333bc1.webp",
+    "generic": false
+  },
+  {
+    "slug": "sean-couturier",
+    "name": "Sean Couturier",
+    "team": "Philadelphia Flyers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-sean-couturier-0-01f39640-1cac-4638-8fbe-ab099ccd2726.webp",
+    "generic": false
+  },
+  {
+    "slug": "mark-stone",
+    "name": "Mark Stone",
+    "team": "Vegas Golden Knights",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-mark-stone-0-2cc6bd18-d908-4667-ad04-0edea88522a7.webp",
+    "generic": false
+  },
+  {
+    "slug": "brad-marchand",
+    "name": "Brad Marchand",
+    "team": "Boston Bruins",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-brad-marchand-0-16c0f8fb-7542-4485-b25e-398c2b012022.webp",
+    "generic": false
+  },
+  {
+    "slug": "tyler-seguin",
+    "name": "Tyler Seguin",
+    "team": "Dallas Stars",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-tyler-seguin-0-df3c7e7c-e813-40d4-af42-fb447e57d8f9.webp",
+    "generic": false
+  },
+  {
+    "slug": "jamie-benn",
+    "name": "Jamie Benn",
+    "team": "Dallas Stars",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jamie-benn-0-b738a0d6-5337-4508-bba2-520df756427a.webp",
+    "generic": false
+  },
+  {
+    "slug": "eric-staal",
+    "name": "Eric Staal",
+    "team": "Carolina Hurricanes",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-eric-staal-0-c04026c0-db85-46f0-b68b-80128f76697b.webp",
+    "generic": false
+  },
+  {
+    "slug": "jordan-staal",
+    "name": "Jordan Staal",
+    "team": "Carolina Hurricanes",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jordan-staal-0-35cdeebb-8641-4d87-8739-216c8fd84c79.webp",
+    "generic": false
+  },
+  {
+    "slug": "marc-staal",
+    "name": "Marc Staal",
+    "team": "New York Rangers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-marc-staal-0-b75eb472-b90b-4d96-ae87-339aec600a5b.webp",
+    "generic": false
+  },
+  {
+    "slug": "dion-phaneuf",
+    "name": "Dion Phaneuf",
+    "team": "Toronto Maple Leafs",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-dion-phaneuf-0-3e08899e-41af-46a3-abdc-e526af6698a8.webp",
+    "generic": false
+  },
+  {
+    "slug": "jay-bouwmeester",
+    "name": "Jay Bouwmeester",
+    "team": "St. Louis Blues",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jay-bouwmeester-0-5e802210-dcbe-4180-8b5f-f1170bb90282.webp",
+    "generic": false
+  },
+  {
+    "slug": "dan-hamhuis",
+    "name": "Dan Hamhuis",
+    "team": "Vancouver Canucks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-dan-hamhuis-0-7472b478-f5db-4b94-a828-893e880feb36.webp",
+    "generic": false
+  },
+  {
+    "slug": "jason-spezza",
+    "name": "Jason Spezza",
+    "team": "Ottawa Senators",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jason-spezza-0-f2944438-9d93-4db6-afd0-f7092ed99065.webp",
+    "generic": false
+  },
+  {
+    "slug": "daniel-briere",
+    "name": "Daniel Briere",
+    "team": "Philadelphia Flyers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-daniel-briere-0-2f5e1986-4de0-48ef-a61f-ceae4ad173df.webp",
+    "generic": false
+  },
+  {
+    "slug": "vincent-lecavalier",
+    "name": "Vincent Lecavalier",
+    "team": "Tampa Bay Lightning",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-vincent-lecavalier-0-fc4155c8-f847-4955-bf4c-7c3a4c1158fa.webp",
+    "generic": false
+  },
+  {
+    "slug": "martin-st-louis",
+    "name": "Martin St. Louis",
+    "team": "Tampa Bay Lightning",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-martin-st-louis-0-fc176a40-32ba-43de-aa3e-338e92d145fe.webp",
+    "generic": false
+  },
+  {
+    "slug": "brad-richards",
+    "name": "Brad Richards",
+    "team": "Tampa Bay Lightning",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-brad-richards-0-e8fa8379-7769-40be-a0df-9aca6598ef85.webp",
+    "generic": false
+  },
+  {
+    "slug": "simon-gagne",
+    "name": "Simon Gagne",
+    "team": "Philadelphia Flyers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-simon-gagne-0-55eab173-b725-447d-9744-5ae3da84b714.webp",
+    "generic": true
+  },
+  {
+    "slug": "rick-nash",
+    "name": "Rick Nash",
+    "team": "Columbus Blue Jackets",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-rick-nash-0-71caf27e-1adf-4d5c-8272-3c7e12ab88d9.webp",
+    "generic": false
+  },
+  {
+    "slug": "jarome-iginla",
+    "name": "Jarome Iginla",
+    "team": "Calgary Flames",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jarome-iginla-0-07f43a2a-4b44-4cac-b273-53b3059c5dc7.webp",
+    "generic": false
+  },
+  {
+    "slug": "shane-doan",
+    "name": "Shane Doan",
+    "team": "Arizona Coyotes",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-shane-doan-0-4c94b8e7-d02f-46b5-ac15-91b42e3691ef.webp",
+    "generic": false
+  },
+  {
+    "slug": "roberto-luongo",
+    "name": "Roberto Luongo",
+    "team": "Vancouver Canucks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-roberto-luongo-0-8528f93b-5324-4f27-b535-9fb32578534a.webp",
+    "generic": false
+  },
+  {
+    "slug": "marc-andre-fleury",
+    "name": "Marc-Andre Fleury",
+    "team": "Pittsburgh Penguins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-marc-andre-fleury-0-e88f035e-7123-4d01-a389-145a05645c48.webp",
+    "generic": false
+  },
+  {
+    "slug": "braden-holtby",
+    "name": "Braden Holtby",
+    "team": "Washington Capitals",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-braden-holtby-0-07938a21-907e-436e-9a1b-e689a68e7cd1.webp",
+    "generic": true
+  },
+  {
+    "slug": "cam-ward",
+    "name": "Cam Ward",
+    "team": "Carolina Hurricanes",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-cam-ward-0-d1a887ad-3f86-43f0-9ba2-43ac9b0456b0.webp",
+    "generic": true
+  },
+  {
+    "slug": "ryan-smyth",
+    "name": "Ryan Smyth",
+    "team": "Edmonton Oilers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-ryan-smyth-0-6c94d5d8-cb4e-4e9f-a45f-50afd17d46b8.webp",
+    "generic": true
+  },
+  {
+    "slug": "brendan-morrison",
+    "name": "Brendan Morrison",
+    "team": "Vancouver Canucks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-brendan-morrison-0-7360ea4b-6c01-4767-b96c-444fc9de0cf2.webp",
+    "generic": false
+  },
+  {
+    "slug": "kris-versteeg",
+    "name": "Kris Versteeg",
+    "team": "Chicago Blackhawks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-kris-versteeg-0-fa9b11d6-ef7a-4d3c-91fe-96877b0fa01c.webp",
+    "generic": false
+  },
+  {
+    "slug": "alex-ovechkin",
+    "name": "Alex Ovechkin",
+    "team": "Washington Capitals",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-alex-ovechkin-0-bdf52593-6cbf-4d8f-8e44-1e09ad1a6099.webp",
+    "generic": false
+  },
+  {
+    "slug": "evgeni-malkin",
+    "name": "Evgeni Malkin",
+    "team": "Pittsburgh Penguins",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-evgeni-malkin-0-e4500485-a0a3-4ab5-a7b9-e020f6c5adcf.webp",
+    "generic": false
+  },
+  {
+    "slug": "pavel-datsyuk",
+    "name": "Pavel Datsyuk",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-pavel-datsyuk-0-963979da-db42-4b62-a088-c3d95db8cdbe.webp",
+    "generic": false
+  },
+  {
+    "slug": "ilya-kovalchuk",
+    "name": "Ilya Kovalchuk",
+    "team": "Atlanta Thrashers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-ilya-kovalchuk-0-6ce9cbfb-e043-45e8-8ebd-c8a1054ca5ba.webp",
+    "generic": false
+  },
+  {
+    "slug": "nikita-kucherov",
+    "name": "Nikita Kucherov",
+    "team": "Tampa Bay Lightning",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-nikita-kucherov-0-168e6968-06b5-4ed1-badf-5ef744dfb4f8.webp",
+    "generic": false
+  },
+  {
+    "slug": "artemi-panarin",
+    "name": "Artemi Panarin",
+    "team": "New York Rangers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-artemi-panarin-0-0e90ccb4-e15c-41ac-be34-2c47c2debd28.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrei-vasilevskiy",
+    "name": "Andrei Vasilevskiy",
+    "team": "Tampa Bay Lightning",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-andrei-vasilevskiy-0-119bd72d-1203-4ac0-b5e2-798f17dda92c.webp",
+    "generic": false
+  },
+  {
+    "slug": "igor-shesterkin",
+    "name": "Igor Shesterkin",
+    "team": "New York Rangers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-igor-shesterkin-0-77bf7562-c5e2-4d24-bb89-a2f9f8605163.webp",
+    "generic": false
+  },
+  {
+    "slug": "kirill-kaprizov",
+    "name": "Kirill Kaprizov",
+    "team": "Minnesota Wild",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-kirill-kaprizov-0-3ad16938-00d8-4073-800c-160158144645.webp",
+    "generic": false
+  },
+  {
+    "slug": "vladimir-tarasenko",
+    "name": "Vladimir Tarasenko",
+    "team": "St. Louis Blues",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-vladimir-tarasenko-0-a4ed4585-3100-490a-8bcc-0eca8377ef5d.webp",
+    "generic": false
+  },
+  {
+    "slug": "evgeny-kuznetsov",
+    "name": "Evgeny Kuznetsov",
+    "team": "Washington Capitals",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-evgeny-kuznetsov-0-069391fc-387e-4adc-a951-a576cd592581.webp",
+    "generic": false
+  },
+  {
+    "slug": "sergei-bobrovsky",
+    "name": "Sergei Bobrovsky",
+    "team": "Florida Panthers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-sergei-bobrovsky-0-f51bf118-6dd8-4894-abbb-033db3638c15.webp",
+    "generic": false
+  },
+  {
+    "slug": "alexander-semin",
+    "name": "Alexander Semin",
+    "team": "Washington Capitals",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-alexander-semin-0-8df682ee-3b30-4758-8bf4-ec3ef95b3ee6.webp",
+    "generic": false
+  },
+  {
+    "slug": "nikolai-khabibulin",
+    "name": "Nikolai Khabibulin",
+    "team": "Tampa Bay Lightning",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-nikolai-khabibulin-0-313b88f3-895a-46f0-87cf-fd3f02480907.webp",
+    "generic": false
+  },
+  {
+    "slug": "pavel-buchnevich",
+    "name": "Pavel Buchnevich",
+    "team": "St. Louis Blues",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-pavel-buchnevich-0-c32ce1c3-aa37-4415-b056-72692daef286.webp",
+    "generic": false
+  },
+  {
+    "slug": "erik-karlsson",
+    "name": "Erik Karlsson",
+    "team": "Ottawa Senators",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-erik-karlsson-0-c14703d7-e480-4cdc-93a3-285f8ca2529c.webp",
+    "generic": true
+  },
+  {
+    "slug": "victor-hedman",
+    "name": "Victor Hedman",
+    "team": "Tampa Bay Lightning",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-victor-hedman-0-b64e6287-1d22-4d19-875f-4da5c1bcd708.webp",
+    "generic": false
+  },
+  {
+    "slug": "nicklas-backstrom",
+    "name": "Nicklas Backstrom",
+    "team": "Washington Capitals",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-nicklas-backstrom-0-87b108f7-edcd-400e-9b14-cb2f181594f1.webp",
+    "generic": true
+  },
+  {
+    "slug": "henrik-zetterberg",
+    "name": "Henrik Zetterberg",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-henrik-zetterberg-0-9f98c6ba-7c93-4167-8782-be7ea38f6195.webp",
+    "generic": false
+  },
+  {
+    "slug": "daniel-sedin",
+    "name": "Daniel Sedin",
+    "team": "Vancouver Canucks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-daniel-sedin-0-f714edfd-92c3-4659-afe9-266244483faf.webp",
+    "generic": false
+  },
+  {
+    "slug": "henrik-sedin",
+    "name": "Henrik Sedin",
+    "team": "Vancouver Canucks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-henrik-sedin-0-f6744d45-b0dc-4789-a77c-5ca1c29fdc5d.webp",
+    "generic": false
+  },
+  {
+    "slug": "gabriel-landeskog",
+    "name": "Gabriel Landeskog",
+    "team": "Colorado Avalanche",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-gabriel-landeskog-0-aea69f5c-74dd-475a-a3f9-346db0dd29e9.webp",
+    "generic": false
+  },
+  {
+    "slug": "william-nylander",
+    "name": "William Nylander",
+    "team": "Toronto Maple Leafs",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-william-nylander-0-8d961c5e-0335-4cad-b40b-1202ab3c09ed.webp",
+    "generic": false
+  },
+  {
+    "slug": "oliver-ekman-larsson",
+    "name": "Oliver Ekman-Larsson",
+    "team": "Arizona Coyotes",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-oliver-ekman-larsson-0-1a51b657-57d1-4a40-9732-603042bb1614.webp",
+    "generic": false
+  },
+  {
+    "slug": "john-klingberg",
+    "name": "John Klingberg",
+    "team": "Dallas Stars",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-john-klingberg-0-96fb2d6c-77e9-4c24-ba38-b7fab2d550e7.webp",
+    "generic": false
+  },
+  {
+    "slug": "niklas-kronwall",
+    "name": "Niklas Kronwall",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-niklas-kronwall-0-05de651d-5768-46b0-a30e-175f152d44c7.webp",
+    "generic": false
+  },
+  {
+    "slug": "alexander-edler",
+    "name": "Alexander Edler",
+    "team": "Vancouver Canucks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-alexander-edler-0-e131ca77-0d7c-47de-a74a-05ef36117b22.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikko-rantanen",
+    "name": "Mikko Rantanen",
+    "team": "Colorado Avalanche",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-mikko-rantanen-0-3c1d991d-80ff-4db6-b28f-6e995139672b.webp",
+    "generic": false
+  },
+  {
+    "slug": "aleksander-barkov",
+    "name": "Aleksander Barkov",
+    "team": "Florida Panthers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-aleksander-barkov-0-a2dd374e-e9d2-4bfe-b267-0f153c723d4a.webp",
+    "generic": false
+  },
+  {
+    "slug": "sebastian-aho",
+    "name": "Sebastian Aho",
+    "team": "Carolina Hurricanes",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-sebastian-aho-0-09edbbf6-d0f4-4b22-af04-841b31e5d2a5.webp",
+    "generic": false
+  },
+  {
+    "slug": "miro-heiskanen",
+    "name": "Miro Heiskanen",
+    "team": "Dallas Stars",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-miro-heiskanen-0-2f4bad39-cb6f-42d0-97fe-7cf328983b4f.webp",
+    "generic": false
+  },
+  {
+    "slug": "juuse-saros",
+    "name": "Juuse Saros",
+    "team": "Nashville Predators",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-juuse-saros-0-5a362396-e92e-4259-bc13-3ba350ca16c7.webp",
+    "generic": false
+  },
+  {
+    "slug": "pekka-rinne",
+    "name": "Pekka Rinne",
+    "team": "Nashville Predators",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-pekka-rinne-0-e5137d22-009f-45b9-9d76-67ea72b66925.webp",
+    "generic": false
+  },
+  {
+    "slug": "tuukka-rask",
+    "name": "Tuukka Rask",
+    "team": "Boston Bruins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-tuukka-rask-0-cf833b49-dc81-439a-8c40-098ffd321bf6.webp",
+    "generic": false
+  },
+  {
+    "slug": "valtteri-filppula",
+    "name": "Valtteri Filppula",
+    "team": "Detroit Red Wings",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-valtteri-filppula-0-0560a881-64ac-44db-aef3-630937316590.webp",
+    "generic": false
+  },
+  {
+    "slug": "david-pastrnak",
+    "name": "David Pastrnak",
+    "team": "Boston Bruins",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-david-pastrnak-0-49d7ab0d-bf9b-4f9f-af13-018240930ae3.webp",
+    "generic": false
+  },
+  {
+    "slug": "tomas-hertl",
+    "name": "Tomas Hertl",
+    "team": "San Jose Sharks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-tomas-hertl-0-6be58bd4-7243-4322-b503-2c5fd9710a8d.webp",
+    "generic": false
+  },
+  {
+    "slug": "jakub-voracek",
+    "name": "Jakub Voracek",
+    "team": "Philadelphia Flyers",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-jakub-voracek-0-49a06486-96ef-4b58-bdc1-851965b13fe7.webp",
+    "generic": false
+  },
+  {
+    "slug": "david-krejci",
+    "name": "David Krejci",
+    "team": "Boston Bruins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-david-krejci-0-1e54b73c-0ef0-41e9-8128-579ecf040c89.webp",
+    "generic": false
+  },
+  {
+    "slug": "tomas-plekanec",
+    "name": "Tomas Plekanec",
+    "team": "Montreal Canadiens",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-tomas-plekanec-0-7a2a1fdf-6e18-4c54-8990-14ee7b6cb073.webp",
+    "generic": false
+  },
+  {
+    "slug": "martin-hanzal",
+    "name": "Martin Hanzal",
+    "team": "Arizona Coyotes",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-martin-hanzal-0-a5877db6-2ca4-4804-a188-809b8c5c9585.webp",
+    "generic": false
+  },
+  {
+    "slug": "ondrej-palat",
+    "name": "Ondrej Palat",
+    "team": "Tampa Bay Lightning",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-ondrej-palat-0-defde062-e097-41f7-82c3-111f2ca9e68a.webp",
+    "generic": false
+  },
+  {
+    "slug": "filip-hronek",
+    "name": "Filip Hronek",
+    "team": "Vancouver Canucks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-filip-hronek-0-4a0e2b7b-4d43-4202-9c4f-26728c56b82b.webp",
+    "generic": false
+  },
+  {
+    "slug": "zdeno-chara",
+    "name": "Zdeno Chara",
+    "team": "Boston Bruins",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-zdeno-chara-0-7aa9a906-537e-4d8f-ad7a-1a2de46f2c00.webp",
+    "generic": false
+  },
+  {
+    "slug": "marian-hossa",
+    "name": "Marian Hossa",
+    "team": "Chicago Blackhawks",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-marian-hossa-0-3bbe26bc-56db-49f4-bf59-10bf908adcd2.webp",
+    "generic": false
+  },
+  {
+    "slug": "marian-gaborik",
+    "name": "Marian Gaborik",
+    "team": "Minnesota Wild",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-marian-gaborik-0-9d9ab00a-f26e-4fab-9a48-f88b3a23b656.webp",
+    "generic": false
+  },
+  {
+    "slug": "tomas-tatar",
+    "name": "Tomas Tatar",
+    "team": "New Jersey Devils",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-tomas-tatar-0-860afed2-79dd-436a-a69b-0b8dba8df7e4.webp",
+    "generic": false
+  },
+  {
+    "slug": "juraj-slafkovsky",
+    "name": "Juraj Slafkovsky",
+    "team": "Montreal Canadiens",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-juraj-slafkovsky-0-2cfe1adb-0519-4e8d-ac17-8bcc7c98b0be.webp",
+    "generic": false
+  },
+  {
+    "slug": "roman-josi",
+    "name": "Roman Josi",
+    "team": "Nashville Predators",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-roman-josi-0-1b1cbdd3-000b-4df1-9171-36ef2ef93d45.webp",
+    "generic": false
+  },
+  {
+    "slug": "nico-hischier",
+    "name": "Nico Hischier",
+    "team": "New Jersey Devils",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-nico-hischier-0-c62b4587-fa01-4451-8719-9a063f5a5728.webp",
+    "generic": false
+  },
+  {
+    "slug": "kevin-fiala",
+    "name": "Kevin Fiala",
+    "team": "Los Angeles Kings",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-kevin-fiala-0-0744a7dc-4f32-4f39-b05f-174c47e83385.webp",
+    "generic": false
+  },
+  {
+    "slug": "leon-draisaitl",
+    "name": "Leon Draisaitl",
+    "team": "Edmonton Oilers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-leon-draisaitl-0-ef137e4a-44a3-4b93-aaed-2c4c44fd120d.webp",
+    "generic": false
+  },
+  {
+    "slug": "philipp-grubauer",
+    "name": "Philipp Grubauer",
+    "team": "Colorado Avalanche",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-philipp-grubauer-0-24878cae-2905-4f77-8c59-c49ce0869b41.webp",
+    "generic": false
+  },
+  {
+    "slug": "anze-kopitar",
+    "name": "Anze Kopitar",
+    "team": "Los Angeles Kings",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-anze-kopitar-0-df5c0779-f29f-4033-a5d3-4965e9142c0c.webp",
+    "generic": false
+  },
+  {
+    "slug": "frans-nielsen",
+    "name": "Frans Nielsen",
+    "team": "New York Islanders",
+    "era": "Legend",
+    "image": "/ice-hockey-pokemon/media-generation-frans-nielsen-0-93fdff05-6de4-4fb1-943f-94b03298bed8.webp",
+    "generic": false
+  },
+  {
+    "slug": "connor-mcdavid",
+    "name": "Connor McDavid",
+    "team": "Edmonton Oilers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-connor-mcdavid-0-20a64a82-36cd-4503-9f25-2ce173587fe8.webp",
+    "generic": false
+  },
+  {
+    "slug": "nathan-mackinnon",
+    "name": "Nathan MacKinnon",
+    "team": "Colorado Avalanche",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-nathan-mackinnon-0-acbe5fc2-deb9-4e8b-a915-0c0622678135.webp",
+    "generic": false
+  },
+  {
+    "slug": "cale-makar",
+    "name": "Cale Makar",
+    "team": "Colorado Avalanche",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-cale-makar-0-eba18a35-46df-4427-b6fb-13563b3fcc27.webp",
+    "generic": false
+  },
+  {
+    "slug": "mitch-marner",
+    "name": "Mitch Marner",
+    "team": "Toronto Maple Leafs",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-mitch-marner-0-29ba0e2f-871e-417c-9583-be9705ea7f2d.webp",
+    "generic": false
+  },
+  {
+    "slug": "sam-reinhart",
+    "name": "Sam Reinhart",
+    "team": "Florida Panthers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-sam-reinhart-0-f6980381-5abe-4730-862c-2f3c963ca826.webp",
+    "generic": false
+  },
+  {
+    "slug": "brayden-point",
+    "name": "Brayden Point",
+    "team": "Tampa Bay Lightning",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-brayden-point-0-2936cf5f-0379-4fed-ad8a-4cb348f566c5.webp",
+    "generic": false
+  },
+  {
+    "slug": "brandon-hagel",
+    "name": "Brandon Hagel",
+    "team": "Tampa Bay Lightning",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-brandon-hagel-0-79c13979-d774-4800-a6a7-03bf15d58cc7.webp",
+    "generic": false
+  },
+  {
+    "slug": "nick-suzuki",
+    "name": "Nick Suzuki",
+    "team": "Montreal Canadiens",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-nick-suzuki-0-7c376821-57d7-4dd0-b444-5b69aa69ae30.webp",
+    "generic": false
+  },
+  {
+    "slug": "connor-bedard",
+    "name": "Connor Bedard",
+    "team": "Chicago Blackhawks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-connor-bedard-0-f8789096-7436-4ed0-a7d9-7015274ab003.webp",
+    "generic": false
+  },
+  {
+    "slug": "macklin-celebrini",
+    "name": "Macklin Celebrini",
+    "team": "San Jose Sharks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-macklin-celebrini-0-fef54a19-c8e0-4304-9331-8752f8046655.webp",
+    "generic": false
+  },
+  {
+    "slug": "adam-fantilli",
+    "name": "Adam Fantilli",
+    "team": "Columbus Blue Jackets",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-adam-fantilli-0-ced31f47-e98f-4e95-b1ba-3400e0877f59.webp",
+    "generic": false
+  },
+  {
+    "slug": "wyatt-johnston",
+    "name": "Wyatt Johnston",
+    "team": "Dallas Stars",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-wyatt-johnston-0-dfeb2fb4-bc7e-4b41-99e8-c048003f95e8.webp",
+    "generic": false
+  },
+  {
+    "slug": "quinton-byfield",
+    "name": "Quinton Byfield",
+    "team": "Los Angeles Kings",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-quinton-byfield-0-78b57e0a-cc5f-43d8-bebf-a464d2d29e59.webp",
+    "generic": false
+  },
+  {
+    "slug": "alexis-lafreniere",
+    "name": "Alexis Lafreniere",
+    "team": "New York Rangers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-alexis-lafreniere-0-fe4b1ccd-bc07-4ce4-8ae0-2203b19ffb88.webp",
+    "generic": false
+  },
+  {
+    "slug": "devon-toews",
+    "name": "Devon Toews",
+    "team": "Colorado Avalanche",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-devon-toews-0-344765ea-091b-457e-904b-33703e34615b.webp",
+    "generic": false
+  },
+  {
+    "slug": "josh-morrissey",
+    "name": "Josh Morrissey",
+    "team": "Winnipeg Jets",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-josh-morrissey-0-e6e35c12-ebe9-4a45-9e25-21d72bbd7e54.webp",
+    "generic": false
+  },
+  {
+    "slug": "thomas-harley",
+    "name": "Thomas Harley",
+    "team": "Dallas Stars",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-thomas-harley-0-5af4a7b0-bdba-434e-b8d7-20bd51139843.webp",
+    "generic": true
+  },
+  {
+    "slug": "owen-power",
+    "name": "Owen Power",
+    "team": "Buffalo Sabres",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-owen-power-0-088eef1b-5922-4091-be2c-0fc9d10e8da0.webp",
+    "generic": false
+  },
+  {
+    "slug": "bowen-byram",
+    "name": "Bowen Byram",
+    "team": "Buffalo Sabres",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-bowen-byram-0-5e1cde1b-ba68-4c87-9420-0dcae35ada4f.webp",
+    "generic": false
+  },
+  {
+    "slug": "dylan-cozens",
+    "name": "Dylan Cozens",
+    "team": "Buffalo Sabres",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-dylan-cozens-0-a85a2013-e652-4c16-bd1a-12f284b80057.webp",
+    "generic": false
+  },
+  {
+    "slug": "dawson-mercer",
+    "name": "Dawson Mercer",
+    "team": "New Jersey Devils",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-dawson-mercer-0-7417e360-da1b-4dd0-b7a9-8fe200a3bf2b.webp",
+    "generic": false
+  },
+  {
+    "slug": "seth-jarvis",
+    "name": "Seth Jarvis",
+    "team": "Carolina Hurricanes",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-seth-jarvis-0-c012150e-5abf-4bf0-adeb-135b5acfdfb6.webp",
+    "generic": false
+  },
+  {
+    "slug": "cole-perfetti",
+    "name": "Cole Perfetti",
+    "team": "Winnipeg Jets",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-cole-perfetti-0-a6acf6df-9a3c-4772-afd5-a9ae4cc8dbf8.webp",
+    "generic": false
+  },
+  {
+    "slug": "connor-zary",
+    "name": "Connor Zary",
+    "team": "Calgary Flames",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-connor-zary-0-ea90ebf3-0cb9-411d-abb7-eb3043fd5211.webp",
+    "generic": false
+  },
+  {
+    "slug": "mason-mctavish",
+    "name": "Mason McTavish",
+    "team": "Anaheim Ducks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-mason-mctavish-0-46f8a288-cc55-4ce3-9aa3-43f96b4e52c1.webp",
+    "generic": false
+  },
+  {
+    "slug": "philip-tomasino",
+    "name": "Philip Tomasino",
+    "team": "Nashville Predators",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-philip-tomasino-0-5b7891e6-dbe7-4192-801e-62344cba5e06.webp",
+    "generic": false
+  },
+  {
+    "slug": "jack-quinn",
+    "name": "Jack Quinn",
+    "team": "Buffalo Sabres",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jack-quinn-0-002e7710-a7f8-4980-b536-8ed70ee282bd.webp",
+    "generic": false
+  },
+  {
+    "slug": "kent-johnson",
+    "name": "Kent Johnson",
+    "team": "Columbus Blue Jackets",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-kent-johnson-0-490d2c98-560c-4eb6-8aa9-24f7c66c8a8f.webp",
+    "generic": true
+  },
+  {
+    "slug": "shane-wright",
+    "name": "Shane Wright",
+    "team": "Seattle Kraken",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-shane-wright-0-b63bf198-ba29-4ddd-960f-ad7874497b1b.webp",
+    "generic": false
+  },
+  {
+    "slug": "dylan-guenther",
+    "name": "Dylan Guenther",
+    "team": "Utah Mammoth",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-dylan-guenther-0-48e276a1-8778-4a62-ad1f-6181b295c37a.webp",
+    "generic": false
+  },
+  {
+    "slug": "matvei-michkov",
+    "name": "Matvei Michkov",
+    "team": "Philadelphia Flyers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-matvei-michkov-0-84f3214d-3753-45a0-a54e-38ae7c93292e.webp",
+    "generic": false
+  },
+  {
+    "slug": "ivan-demidov",
+    "name": "Ivan Demidov",
+    "team": "Montreal Canadiens",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-ivan-demidov-0-9bdbfab0-1c90-466b-bc80-2885152a7251.webp",
+    "generic": true
+  },
+  {
+    "slug": "alexander-nikishin",
+    "name": "Alexander Nikishin",
+    "team": "Carolina Hurricanes",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-alexander-nikishin-0-9f3a9bee-d60b-41f7-9814-d3000aa7e89f.webp",
+    "generic": false
+  },
+  {
+    "slug": "yaroslav-askarov",
+    "name": "Yaroslav Askarov",
+    "team": "San Jose Sharks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-yaroslav-askarov-0-19340884-6266-45e8-a263-281f5ea97086.webp",
+    "generic": false
+  },
+  {
+    "slug": "daniil-but",
+    "name": "Daniil But",
+    "team": "Utah Mammoth",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-daniil-but-0-9ef83370-2a14-431b-974e-edb38b8fa7e2.webp",
+    "generic": false
+  },
+  {
+    "slug": "maxim-tsyplakov",
+    "name": "Maxim Tsyplakov",
+    "team": "New York Islanders",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-maxim-tsyplakov-0-5b84d92d-013e-47de-9b49-50d989d98388.webp",
+    "generic": true
+  },
+  {
+    "slug": "dmitri-voronkov",
+    "name": "Dmitri Voronkov",
+    "team": "Columbus Blue Jackets",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-dmitri-voronkov-0-d5b4a1c7-4a10-4a2f-a0ca-91f45b8d58df.webp",
+    "generic": false
+  },
+  {
+    "slug": "kirill-marchenko",
+    "name": "Kirill Marchenko",
+    "team": "Columbus Blue Jackets",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-kirill-marchenko-0-0b247a50-c8c0-4b5d-bd09-c0d58b148d29.webp",
+    "generic": false
+  },
+  {
+    "slug": "vasily-podkolzin",
+    "name": "Vasily Podkolzin",
+    "team": "Edmonton Oilers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-vasily-podkolzin-0-466452a2-b2ce-47b7-8a83-7853335cc9bf.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrei-svechnikov",
+    "name": "Andrei Svechnikov",
+    "team": "Carolina Hurricanes",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-andrei-svechnikov-0-01afcbdd-be50-40d6-b821-8b85b900677a.webp",
+    "generic": false
+  },
+  {
+    "slug": "valeri-nichushkin",
+    "name": "Valeri Nichushkin",
+    "team": "Colorado Avalanche",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-valeri-nichushkin-0-116144a3-2817-4368-8b6a-6023365a0c21.webp",
+    "generic": false
+  },
+  {
+    "slug": "yegor-chinakhov",
+    "name": "Yegor Chinakhov",
+    "team": "Columbus Blue Jackets",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-yegor-chinakhov-0-21eecc55-e9f1-421f-b7cf-156ac1c010df.webp",
+    "generic": false
+  },
+  {
+    "slug": "elias-pettersson",
+    "name": "Elias Pettersson",
+    "team": "Vancouver Canucks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-elias-pettersson-0-1de049e6-5e83-41be-a36b-a40c11207d85.webp",
+    "generic": false
+  },
+  {
+    "slug": "lucas-raymond",
+    "name": "Lucas Raymond",
+    "team": "Detroit Red Wings",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-lucas-raymond-0-80559d91-9831-4592-a25a-c81a7dbf6269.webp",
+    "generic": false
+  },
+  {
+    "slug": "rasmus-dahlin",
+    "name": "Rasmus Dahlin",
+    "team": "Buffalo Sabres",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-rasmus-dahlin-0-f441d1b1-40e8-40ca-919d-47801b739ac9.webp",
+    "generic": false
+  },
+  {
+    "slug": "adrian-kempe",
+    "name": "Adrian Kempe",
+    "team": "Los Angeles Kings",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-adrian-kempe-0-2f7883be-c44e-4d6c-a5fa-80e380820b40.webp",
+    "generic": false
+  },
+  {
+    "slug": "william-eklund",
+    "name": "William Eklund",
+    "team": "San Jose Sharks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-william-eklund-0-78017651-c554-4a72-9c9d-a4e49df18097.webp",
+    "generic": false
+  },
+  {
+    "slug": "leo-carlsson",
+    "name": "Leo Carlsson",
+    "team": "Anaheim Ducks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-leo-carlsson-0-85b84bea-39f2-40de-ad12-cb4898fc7619.webp",
+    "generic": false
+  },
+  {
+    "slug": "filip-forsberg",
+    "name": "Filip Forsberg",
+    "team": "Nashville Predators",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-filip-forsberg-0-0b075932-b3ba-4820-8bf3-71e7066b5be6.webp",
+    "generic": false
+  },
+  {
+    "slug": "jesper-bratt",
+    "name": "Jesper Bratt",
+    "team": "New Jersey Devils",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jesper-bratt-0-983842af-5803-419f-94f8-fe794caf6a0e.webp",
+    "generic": false
+  },
+  {
+    "slug": "mika-zibanejad",
+    "name": "Mika Zibanejad",
+    "team": "New York Rangers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-mika-zibanejad-0-b5f94fac-9919-4757-b1b4-7e9347479d62.webp",
+    "generic": false
+  },
+  {
+    "slug": "elias-lindholm",
+    "name": "Elias Lindholm",
+    "team": "Boston Bruins",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-elias-lindholm-0-f34eb2d5-572f-4399-a1ef-8a26646ce9d6.webp",
+    "generic": false
+  },
+  {
+    "slug": "roope-hintz",
+    "name": "Roope Hintz",
+    "team": "Dallas Stars",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-roope-hintz-0-97bd50ea-0793-4642-958c-b7cfa91ec44b.webp",
+    "generic": false
+  },
+  {
+    "slug": "patrik-laine",
+    "name": "Patrik Laine",
+    "team": "Montreal Canadiens",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-patrik-laine-0-d0e578bd-59f1-4910-abe0-19cd5bc3ca4e.webp",
+    "generic": false
+  },
+  {
+    "slug": "kaapo-kakko",
+    "name": "Kaapo Kakko",
+    "team": "New York Rangers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-kaapo-kakko-0-c1931d48-83b4-421d-854d-52d83f95ea1c.webp",
+    "generic": false
+  },
+  {
+    "slug": "anton-lundell",
+    "name": "Anton Lundell",
+    "team": "Florida Panthers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-anton-lundell-0-f18f5590-ab6d-47cc-9cc0-a8ee16a4d73c.webp",
+    "generic": false
+  },
+  {
+    "slug": "eeli-tolvanen",
+    "name": "Eeli Tolvanen",
+    "team": "Seattle Kraken",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-eeli-tolvanen-0-fcf5c6e1-582c-439c-ab0d-189ee799c3ff.webp",
+    "generic": false
+  },
+  {
+    "slug": "joel-armia",
+    "name": "Joel Armia",
+    "team": "Montreal Canadiens",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-joel-armia-0-abff64a6-2c6b-432a-8133-bacef8bf4b0d.webp",
+    "generic": false
+  },
+  {
+    "slug": "artturi-lehkonen",
+    "name": "Artturi Lehkonen",
+    "team": "Colorado Avalanche",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-artturi-lehkonen-0-2c6e0f31-56aa-48f9-8c9e-0a8b3d87b7a7.webp",
+    "generic": false
+  },
+  {
+    "slug": "kevin-lankinen",
+    "name": "Kevin Lankinen",
+    "team": "Vancouver Canucks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-kevin-lankinen-0-6e08bfaf-47bf-43fe-a6df-b94c2272f414.webp",
+    "generic": false
+  },
+  {
+    "slug": "ukko-pekka-luukkonen",
+    "name": "Ukko-Pekka Luukkonen",
+    "team": "Buffalo Sabres",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-ukko-pekka-luukkonen-0-6499fbd3-609b-474f-a147-2f8218ef3f08.webp",
+    "generic": false
+  },
+  {
+    "slug": "jesperi-kotkaniemi",
+    "name": "Jesperi Kotkaniemi",
+    "team": "Carolina Hurricanes",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jesperi-kotkaniemi-0-b6d9ae74-5eff-423f-96af-4fa3369945a0.webp",
+    "generic": false
+  },
+  {
+    "slug": "martin-necas",
+    "name": "Martin Necas",
+    "team": "Carolina Hurricanes",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-martin-necas-0-324cc84f-8c41-4f3e-ac29-94f1c9b3738c.webp",
+    "generic": false
+  },
+  {
+    "slug": "pavel-zacha",
+    "name": "Pavel Zacha",
+    "team": "Boston Bruins",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-pavel-zacha-0-1e5263c2-5e84-4e26-9393-d1bcfe6e19f0.webp",
+    "generic": false
+  },
+  {
+    "slug": "filip-chytil",
+    "name": "Filip Chytil",
+    "team": "New York Rangers",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-filip-chytil-0-c58f0261-239f-4104-ae8a-9f970e1b2b12.webp",
+    "generic": false
+  },
+  {
+    "slug": "radko-gudas",
+    "name": "Radko Gudas",
+    "team": "Anaheim Ducks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-radko-gudas-0-374226a2-8b06-43b8-b371-d9d0c533eaa0.webp",
+    "generic": false
+  },
+  {
+    "slug": "petr-mrazek",
+    "name": "Petr Mrazek",
+    "team": "Chicago Blackhawks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-petr-mrazek-0-8d213a68-32e6-49ea-9b04-1349fa0023fa.webp",
+    "generic": false
+  },
+  {
+    "slug": "lukas-dostal",
+    "name": "Lukas Dostal",
+    "team": "Anaheim Ducks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-lukas-dostal-0-a56f0c98-f793-49b6-9f82-cbc87cfe43e8.webp",
+    "generic": false
+  },
+  {
+    "slug": "simon-nemec",
+    "name": "Simon Nemec",
+    "team": "New Jersey Devils",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-simon-nemec-0-0f01637a-be33-4523-880f-07177ccb0bc1.webp",
+    "generic": false
+  },
+  {
+    "slug": "dalibor-dvorsky",
+    "name": "Dalibor Dvorsky",
+    "team": "St. Louis Blues",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-dalibor-dvorsky-0-112d0967-29fc-497f-8999-ea5025320397.webp",
+    "generic": false
+  },
+  {
+    "slug": "martin-pospisil",
+    "name": "Martin Pospisil",
+    "team": "Calgary Flames",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-martin-pospisil-0-a7a4080d-0a19-4c36-bd47-0460b95592f5.webp",
+    "generic": true
+  },
+  {
+    "slug": "timo-meier",
+    "name": "Timo Meier",
+    "team": "New Jersey Devils",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-timo-meier-0-8394cb74-1761-4317-afc8-f7abd738b02e.webp",
+    "generic": false
+  },
+  {
+    "slug": "nino-niederreiter",
+    "name": "Nino Niederreiter",
+    "team": "Winnipeg Jets",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-nino-niederreiter-0-37e05518-8120-431d-9faa-a5b1ea80cac4.webp",
+    "generic": false
+  },
+  {
+    "slug": "jonas-siegenthaler",
+    "name": "Jonas Siegenthaler",
+    "team": "New Jersey Devils",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jonas-siegenthaler-0-fb256b41-2a48-42e3-b13e-5e764bf0a7a6.webp",
+    "generic": false
+  },
+  {
+    "slug": "pius-suter",
+    "name": "Pius Suter",
+    "team": "Vancouver Canucks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-pius-suter-0-1e926568-af63-48d2-b16f-d94304778b26.webp",
+    "generic": false
+  },
+  {
+    "slug": "moritz-seider",
+    "name": "Moritz Seider",
+    "team": "Detroit Red Wings",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-moritz-seider-0-d92cf6d1-9605-4a9a-b572-e69cdbc931ef.webp",
+    "generic": false
+  },
+  {
+    "slug": "tim-stutzle",
+    "name": "Tim Stutzle",
+    "team": "Ottawa Senators",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-tim-stutzle-0-e4c24c93-e268-48f3-8680-4e9143580e99.webp",
+    "generic": false
+  },
+  {
+    "slug": "jj-peterka",
+    "name": "JJ Peterka",
+    "team": "Buffalo Sabres",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-jj-peterka-0-7779bb90-0eb4-417d-8967-ff7d93ffa2bc.webp",
+    "generic": false
+  },
+  {
+    "slug": "lukas-reichel",
+    "name": "Lukas Reichel",
+    "team": "Chicago Blackhawks",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-lukas-reichel-0-42dd0f34-b9b7-4b06-9792-5cf49b16711c.webp",
+    "generic": false
+  },
+  {
+    "slug": "marco-rossi",
+    "name": "Marco Rossi",
+    "team": "Minnesota Wild",
+    "era": "Current",
+    "image": "/ice-hockey-pokemon/media-generation-marco-rossi-0-a7857fbb-d758-435a-bd24-0c3674a99145.webp",
+    "generic": false
+  }
+]

@@ -1,0 +1,2810 @@
+[
+  {
+    "slug": "pele",
+    "name": "Pelé",
+    "team": "Santos",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-pele-0-7c430fdd-8f33-43da-a683-fc9356757981.webp",
+    "generic": false
+  },
+  {
+    "slug": "diego-maradona",
+    "name": "Diego Maradona",
+    "team": "Napoli",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-maradona-0-75e3bf55-e070-456c-99e6-7fa6945fa806.webp",
+    "generic": false
+  },
+  {
+    "slug": "johan-cruyff",
+    "name": "Johan Cruyff",
+    "team": "Ajax",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-cruyff-0-b6b9fb0a-74ac-4581-a1f0-0faa881e462c.webp",
+    "generic": false
+  },
+  {
+    "slug": "franz-beckenbauer",
+    "name": "Franz Beckenbauer",
+    "team": "Bayern Munich",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-beckenbauer-0-bdd29599-f79e-4fa4-a587-c1e6c7748937.webp",
+    "generic": false
+  },
+  {
+    "slug": "zinedine-zidane",
+    "name": "Zinedine Zidane",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-zidane-0-6c361fd2-a544-4510-9861-c88bbb56dd32.webp",
+    "generic": false
+  },
+  {
+    "slug": "ronaldo-nazario",
+    "name": "Ronaldo Nazário",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-ronaldo-nazario-0-189d95e6-caa5-4e64-af17-e0be5a883938.webp",
+    "generic": false
+  },
+  {
+    "slug": "ronaldinho",
+    "name": "Ronaldinho",
+    "team": "Barcelona",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-ronaldinho-0-8a641043-3e5a-4521-8b50-4ebb32ee6e9c.webp",
+    "generic": false
+  },
+  {
+    "slug": "alfredo-di-stefano",
+    "name": "Alfredo Di Stéfano",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-di-stefano-0-303a3fcc-6021-40cf-8f58-d882f85dca5a.webp",
+    "generic": false
+  },
+  {
+    "slug": "ferenc-puskas",
+    "name": "Ferenc Puskás",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-puskas-0-79fc7b52-c7c6-4909-acda-0979cd7420ea.webp",
+    "generic": false
+  },
+  {
+    "slug": "lev-yashin",
+    "name": "Lev Yashin",
+    "team": "Dynamo Moscow",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-lev-yashin-0-cdaedbad-dbae-4495-b068-cd78ad8205d8.webp",
+    "generic": false
+  },
+  {
+    "slug": "gerd-muller",
+    "name": "Gerd Müller",
+    "team": "Bayern Munich",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-generic-west-germany-striker-1-0-b4397b97-516a-49b2-9dfe-bf8eef32464c.webp",
+    "generic": true
+  },
+  {
+    "slug": "eusebio",
+    "name": "Eusébio",
+    "team": "Benfica",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-eusebio-0-83f14023-cb47-458c-b026-6574a3fb2d77.webp",
+    "generic": false
+  },
+  {
+    "slug": "bobby-charlton",
+    "name": "Bobby Charlton",
+    "team": "Manchester United",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-bobby-charlton-0-ba0a2496-f492-4283-983b-ab1e0bc01c3c.webp",
+    "generic": false
+  },
+  {
+    "slug": "george-best",
+    "name": "George Best",
+    "team": "Manchester United",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-george-best-0-d091b824-294f-4855-8852-096b68e32663.webp",
+    "generic": false
+  },
+  {
+    "slug": "marco-van-basten",
+    "name": "Marco van Basten",
+    "team": "AC Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-van-basten-0-05f71d2a-077a-45fd-bf2b-d1b0e0065c97.webp",
+    "generic": false
+  },
+  {
+    "slug": "ruud-gullit",
+    "name": "Ruud Gullit",
+    "team": "AC Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-gullit-0-28259257-a7f8-48f6-b429-d3c5d3f9e7b1.webp",
+    "generic": false
+  },
+  {
+    "slug": "frank-rijkaard",
+    "name": "Frank Rijkaard",
+    "team": "AC Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-rijkaard-0-774ac72f-556a-4c68-98e2-bbad537d00e0.webp",
+    "generic": false
+  },
+  {
+    "slug": "paolo-maldini",
+    "name": "Paolo Maldini",
+    "team": "AC Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-maldini-0-b06c91ef-b190-4349-b7f0-a0e1e9a16dd9.webp",
+    "generic": false
+  },
+  {
+    "slug": "franco-baresi",
+    "name": "Franco Baresi",
+    "team": "AC Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-baresi-0-ff6e89a7-3370-489f-b3b4-0242d4bf9e22.webp",
+    "generic": false
+  },
+  {
+    "slug": "lothar-matthaus",
+    "name": "Lothar Matthäus",
+    "team": "Bayern Munich",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-matthaus-0-bf7aaff1-0189-452a-a563-b742f53663bd.webp",
+    "generic": false
+  },
+  {
+    "slug": "michel-platini",
+    "name": "Michel Platini",
+    "team": "Juventus",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-platini-0-4d971857-f6e6-4bca-bd60-2ffa719b056f.webp",
+    "generic": false
+  },
+  {
+    "slug": "roberto-baggio",
+    "name": "Roberto Baggio",
+    "team": "Juventus",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-baggio-0-0c28a208-f7f5-4abd-b4fe-b60849f7a3d9.webp",
+    "generic": false
+  },
+  {
+    "slug": "alessandro-del-piero",
+    "name": "Alessandro Del Piero",
+    "team": "Juventus",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-del-piero-0-7609e6e0-0dd6-46df-81b9-5045c0ca04dd.webp",
+    "generic": false
+  },
+  {
+    "slug": "gianluigi-buffon",
+    "name": "Gianluigi Buffon",
+    "team": "Juventus",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-buffon-0-899ce41c-e6a2-47ad-b676-0ed004f8eae2.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrea-pirlo",
+    "name": "Andrea Pirlo",
+    "team": "AC Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-pirlo-0-043f92b3-0be0-4283-92a0-0a766ed8db95.webp",
+    "generic": false
+  },
+  {
+    "slug": "francesco-totti",
+    "name": "Francesco Totti",
+    "team": "Roma",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-totti-0-ce779bb0-efdc-4b2e-8e3e-8ac54ca6a5b1.webp",
+    "generic": false
+  },
+  {
+    "slug": "cafu",
+    "name": "Cafu",
+    "team": "AC Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-cafu-0-8527f20f-517e-48f0-8582-cfa0dc872a20.webp",
+    "generic": false
+  },
+  {
+    "slug": "roberto-carlos",
+    "name": "Roberto Carlos",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-real-madrid-leftback-3-0-120b056f-b823-4691-9904-e64607c0af4f.webp",
+    "generic": true
+  },
+  {
+    "slug": "kaka",
+    "name": "Kaká",
+    "team": "AC Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-kaka-0-133f0547-9f9d-496e-8df8-9e64af3cb6e0.webp",
+    "generic": false
+  },
+  {
+    "slug": "romario",
+    "name": "Romário",
+    "team": "Barcelona",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-romario-0-bcbda584-324b-4d3e-b7ca-85c507991f06.webp",
+    "generic": false
+  },
+  {
+    "slug": "rivaldo",
+    "name": "Rivaldo",
+    "team": "Barcelona",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-rivaldo-0-084d96b2-a3c4-409d-be74-28ea8d7afd08.webp",
+    "generic": false
+  },
+  {
+    "slug": "xavi-hernandez",
+    "name": "Xavi Hernández",
+    "team": "Barcelona",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-xavi-0-2a72dfad-fd71-4df6-bc39-ab099fb6bb06.webp",
+    "generic": false
+  },
+  {
+    "slug": "andres-iniesta",
+    "name": "Andrés Iniesta",
+    "team": "Barcelona",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-iniesta-0-d41ea41f-7dc2-465a-b8b5-0cc8a69db7db.webp",
+    "generic": false
+  },
+  {
+    "slug": "carles-puyol",
+    "name": "Carles Puyol",
+    "team": "Barcelona",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-puyol-0-4f04971f-22ed-40c8-9357-f3902e4b9a61.webp",
+    "generic": false
+  },
+  {
+    "slug": "sergio-busquets",
+    "name": "Sergio Busquets",
+    "team": "Barcelona",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-busquets-0-4397993c-73bc-4df5-838d-6ee993278097.webp",
+    "generic": false
+  },
+  {
+    "slug": "iker-casillas",
+    "name": "Iker Casillas",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-casillas-0-4fe92525-4629-4df1-8781-1929c04879bd.webp",
+    "generic": false
+  },
+  {
+    "slug": "raul-gonzalez",
+    "name": "Raúl González",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-raul-0-55747988-634a-4e83-97a2-372c6b6099d5.webp",
+    "generic": false
+  },
+  {
+    "slug": "fernando-hierro",
+    "name": "Fernando Hierro",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-real-madrid-centreback-4-0-4a0bd7ac-8af9-4884-97dd-91709970a35f.webp",
+    "generic": true
+  },
+  {
+    "slug": "luis-figo",
+    "name": "Luís Figo",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-figo-0-27355bfc-205a-4970-9a54-d247bf541113.webp",
+    "generic": false
+  },
+  {
+    "slug": "david-beckham",
+    "name": "David Beckham",
+    "team": "Manchester United",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-beckham-0-2c1116f7-4271-412b-895a-05081918311c.webp",
+    "generic": false
+  },
+  {
+    "slug": "ryan-giggs",
+    "name": "Ryan Giggs",
+    "team": "Manchester United",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-giggs-0-59adc9a4-90d3-4adf-9cba-1f3fd7db684e.webp",
+    "generic": false
+  },
+  {
+    "slug": "paul-scholes",
+    "name": "Paul Scholes",
+    "team": "Manchester United",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-scholes-0-edb4175a-b2a0-4c27-b2a8-cd6e6c7ff36d.webp",
+    "generic": false
+  },
+  {
+    "slug": "eric-cantona",
+    "name": "Eric Cantona",
+    "team": "Manchester United",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-cantona-0-0ef6bd8e-808b-4c7f-b419-1efe4578fcec.webp",
+    "generic": false
+  },
+  {
+    "slug": "roy-keane",
+    "name": "Roy Keane",
+    "team": "Manchester United",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-keane-0-c0871b7c-6ae3-4ddd-a62c-0833a63f4bf6.webp",
+    "generic": false
+  },
+  {
+    "slug": "peter-schmeichel",
+    "name": "Peter Schmeichel",
+    "team": "Manchester United",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-schmeichel-0-bb1e39f7-726d-4277-8fd7-0cf559b914e0.webp",
+    "generic": false
+  },
+  {
+    "slug": "thierry-henry",
+    "name": "Thierry Henry",
+    "team": "Arsenal",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-henry-0-c020c9f8-297c-45b4-a922-26beb5346739.webp",
+    "generic": false
+  },
+  {
+    "slug": "dennis-bergkamp",
+    "name": "Dennis Bergkamp",
+    "team": "Arsenal",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-bergkamp-0-986aa0f2-ad27-4570-a212-feb01966805b.webp",
+    "generic": false
+  },
+  {
+    "slug": "patrick-vieira",
+    "name": "Patrick Vieira",
+    "team": "Arsenal",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-vieira-0-051792c0-3527-4417-83ef-f2379e79ecb1.webp",
+    "generic": false
+  },
+  {
+    "slug": "steven-gerrard",
+    "name": "Steven Gerrard",
+    "team": "Liverpool",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-gerrard-0-474a464f-cdd4-4041-b33e-15f1e120f8c4.webp",
+    "generic": false
+  },
+  {
+    "slug": "frank-lampard",
+    "name": "Frank Lampard",
+    "team": "Chelsea",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-lampard-0-2e231a5c-8ff1-42ee-b572-58bb17df55e1.webp",
+    "generic": false
+  },
+  {
+    "slug": "john-terry",
+    "name": "John Terry",
+    "team": "Chelsea",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-terry-0-0ee08cc8-8071-4904-995d-a2b6acb44034.webp",
+    "generic": false
+  },
+  {
+    "slug": "didier-drogba",
+    "name": "Didier Drogba",
+    "team": "Chelsea",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-drogba-0-86931d95-0e26-482d-be46-2ddfb1536a0b.webp",
+    "generic": false
+  },
+  {
+    "slug": "petr-cech",
+    "name": "Petr Čech",
+    "team": "Chelsea",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-cech-0-693443a9-0154-4234-adee-c87c9098c2a8.webp",
+    "generic": false
+  },
+  {
+    "slug": "wayne-rooney",
+    "name": "Wayne Rooney",
+    "team": "Manchester United",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-rooney-0-9384a315-792a-4b00-92a1-d5e926cfdd66.webp",
+    "generic": false
+  },
+  {
+    "slug": "alan-shearer",
+    "name": "Alan Shearer",
+    "team": "Newcastle United",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-shearer-0-4bee95e5-6894-404e-9852-778323c0ee68.webp",
+    "generic": false
+  },
+  {
+    "slug": "gary-lineker",
+    "name": "Gary Lineker",
+    "team": "Tottenham Hotspur",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-tottenham-striker-10-0-bae7dae3-f72d-4458-be62-ea17032ae376.webp",
+    "generic": true
+  },
+  {
+    "slug": "bobby-moore",
+    "name": "Bobby Moore",
+    "team": "West Ham United",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-bobby-moore-0-b39c0756-5bb5-41b0-a0fb-42b65b67b839.webp",
+    "generic": false
+  },
+  {
+    "slug": "gordon-banks",
+    "name": "Gordon Banks",
+    "team": "Stoke City",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-stoke-goalkeeper-1-0-98816151-2a3d-48a5-af36-c3750e75e49d.webp",
+    "generic": true
+  },
+  {
+    "slug": "stanley-matthews",
+    "name": "Stanley Matthews",
+    "team": "Blackpool",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-matthews-0-f3c2ba0b-97ab-422c-bd97-d9f41b64f931.webp",
+    "generic": false
+  },
+  {
+    "slug": "kevin-keegan",
+    "name": "Kevin Keegan",
+    "team": "Liverpool",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-keegan-0-d4a4dea5-b652-439e-bda8-3a33355e24bd.webp",
+    "generic": false
+  },
+  {
+    "slug": "kenny-dalglish",
+    "name": "Kenny Dalglish",
+    "team": "Liverpool",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-dalglish-0-43763e9a-4310-40ff-8ed6-1f6647a7b557.webp",
+    "generic": false
+  },
+  {
+    "slug": "ian-rush",
+    "name": "Ian Rush",
+    "team": "Liverpool",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-ian-rush-0-fa994f47-44df-48f0-85bb-d37325c6dc0e.webp",
+    "generic": false
+  },
+  {
+    "slug": "michael-owen",
+    "name": "Michael Owen",
+    "team": "Liverpool",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-michael-owen-0-5b9b519f-eb44-4da8-947a-40b386b5ddda.webp",
+    "generic": false
+  },
+  {
+    "slug": "robbie-fowler",
+    "name": "Robbie Fowler",
+    "team": "Liverpool",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-robbie-fowler-0-b8a18545-3668-418a-a020-b091103507fc.webp",
+    "generic": false
+  },
+  {
+    "slug": "jamie-carragher",
+    "name": "Jamie Carragher",
+    "team": "Liverpool",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-carragher-0-feaa1e0b-5b1f-43f0-861c-2d0ce58e8374.webp",
+    "generic": false
+  },
+  {
+    "slug": "graeme-souness",
+    "name": "Graeme Souness",
+    "team": "Liverpool",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-souness-0-5f5cc5f1-27dc-4961-b746-46f8488e8183.webp",
+    "generic": false
+  },
+  {
+    "slug": "johan-neeskens",
+    "name": "Johan Neeskens",
+    "team": "Ajax",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-neeskens-0-6b59814f-bfd3-434b-bf90-42507faef614.webp",
+    "generic": false
+  },
+  {
+    "slug": "hristo-stoichkov",
+    "name": "Hristo Stoichkov",
+    "team": "Barcelona",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-stoichkov-0-178d4189-f92d-41aa-84b0-2849658205d2.webp",
+    "generic": false
+  },
+  {
+    "slug": "gheorghe-hagi",
+    "name": "Gheorghe Hagi",
+    "team": "Barcelona",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-hagi-0-d50b14ea-88a6-4b13-882c-5fb2ddb49806.webp",
+    "generic": false
+  },
+  {
+    "slug": "gabriel-batistuta",
+    "name": "Gabriel Batistuta",
+    "team": "Fiorentina",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-batistuta-0-33458189-a3fa-4d30-b91b-81f39a7b80f6.webp",
+    "generic": false
+  },
+  {
+    "slug": "hernan-crespo",
+    "name": "Hernán Crespo",
+    "team": "Inter Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-crespo-0-a1093477-2dd0-4850-95cc-ec5ac5403690.webp",
+    "generic": false
+  },
+  {
+    "slug": "juan-roman-riquelme",
+    "name": "Juan Román Riquelme",
+    "team": "Boca Juniors",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-riquelme-0-11ced8a0-7890-4b65-a131-e21da3472376.webp",
+    "generic": false
+  },
+  {
+    "slug": "carlos-tevez",
+    "name": "Carlos Tevez",
+    "team": "Manchester City",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-tevez-0-5ac7c7ce-0654-4592-a5c5-39250bed3cad.webp",
+    "generic": false
+  },
+  {
+    "slug": "sergio-aguero",
+    "name": "Sergio Agüero",
+    "team": "Manchester City",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-aguero-0-998d2c95-3b1d-4d1b-8e3f-76cf5321871e.webp",
+    "generic": false
+  },
+  {
+    "slug": "vincent-kompany",
+    "name": "Vincent Kompany",
+    "team": "Manchester City",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-kompany-0-f4fc268d-997a-4c35-a649-7369646aef8b.webp",
+    "generic": false
+  },
+  {
+    "slug": "david-silva",
+    "name": "David Silva",
+    "team": "Manchester City",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-man-city-playmaker-21-0-abec0166-c831-40e7-850b-90c8b7761783.webp",
+    "generic": true
+  },
+  {
+    "slug": "yaya-toure",
+    "name": "Yaya Touré",
+    "team": "Manchester City",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-yaya-toure-0-1ccae3a0-8306-4327-8541-b5c811ffe5f4.webp",
+    "generic": false
+  },
+  {
+    "slug": "zico",
+    "name": "Zico",
+    "team": "Flamengo",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-zico-0-2fa71735-593f-4e1f-a97f-2be33e9e3ae9.webp",
+    "generic": false
+  },
+  {
+    "slug": "socrates",
+    "name": "Sócrates",
+    "team": "Corinthians",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-socrates-0-c869f56d-7853-4fe6-98fb-61225136b469.webp",
+    "generic": false
+  },
+  {
+    "slug": "jairzinho",
+    "name": "Jairzinho",
+    "team": "Botafogo",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-jairzinho-0-319d612a-e610-415d-9c44-e342971dc0bd.webp",
+    "generic": false
+  },
+  {
+    "slug": "garrincha",
+    "name": "Garrincha",
+    "team": "Botafogo",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-garrincha-0-07325f11-b7a3-4b35-9c9a-15636fd82cc1.webp",
+    "generic": false
+  },
+  {
+    "slug": "tostao",
+    "name": "Tostão",
+    "team": "Cruzeiro",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-tostao-0-28aa3945-d461-426d-9fea-0cedca40735c.webp",
+    "generic": false
+  },
+  {
+    "slug": "didi",
+    "name": "Didi",
+    "team": "Botafogo",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-botafogo-midfielder-8-0-229c6dd2-dfc3-4cd1-8520-f2456f401a0d.webp",
+    "generic": true
+  },
+  {
+    "slug": "nilton-santos",
+    "name": "Nilton Santos",
+    "team": "Botafogo",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-botafogo-leftback-6-0-7972f5ba-7fb3-4e34-a5e8-97a81298bcf9.webp",
+    "generic": true
+  },
+  {
+    "slug": "carlos-alberto-torres",
+    "name": "Carlos Alberto Torres",
+    "team": "Santos",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-carlos-alberto-torres-0-e3c01a69-29c0-438d-adc5-eeb1416019ba.webp",
+    "generic": false
+  },
+  {
+    "slug": "dunga",
+    "name": "Dunga",
+    "team": "Fiorentina",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-dunga-0-55f8f885-250d-4609-a16d-7bf8f4f56be6.webp",
+    "generic": false
+  },
+  {
+    "slug": "bebeto",
+    "name": "Bebeto",
+    "team": "Deportivo La Coruña",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-deportivo-striker-11-0-ae113800-f866-4e00-bbaa-ca0ee2d8734b.webp",
+    "generic": true
+  },
+  {
+    "slug": "claudio-taffarel",
+    "name": "Cláudio Taffarel",
+    "team": "Galatasaray",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-taffarel-0-c4d68c42-dd97-4bdf-b3b2-1d8c99b897b3.webp",
+    "generic": false
+  },
+  {
+    "slug": "lilian-thuram",
+    "name": "Lilian Thuram",
+    "team": "Juventus",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-lilian-thuram-0-42bd54d7-4670-41c9-8ae4-84d453b53e05.webp",
+    "generic": false
+  },
+  {
+    "slug": "marcel-desailly",
+    "name": "Marcel Desailly",
+    "team": "AC Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-desailly-0-fe6c07c3-8050-4ab5-90e9-5068a083f0a2.webp",
+    "generic": false
+  },
+  {
+    "slug": "laurent-blanc",
+    "name": "Laurent Blanc",
+    "team": "Marseille",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-laurent-blanc-0-207015cf-74f6-4447-8a09-f4362dde95e5.webp",
+    "generic": false
+  },
+  {
+    "slug": "didier-deschamps",
+    "name": "Didier Deschamps",
+    "team": "Juventus",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-deschamps-0-60a5cdff-52f9-4740-8c28-005704b8bab9.webp",
+    "generic": false
+  },
+  {
+    "slug": "emmanuel-petit",
+    "name": "Emmanuel Petit",
+    "team": "Arsenal",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-emmanuel-petit-0-aa93ba02-46a7-42bf-8616-b105d4a45dc5.webp",
+    "generic": false
+  },
+  {
+    "slug": "robert-pires",
+    "name": "Robert Pirès",
+    "team": "Arsenal",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-robert-pires-0-9983173b-b9ec-44df-bb65-8193d45a4efe.webp",
+    "generic": false
+  },
+  {
+    "slug": "claude-makelele",
+    "name": "Claude Makélélé",
+    "team": "Chelsea",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-makelele-0-c3722b13-d1e8-412c-9254-8102133f39d7.webp",
+    "generic": false
+  },
+  {
+    "slug": "samuel-etoo",
+    "name": "Samuel Eto'o",
+    "team": "Barcelona",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-samuel-etoo-0-4d0526b0-56bb-4e98-a963-2a4918a4d84e.webp",
+    "generic": false
+  },
+  {
+    "slug": "roger-milla",
+    "name": "Roger Milla",
+    "team": "Montpellier",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-roger-milla-0-6552d239-8e4e-4818-ba11-5b92847f64e5.webp",
+    "generic": false
+  },
+  {
+    "slug": "george-weah",
+    "name": "George Weah",
+    "team": "AC Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-george-weah-0-8511fb06-18d6-4d2f-b686-e3700e199120.webp",
+    "generic": false
+  },
+  {
+    "slug": "abedi-pele",
+    "name": "Abedi Pelé",
+    "team": "Marseille",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-abedi-pele-0-1612a954-cbe4-41f9-8dd6-184ca62eaf62.webp",
+    "generic": false
+  },
+  {
+    "slug": "davor-suker",
+    "name": "Davor Šuker",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-davor-suker-0-40a8bdae-0b8a-4ea9-ac42-2cba92af8eef.webp",
+    "generic": false
+  },
+  {
+    "slug": "mohamed-salah",
+    "name": "Mohamed Salah",
+    "team": "Liverpool",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-mohamed-salah-0-889644c6-b45c-432c-a041-86bd297e8441.webp",
+    "generic": false
+  },
+  {
+    "slug": "erling-haaland",
+    "name": "Erling Haaland",
+    "team": "Manchester City",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-erling-haaland-0-09c36261-7eb3-47d7-bca3-b82119354eda.webp",
+    "generic": false
+  },
+  {
+    "slug": "virgil-van-dijk",
+    "name": "Virgil van Dijk",
+    "team": "Liverpool",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-virgil-van-dijk-0-1b2721f8-09a8-4a06-a264-be02f63e8a3f.webp",
+    "generic": false
+  },
+  {
+    "slug": "son-heung-min",
+    "name": "Son Heung-min",
+    "team": "Tottenham Hotspur",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-son-heung-min-0-8f809627-8c28-4b86-8ac3-4ef2a29a88c0.webp",
+    "generic": false
+  },
+  {
+    "slug": "bruno-fernandes",
+    "name": "Bruno Fernandes",
+    "team": "Manchester United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-bruno-fernandes-0-66df44fa-d8df-420c-a9e6-24707d1bffa4.webp",
+    "generic": false
+  },
+  {
+    "slug": "martin-odegaard",
+    "name": "Martin Ødegaard",
+    "team": "Arsenal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-martin-odegaard-0-6148230f-d97f-46dc-88eb-a9525f17e1f6.webp",
+    "generic": false
+  },
+  {
+    "slug": "gabriel-magalhaes",
+    "name": "Gabriel Magalhães",
+    "team": "Arsenal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-gabriel-magalhaes-0-1019457c-92db-404d-a816-26ab096dd55d.webp",
+    "generic": false
+  },
+  {
+    "slug": "leandro-trossard",
+    "name": "Leandro Trossard",
+    "team": "Arsenal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-leandro-trossard-0-1eb852d9-a223-415b-a843-22a66a267192.webp",
+    "generic": false
+  },
+  {
+    "slug": "gabriel-martinelli",
+    "name": "Gabriel Martinelli",
+    "team": "Arsenal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-gabriel-martinelli-0-1471974b-f3cc-4ca0-bab1-60d3c5f12551.webp",
+    "generic": false
+  },
+  {
+    "slug": "kai-havertz",
+    "name": "Kai Havertz",
+    "team": "Arsenal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-kai-havertz-0-83cc76ce-d5b2-42de-8d9e-932eebd4b120.webp",
+    "generic": false
+  },
+  {
+    "slug": "alisson-becker",
+    "name": "Alisson Becker",
+    "team": "Liverpool",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-alisson-becker-0-a51fbae7-e986-4682-bea4-76f97c13bd35.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrew-robertson",
+    "name": "Andrew Robertson",
+    "team": "Liverpool",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-andrew-robertson-0-b0325963-05e8-481c-ac8e-34dd0a6a63de.webp",
+    "generic": false
+  },
+  {
+    "slug": "cody-gakpo",
+    "name": "Cody Gakpo",
+    "team": "Liverpool",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-cody-gakpo-0-4eeb9642-5e30-4e55-a8fe-8c670267f98a.webp",
+    "generic": false
+  },
+  {
+    "slug": "dominik-szoboszlai",
+    "name": "Dominik Szoboszlai",
+    "team": "Liverpool",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-dominik-szoboszlai-0-54c62f3a-bc4f-4ba9-80e5-4e8d378465af.webp",
+    "generic": false
+  },
+  {
+    "slug": "alexis-mac-allister",
+    "name": "Alexis Mac Allister",
+    "team": "Liverpool",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-alexis-mac-allister-0-e4801881-a2c5-405b-8c44-5911738a23e4.webp",
+    "generic": false
+  },
+  {
+    "slug": "ryan-gravenberch",
+    "name": "Ryan Gravenberch",
+    "team": "Liverpool",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-ryan-gravenberch-0-3090729e-1579-4962-a8db-8037f4ddaf2d.webp",
+    "generic": false
+  },
+  {
+    "slug": "ibrahima-konate",
+    "name": "Ibrahima Konaté",
+    "team": "Liverpool",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-ibrahima-konate-0-bab2b089-3793-40c2-86b4-718439f31776.webp",
+    "generic": false
+  },
+  {
+    "slug": "alexander-isak",
+    "name": "Alexander Isak",
+    "team": "Liverpool",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-alexander-isak-0-1582bdd1-aa5c-4dde-a660-4488ead138df.webp",
+    "generic": false
+  },
+  {
+    "slug": "milos-kerkez",
+    "name": "Milos Kerkez",
+    "team": "Liverpool",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-milos-kerkez-0-c7e5a6be-c875-466e-a42f-4f1c6bc2bb86.webp",
+    "generic": false
+  },
+  {
+    "slug": "bernardo-silva",
+    "name": "Bernardo Silva",
+    "team": "Manchester City",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-bernardo-silva-0-09473da1-270d-412d-b180-3bedcfec0048.webp",
+    "generic": false
+  },
+  {
+    "slug": "jack-grealish",
+    "name": "Jack Grealish",
+    "team": "Everton",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-jack-grealish-0-ca2abe83-9d37-4707-b11b-44080fb59509.webp",
+    "generic": false
+  },
+  {
+    "slug": "ruben-dias",
+    "name": "Rúben Dias",
+    "team": "Manchester City",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-ruben-dias-0-c2844eb5-ab88-4aa3-95fe-e291721d76a9.webp",
+    "generic": false
+  },
+  {
+    "slug": "josko-gvardiol",
+    "name": "Josko Gvardiol",
+    "team": "Manchester City",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-josko-gvardiol-0-a0f1f7bc-9769-46c1-a17c-0c0056b7f2d2.webp",
+    "generic": false
+  },
+  {
+    "slug": "jeremy-doku",
+    "name": "Jérémy Doku",
+    "team": "Manchester City",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-jeremy-doku-0-81a5acf7-716b-4044-a3a1-711c9e1e1d07.webp",
+    "generic": false
+  },
+  {
+    "slug": "omar-marmoush",
+    "name": "Omar Marmoush",
+    "team": "Manchester City",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-omar-marmoush-0-2c46997b-98d1-43f2-b7e8-093f5e08d1a7.webp",
+    "generic": false
+  },
+  {
+    "slug": "tijjani-reijnders",
+    "name": "Tijjani Reijnders",
+    "team": "Manchester City",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-tijjani-reijnders-0-3c1b551f-64a8-4bc6-a5a3-2f0b1158dd02.webp",
+    "generic": false
+  },
+  {
+    "slug": "enzo-fernandez",
+    "name": "Enzo Fernández",
+    "team": "Chelsea",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-enzo-fernandez-0-b35fae06-5340-4f36-84b9-974e25c6bc37.webp",
+    "generic": false
+  },
+  {
+    "slug": "moises-caicedo",
+    "name": "Moisés Caicedo",
+    "team": "Chelsea",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-moises-caicedo-0-745913a2-0434-4ac5-bd07-12959a75b615.webp",
+    "generic": false
+  },
+  {
+    "slug": "reece-james",
+    "name": "Reece James",
+    "team": "Chelsea",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-reece-james-0-7a621607-949e-41ae-96e8-107b436f6916.webp",
+    "generic": false
+  },
+  {
+    "slug": "levi-colwill",
+    "name": "Levi Colwill",
+    "team": "Chelsea",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-chelsea-centreback-26-0-1de7b902-80fc-4305-8b8f-a6968fb527fd.webp",
+    "generic": true
+  },
+  {
+    "slug": "marc-cucurella",
+    "name": "Marc Cucurella",
+    "team": "Chelsea",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-marc-cucurella-0-39e10b09-d40a-480e-ad85-23bc40e6a0cd.webp",
+    "generic": false
+  },
+  {
+    "slug": "joao-pedro",
+    "name": "João Pedro",
+    "team": "Chelsea",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-chelsea-striker-20-0-504b0b0d-d034-4a3b-ae76-1aeff1d4e644.webp",
+    "generic": true
+  },
+  {
+    "slug": "liam-delap",
+    "name": "Liam Delap",
+    "team": "Chelsea",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-liam-delap-0-b6667f36-c3e4-4b3d-83c3-7518f6609250.webp",
+    "generic": false
+  },
+  {
+    "slug": "jamie-gittens",
+    "name": "Jamie Gittens",
+    "team": "Chelsea",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-jamie-gittens-0-dc6f476d-4c88-4d65-b4b6-a587573ca060.webp",
+    "generic": false
+  },
+  {
+    "slug": "alejandro-garnacho",
+    "name": "Alejandro Garnacho",
+    "team": "Chelsea",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-alejandro-garnacho-0-2489aac6-3572-4ead-b76b-32aa300bde00.webp",
+    "generic": false
+  },
+  {
+    "slug": "anthony-gordon",
+    "name": "Anthony Gordon",
+    "team": "Newcastle United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-anthony-gordon-0-c18a3e75-303f-4694-b1e7-aafc7c68774a.webp",
+    "generic": false
+  },
+  {
+    "slug": "bruno-guimaraes",
+    "name": "Bruno Guimarães",
+    "team": "Newcastle United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-bruno-guimaraes-0-7efaf4cb-48ad-4463-a939-014c6a7a2ddb.webp",
+    "generic": false
+  },
+  {
+    "slug": "sandro-tonali",
+    "name": "Sandro Tonali",
+    "team": "Newcastle United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-sandro-tonali-0-57903c28-eb8f-4153-9313-1f74977e905c.webp",
+    "generic": false
+  },
+  {
+    "slug": "nick-pope",
+    "name": "Nick Pope",
+    "team": "Newcastle United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-newcastle-goalkeeper-22-0-c7a3ed3c-0437-4f79-b450-87934debfdc4.webp",
+    "generic": true
+  },
+  {
+    "slug": "ollie-watkins",
+    "name": "Ollie Watkins",
+    "team": "Aston Villa",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-ollie-watkins-0-aec50b4e-0308-49c6-8bcc-3ffe9b3e57e1.webp",
+    "generic": false
+  },
+  {
+    "slug": "emiliano-martinez",
+    "name": "Emiliano Martínez",
+    "team": "Aston Villa",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-aston-villa-goalkeeper-23-0-9904aedc-9cdb-4013-9f28-dc45d6eab823.webp",
+    "generic": true
+  },
+  {
+    "slug": "morgan-rogers",
+    "name": "Morgan Rogers",
+    "team": "Aston Villa",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-aston-villa-attacker-27-0-f2b2ee1f-d27d-45b0-9c6e-cfac2b01ed79.webp",
+    "generic": true
+  },
+  {
+    "slug": "youri-tielemans",
+    "name": "Youri Tielemans",
+    "team": "Aston Villa",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-youri-tielemans-0-3e79bf3c-383d-4158-b2f9-c0591f1cfa68.webp",
+    "generic": false
+  },
+  {
+    "slug": "john-mcginn",
+    "name": "John McGinn",
+    "team": "Aston Villa",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-john-mcginn-0-f506f5e1-9e7a-4dd7-bd1f-beb1663b962c.webp",
+    "generic": false
+  },
+  {
+    "slug": "james-maddison",
+    "name": "James Maddison",
+    "team": "Tottenham Hotspur",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-james-maddison-0-660f31ce-9f24-4cad-9538-3d8865648187.webp",
+    "generic": false
+  },
+  {
+    "slug": "cristian-romero",
+    "name": "Cristian Romero",
+    "team": "Tottenham Hotspur",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-cristian-romero-0-a97bdaa9-11f8-4491-96bc-585cd9da5686.webp",
+    "generic": false
+  },
+  {
+    "slug": "micky-van-de-ven",
+    "name": "Micky van de Ven",
+    "team": "Tottenham Hotspur",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-micky-van-de-ven-0-90ed1b28-0454-43d5-a274-c1bf9b529501.webp",
+    "generic": false
+  },
+  {
+    "slug": "dominic-solanke",
+    "name": "Dominic Solanke",
+    "team": "Tottenham Hotspur",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-dominic-solanke-0-a8a6d2e2-8ff7-4296-a653-b065428b7b22.webp",
+    "generic": false
+  },
+  {
+    "slug": "dejan-kulusevski",
+    "name": "Dejan Kulusevski",
+    "team": "Tottenham Hotspur",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-dejan-kulusevski-0-55832f2c-1b7a-4232-a139-01760931f8c1.webp",
+    "generic": false
+  },
+  {
+    "slug": "brennan-johnson",
+    "name": "Brennan Johnson",
+    "team": "Tottenham Hotspur",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-brennan-johnson-0-c5662e7b-9051-497f-be0a-0e48a5b2e6f0.webp",
+    "generic": false
+  },
+  {
+    "slug": "mohammed-kudus",
+    "name": "Mohammed Kudus",
+    "team": "Tottenham Hotspur",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-mohammed-kudus-0-5bc0be7a-0016-48f6-837f-d7de2926d963.webp",
+    "generic": false
+  },
+  {
+    "slug": "bryan-mbeumo",
+    "name": "Bryan Mbeumo",
+    "team": "Manchester United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-bryan-mbeumo-0-48b2a593-6935-4de4-9213-ad660e02aa06.webp",
+    "generic": false
+  },
+  {
+    "slug": "matheus-cunha",
+    "name": "Matheus Cunha",
+    "team": "Manchester United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-matheus-cunha-0-9540bff1-7cf1-4565-83a5-b9096239c29a.webp",
+    "generic": false
+  },
+  {
+    "slug": "benjamin-sesko",
+    "name": "Benjamin Šeško",
+    "team": "Manchester United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-benjamin-sesko-0-0c915baa-1baf-40fe-b099-8867cbdbc631.webp",
+    "generic": false
+  },
+  {
+    "slug": "lisandro-martinez",
+    "name": "Lisandro Martínez",
+    "team": "Manchester United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-generic-argentina-centreback-2-0-a2f8664c-82d9-4532-976d-efce9f3af155.webp",
+    "generic": true
+  },
+  {
+    "slug": "amad-diallo",
+    "name": "Amad Diallo",
+    "team": "Manchester United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-amad-diallo-0-f514af0d-e195-4518-92f4-e145578f3517.webp",
+    "generic": false
+  },
+  {
+    "slug": "kobbie-mainoo",
+    "name": "Kobbie Mainoo",
+    "team": "Manchester United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-kobbie-mainoo-0-754253ce-df0e-4e9a-857e-260e78cd11de.webp",
+    "generic": false
+  },
+  {
+    "slug": "jarrod-bowen",
+    "name": "Jarrod Bowen",
+    "team": "West Ham United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-jarrod-bowen-0-5b8901eb-903c-41c0-a8fb-e3a4539d9bab.webp",
+    "generic": false
+  },
+  {
+    "slug": "lucas-paqueta",
+    "name": "Lucas Paquetá",
+    "team": "West Ham United",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-lucas-paqueta-0-b77966cb-1fa3-47b0-beb3-7bc0c72ddd01.webp",
+    "generic": false
+  },
+  {
+    "slug": "jordan-pickford",
+    "name": "Jordan Pickford",
+    "team": "Everton",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-jordan-pickford-0-78b594c8-f810-491b-a719-2b24a87a1903.webp",
+    "generic": false
+  },
+  {
+    "slug": "arda-guler",
+    "name": "Arda Güler",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-arda-guler-0-69750e09-e2ab-41a3-8b02-04e6bd6be366.webp",
+    "generic": false
+  },
+  {
+    "slug": "endrick",
+    "name": "Endrick",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-endrick-0-ff979f45-3448-45ec-9e1b-f3c2cbf7a3f8.webp",
+    "generic": false
+  },
+  {
+    "slug": "brahim-diaz",
+    "name": "Brahim Díaz",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-brahim-diaz-0-95ba7b2a-26dd-4f0d-b454-d560a09205b9.webp",
+    "generic": false
+  },
+  {
+    "slug": "eder-militao",
+    "name": "Éder Militão",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-eder-militao-0-24ac904c-d199-46df-aad9-cafcea3dc286.webp",
+    "generic": false
+  },
+  {
+    "slug": "david-alaba",
+    "name": "David Alaba",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-david-alaba-0-b5bf66e8-2125-4c8b-bc6f-2671200d209b.webp",
+    "generic": false
+  },
+  {
+    "slug": "dean-huijsen",
+    "name": "Dean Huijsen",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-dean-huijsen-0-39cddac1-8d3b-4403-8021-137f1482bff5.webp",
+    "generic": false
+  },
+  {
+    "slug": "franco-mastantuono",
+    "name": "Franco Mastantuono",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-franco-mastantuono-0-26896d70-a72b-428e-8456-da8addf3645a.webp",
+    "generic": false
+  },
+  {
+    "slug": "marcus-rashford",
+    "name": "Marcus Rashford",
+    "team": "Barcelona",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-marcus-rashford-0-b6fc5592-9580-456e-a0ed-f7f68843b9aa.webp",
+    "generic": false
+  },
+  {
+    "slug": "isco",
+    "name": "Isco",
+    "team": "Real Betis",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-isco-0-a95ec779-6850-40a5-8684-fe84672839f4.webp",
+    "generic": false
+  },
+  {
+    "slug": "antony",
+    "name": "Antony",
+    "team": "Real Betis",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-real-betis-winger-7-0-ac00e237-9564-4a3d-999a-5b9f4c0a561c.webp",
+    "generic": true
+  },
+  {
+    "slug": "alex-baena",
+    "name": "Álex Baena",
+    "team": "Atlético Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-alex-baena-0-d79f5713-f625-43cd-bb90-e1680fd2a404.webp",
+    "generic": false
+  },
+  {
+    "slug": "koke",
+    "name": "Koke",
+    "team": "Atlético Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-koke-0-fc2e8efd-e032-4d50-b2d1-2fb06786aacd.webp",
+    "generic": false
+  },
+  {
+    "slug": "jose-maria-gimenez",
+    "name": "José María Giménez",
+    "team": "Atlético Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-jose-maria-gimenez-0-a19158bf-ffe9-478e-85b6-053789d4ae34.webp",
+    "generic": false
+  },
+  {
+    "slug": "takefusa-kubo",
+    "name": "Takefusa Kubo",
+    "team": "Real Sociedad",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-takefusa-kubo-0-f462061f-2416-48f2-b657-822d4fd66a02.webp",
+    "generic": false
+  },
+  {
+    "slug": "mikel-oyarzabal",
+    "name": "Mikel Oyarzabal",
+    "team": "Real Sociedad",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-mikel-oyarzabal-0-466851ce-5417-4fda-bafe-5ef1e04d5ecd.webp",
+    "generic": false
+  },
+  {
+    "slug": "inaki-williams",
+    "name": "Iñaki Williams",
+    "team": "Athletic Club",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-inaki-williams-0-f8d19c50-a615-4471-82c9-f1f228b0d277.webp",
+    "generic": false
+  },
+  {
+    "slug": "iago-aspas",
+    "name": "Iago Aspas",
+    "team": "Celta Vigo",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-iago-aspas-0-567f302d-cf9d-4842-a18c-9ef10a5fb42f.webp",
+    "generic": false
+  },
+  {
+    "slug": "gerard-moreno",
+    "name": "Gerard Moreno",
+    "team": "Villarreal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-villarreal-striker-7-0-e9eaa70c-55d7-42b0-a48f-4d85864ebb56.webp",
+    "generic": true
+  },
+  {
+    "slug": "kevin-de-bruyne",
+    "name": "Kevin De Bruyne",
+    "team": "Napoli",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-kevin-de-bruyne-0-cb0bdcb1-cdcc-42a2-86f6-e55f216ddcb2.webp",
+    "generic": false
+  },
+  {
+    "slug": "scott-mctominay",
+    "name": "Scott McTominay",
+    "team": "Napoli",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-scott-mctominay-0-759c0bd8-c512-4363-828f-4d3c9eadc844.webp",
+    "generic": false
+  },
+  {
+    "slug": "romelu-lukaku",
+    "name": "Romelu Lukaku",
+    "team": "Napoli",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-romelu-lukaku-0-db432469-2eb9-4572-a443-62a851a8ae6e.webp",
+    "generic": false
+  },
+  {
+    "slug": "rasmus-hojlund",
+    "name": "Rasmus Højlund",
+    "team": "Napoli",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-napoli-striker-19-0-6739dac1-2668-4ccc-b417-1819c72b95a5.webp",
+    "generic": true
+  },
+  {
+    "slug": "lautaro-martinez",
+    "name": "Lautaro Martínez",
+    "team": "Inter Milan",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-lautaro-martinez-0-aa834e63-da2d-4d7d-9307-f43285f869b2.webp",
+    "generic": false
+  },
+  {
+    "slug": "nicolo-barella",
+    "name": "Nicolò Barella",
+    "team": "Inter Milan",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-nicolo-barella-0-8027709a-2c53-4d8b-be2d-70718e8997f1.webp",
+    "generic": false
+  },
+  {
+    "slug": "hakan-calhanoglu",
+    "name": "Hakan Çalhanoğlu",
+    "team": "Inter Milan",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-hakan-calhanoglu-0-076be970-bc26-4322-b077-ed589229883b.webp",
+    "generic": false
+  },
+  {
+    "slug": "alessandro-bastoni",
+    "name": "Alessandro Bastoni",
+    "team": "Inter Milan",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-alessandro-bastoni-0-235f231f-de03-4908-a5a4-28b2fd6729ad.webp",
+    "generic": false
+  },
+  {
+    "slug": "federico-dimarco",
+    "name": "Federico Dimarco",
+    "team": "Inter Milan",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-federico-dimarco-0-10c6216f-f5ad-43da-a591-2e724fb6559e.webp",
+    "generic": false
+  },
+  {
+    "slug": "denzel-dumfries",
+    "name": "Denzel Dumfries",
+    "team": "Inter Milan",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-denzel-dumfries-0-eda78950-36f6-40e2-97b2-8f9b26f46b52.webp",
+    "generic": false
+  },
+  {
+    "slug": "rafael-leao",
+    "name": "Rafael Leão",
+    "team": "AC Milan",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-rafael-leao-0-c0758c46-70e5-4f96-a03e-431e46f7e0ec.webp",
+    "generic": false
+  },
+  {
+    "slug": "christian-pulisic",
+    "name": "Christian Pulisic",
+    "team": "AC Milan",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-christian-pulisic-0-91ad7ce7-8cff-4568-8641-2225dab4da8d.webp",
+    "generic": false
+  },
+  {
+    "slug": "luka-modric",
+    "name": "Luka Modrić",
+    "team": "AC Milan",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-luka-modric-0-a377aa33-fbde-4b02-8608-9cb4e7d6c1e4.webp",
+    "generic": false
+  },
+  {
+    "slug": "dusan-vlahovic",
+    "name": "Dušan Vlahović",
+    "team": "Juventus",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-dusan-vlahovic-0-58c7dfa7-280d-4563-9452-aa7536377c32.webp",
+    "generic": false
+  },
+  {
+    "slug": "kenan-yildiz",
+    "name": "Kenan Yıldız",
+    "team": "Juventus",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-kenan-yildiz-0-48a321b3-7c33-416b-9e0a-0aa54b98d1a5.webp",
+    "generic": false
+  },
+  {
+    "slug": "jonathan-david",
+    "name": "Jonathan David",
+    "team": "Juventus",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-jonathan-david-0-60188e0f-862b-4697-9a3f-2289a3257451.webp",
+    "generic": false
+  },
+  {
+    "slug": "paulo-dybala",
+    "name": "Paulo Dybala",
+    "team": "Roma",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-paulo-dybala-0-ed9a41c1-6233-4d75-8d84-f2af5e06c557.webp",
+    "generic": false
+  },
+  {
+    "slug": "artem-dovbyk",
+    "name": "Artem Dovbyk",
+    "team": "Roma",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-artem-dovbyk-0-4dd42afb-7fcc-418d-aa9b-becd271495fe.webp",
+    "generic": false
+  },
+  {
+    "slug": "jamal-musiala",
+    "name": "Jamal Musiala",
+    "team": "Bayern Munich",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-bayern-playmaker-10-0-2dd79532-b6bf-4638-8def-3c2971ca65da.webp",
+    "generic": true
+  },
+  {
+    "slug": "joshua-kimmich",
+    "name": "Joshua Kimmich",
+    "team": "Bayern Munich",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-joshua-kimmich-0-956325d3-b712-44b2-82fb-8445f4ee82a1.webp",
+    "generic": false
+  },
+  {
+    "slug": "luis-diaz",
+    "name": "Luis Díaz",
+    "team": "Bayern Munich",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-luis-diaz-0-a4d6ad38-46ed-4432-bd97-8a9aefcb7c54.webp",
+    "generic": false
+  },
+  {
+    "slug": "alphonso-davies",
+    "name": "Alphonso Davies",
+    "team": "Bayern Munich",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-alphonso-davies-0-15b622da-f4aa-4c83-bd71-6f4cf58d10ab.webp",
+    "generic": false
+  },
+  {
+    "slug": "dayot-upamecano",
+    "name": "Dayot Upamecano",
+    "team": "Bayern Munich",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-dayot-upamecano-0-b2970692-680c-41d3-b1b1-7f3485d1df59.webp",
+    "generic": false
+  },
+  {
+    "slug": "jonathan-tah",
+    "name": "Jonathan Tah",
+    "team": "Bayern Munich",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-jonathan-tah-0-912e488e-2c66-4d03-98c5-85c57ede6cae.webp",
+    "generic": false
+  },
+  {
+    "slug": "leon-goretzka",
+    "name": "Leon Goretzka",
+    "team": "Bayern Munich",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-leon-goretzka-0-8511b608-12d6-45c9-a60b-4b0ef933e382.webp",
+    "generic": false
+  },
+  {
+    "slug": "serge-gnabry",
+    "name": "Serge Gnabry",
+    "team": "Bayern Munich",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-serge-gnabry-0-342311f1-29bd-4135-aaba-dc38d72d7fb1.webp",
+    "generic": false
+  },
+  {
+    "slug": "manuel-neuer",
+    "name": "Manuel Neuer",
+    "team": "Bayern Munich",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-manuel-neuer-0-2f735653-a75f-4cf8-a656-875835fba348.webp",
+    "generic": false
+  },
+  {
+    "slug": "patrik-schick",
+    "name": "Patrik Schick",
+    "team": "Bayer Leverkusen",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-patrik-schick-0-f046c191-88e6-44f6-b7b7-57e2fde5d0a7.webp",
+    "generic": false
+  },
+  {
+    "slug": "alex-grimaldo",
+    "name": "Álex Grimaldo",
+    "team": "Bayer Leverkusen",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-alex-grimaldo-0-5d43d733-2e94-40e8-93a1-5cdf6d72d059.webp",
+    "generic": false
+  },
+  {
+    "slug": "serhou-guirassy",
+    "name": "Serhou Guirassy",
+    "team": "Borussia Dortmund",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-serhou-guirassy-0-e411a3c8-24b1-40c9-ab16-612d4499ff3d.webp",
+    "generic": false
+  },
+  {
+    "slug": "desire-doue",
+    "name": "Désiré Doué",
+    "team": "Paris Saint-Germain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-desire-doue-0-e8fb1931-e8f5-4416-8d7d-da38e1ad495b.webp",
+    "generic": false
+  },
+  {
+    "slug": "warren-zaire-emery",
+    "name": "Warren Zaïre-Emery",
+    "team": "Paris Saint-Germain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-warren-zaire-emery-0-26d619fd-cd71-48b5-9d8e-bdd2639189da.webp",
+    "generic": false
+  },
+  {
+    "slug": "khvicha-kvaratskhelia",
+    "name": "Khvicha Kvaratskhelia",
+    "team": "Paris Saint-Germain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-khvicha-kvaratskhelia-0-a430fac7-62e4-4adc-a1fe-3fe721945c29.webp",
+    "generic": false
+  },
+  {
+    "slug": "fabian-ruiz",
+    "name": "Fabián Ruiz",
+    "team": "Paris Saint-Germain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-fabian-ruiz-0-47e7d2ec-b9e0-4373-83df-ada464efca94.webp",
+    "generic": false
+  },
+  {
+    "slug": "marquinhos",
+    "name": "Marquinhos",
+    "team": "Paris Saint-Germain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-marquinhos-0-e14751ea-a9cb-4638-90a7-1a664a679ca7.webp",
+    "generic": false
+  },
+  {
+    "slug": "willian-pacho",
+    "name": "Willian Pacho",
+    "team": "Paris Saint-Germain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-willian-pacho-0-43eb09e3-f735-461c-8e26-a0749569c613.webp",
+    "generic": false
+  },
+  {
+    "slug": "lucas-chevalier",
+    "name": "Lucas Chevalier",
+    "team": "Paris Saint-Germain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-lucas-chevalier-0-4b073702-f007-4d4e-8881-ca640551d9f9.webp",
+    "generic": false
+  },
+  {
+    "slug": "goncalo-ramos",
+    "name": "Gonçalo Ramos",
+    "team": "Paris Saint-Germain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-goncalo-ramos-0-57258735-de19-44a5-8001-343ad2164de2.webp",
+    "generic": false
+  },
+  {
+    "slug": "mason-greenwood",
+    "name": "Mason Greenwood",
+    "team": "Marseille",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-mason-greenwood-0-4dc1fa95-59f1-45c6-93f2-1ff056b8c539.webp",
+    "generic": false
+  },
+  {
+    "slug": "pierre-emerick-aubameyang",
+    "name": "Pierre-Emerick Aubameyang",
+    "team": "Marseille",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-pierre-emerick-aubameyang-0-c785d02b-9e3d-4fe2-a5d6-e0acac638397.webp",
+    "generic": false
+  },
+  {
+    "slug": "corentin-tolisso",
+    "name": "Corentin Tolisso",
+    "team": "Lyon",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-corentin-tolisso-0-4896b0c1-fc71-431e-a8c6-dfb8c860fb66.webp",
+    "generic": false
+  },
+  {
+    "slug": "malick-fofana",
+    "name": "Malick Fofana",
+    "team": "Lyon",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-malick-fofana-0-f44333b4-7860-4df0-bf85-8cb614969857.webp",
+    "generic": false
+  },
+  {
+    "slug": "neymar",
+    "name": "Neymar",
+    "team": "Santos",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-neymar-0-8c7e208a-f0b0-4716-83ea-3d60b023a692.webp",
+    "generic": false
+  },
+  {
+    "slug": "luis-suarez",
+    "name": "Luis Suárez",
+    "team": "Inter Miami",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-luis-suarez-0-af699c44-2c68-4756-9d02-947e84eeb82a.webp",
+    "generic": false
+  },
+  {
+    "slug": "jordi-alba",
+    "name": "Jordi Alba",
+    "team": "Inter Miami",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-jordi-alba-0-7599de4b-c195-4d65-823e-f3af720c14c7.webp",
+    "generic": false
+  },
+  {
+    "slug": "angel-di-maria",
+    "name": "Ángel Di María",
+    "team": "Rosario Central",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-angel-di-maria-0-0532ebb8-da89-48c2-8ecd-32c1d7f9a539.webp",
+    "generic": false
+  },
+  {
+    "slug": "edinson-cavani",
+    "name": "Edinson Cavani",
+    "team": "Boca Juniors",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-edinson-cavani-0-07bae23a-5f72-46f3-8316-36dd3d7a2db5.webp",
+    "generic": false
+  },
+  {
+    "slug": "thomas-muller",
+    "name": "Thomas Müller",
+    "team": "Vancouver Whitecaps",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-thomas-muller-0-1d31c4f7-7bfa-4153-914b-86f808ef1be3.webp",
+    "generic": false
+  },
+  {
+    "slug": "sergio-ramos",
+    "name": "Sergio Ramos",
+    "team": "Monterrey",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-sergio-ramos-0-d2890173-1e8b-4ec3-82b7-f91b1e47b552.webp",
+    "generic": false
+  },
+  {
+    "slug": "sadio-mane",
+    "name": "Sadio Mané",
+    "team": "Al Nassr",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-sadio-mane-0-15069465-38b0-4a63-87d1-83452a4a5d51.webp",
+    "generic": false
+  },
+  {
+    "slug": "karim-benzema",
+    "name": "Karim Benzema",
+    "team": "Al Ittihad",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-karim-benzema-0-27029a42-4d10-4a52-b3fd-acdde5360bfd.webp",
+    "generic": false
+  },
+  {
+    "slug": "riyad-mahrez",
+    "name": "Riyad Mahrez",
+    "team": "Al Ahli",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-riyad-mahrez-0-de641915-0e02-44b3-9ef9-1fe690851135.webp",
+    "generic": false
+  },
+  {
+    "slug": "ivan-toney",
+    "name": "Ivan Toney",
+    "team": "Al Ahli",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-ivan-toney-0-dd2bc07c-bc91-49ff-8ead-f85d29058235.webp",
+    "generic": false
+  },
+  {
+    "slug": "roberto-firmino",
+    "name": "Roberto Firmino",
+    "team": "Al Sadd",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-roberto-firmino-0-6c563cc1-4e15-4c73-a604-9771f8a34976.webp",
+    "generic": false
+  },
+  {
+    "slug": "victor-osimhen",
+    "name": "Victor Osimhen",
+    "team": "Galatasaray",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-victor-osimhen-0-7f35bbcb-ef24-415d-b722-98f94a25dd47.webp",
+    "generic": false
+  },
+  {
+    "slug": "mauro-icardi",
+    "name": "Mauro Icardi",
+    "team": "Galatasaray",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-mauro-icardi-0-3881dccf-6b3e-4499-99e1-62e680601835.webp",
+    "generic": false
+  },
+  {
+    "slug": "ilkay-gundogan",
+    "name": "İlkay Gündoğan",
+    "team": "Galatasaray",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-ilkay-gundogan-0-5e31646e-9a23-48a3-aecb-61780118639c.webp",
+    "generic": false
+  },
+  {
+    "slug": "leroy-sane",
+    "name": "Leroy Sané",
+    "team": "Galatasaray",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-leroy-sane-0-c4204ece-2997-4274-bc89-106d89e2f8fd.webp",
+    "generic": false
+  },
+  {
+    "slug": "youssef-en-nesyri",
+    "name": "Youssef En-Nesyri",
+    "team": "Fenerbahçe",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-youssef-en-nesyri-0-7a0d4165-bd52-4b5a-9962-2387cba9f21f.webp",
+    "generic": false
+  },
+  {
+    "slug": "ederson",
+    "name": "Ederson",
+    "team": "Fenerbahçe",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-ederson-0-2233c807-3a31-48e5-a083-8539deca2023.webp",
+    "generic": false
+  },
+  {
+    "slug": "david-de-gea",
+    "name": "David de Gea",
+    "team": "Fiorentina",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-david-de-gea-0-92b47558-63cd-4ce0-97a0-f0bab9cb0755.webp",
+    "generic": false
+  },
+  {
+    "slug": "moise-kean",
+    "name": "Moise Kean",
+    "team": "Fiorentina",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-moise-kean-0-e5af9c54-78ff-4b31-9cda-05d57fd095ec.webp",
+    "generic": false
+  },
+  {
+    "slug": "edin-dzeko",
+    "name": "Edin Džeko",
+    "team": "Fiorentina",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-edin-dzeko-0-36995a69-4045-40a5-9e90-1cf564e7cd36.webp",
+    "generic": false
+  },
+  {
+    "slug": "jamie-vardy",
+    "name": "Jamie Vardy",
+    "team": "Cremonese",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-jamie-vardy-0-9bf99a94-688f-4b9e-8372-2f6e229691c8.webp",
+    "generic": false
+  },
+  {
+    "slug": "ciro-immobile",
+    "name": "Ciro Immobile",
+    "team": "Bologna",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-ciro-immobile-0-92bce886-e4ff-403e-9701-387ac3e75242.webp",
+    "generic": false
+  },
+  {
+    "slug": "frenkie-de-jong",
+    "name": "Frenkie de Jong",
+    "team": "Barcelona",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-frenkie-de-jong-0-7d6a1b2c-54c2-4d6d-bf3b-6f7af8ec3f69.webp",
+    "generic": false
+  },
+  {
+    "slug": "viktor-gyokeres",
+    "name": "Viktor Gyökeres",
+    "team": "Arsenal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-viktor-gyokeres-0-ef26ccd7-9c2f-48bc-8578-510c8ce2f289.webp",
+    "generic": false
+  },
+  {
+    "slug": "joao-felix",
+    "name": "João Félix",
+    "team": "Al Nassr",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-joao-felix-0-f7446cc5-b1aa-4afc-9303-e37c25f7759c.webp",
+    "generic": false
+  },
+  {
+    "slug": "joao-cancelo",
+    "name": "João Cancelo",
+    "team": "Al Hilal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-joao-cancelo-0-ead229c1-21cc-473a-8e8f-c371d1dbae49.webp",
+    "generic": false
+  },
+  {
+    "slug": "theo-hernandez",
+    "name": "Theo Hernández",
+    "team": "Al Hilal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-theo-hernandez-0-2eaa1213-7986-47da-a149-0b36e94ed9b6.webp",
+    "generic": false
+  },
+  {
+    "slug": "darwin-nunez",
+    "name": "Darwin Núñez",
+    "team": "Al Hilal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-darwin-nunez-0-5e4699aa-a600-4a3e-a910-43488ab66567.webp",
+    "generic": false
+  },
+  {
+    "slug": "ruben-neves",
+    "name": "Rúben Neves",
+    "team": "Al Hilal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-ruben-neves-0-caed5ace-6211-4fa1-a9e1-2ab325a2ac01.webp",
+    "generic": false
+  },
+  {
+    "slug": "sergej-milinkovic-savic",
+    "name": "Sergej Milinković-Savić",
+    "team": "Al Hilal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-sergej-milinkovic-savic-0-3652571f-26ab-4ef8-b368-3d4f9fc99729.webp",
+    "generic": false
+  },
+  {
+    "slug": "kalidou-koulibaly",
+    "name": "Kalidou Koulibaly",
+    "team": "Al Hilal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-kalidou-koulibaly-0-6badc637-d175-4a2d-baf1-2725eaad30ff.webp",
+    "generic": false
+  },
+  {
+    "slug": "malcom",
+    "name": "Malcom",
+    "team": "Al Hilal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-malcom-0-be162c0d-e79d-4524-a1a6-16b617166272.webp",
+    "generic": false
+  },
+  {
+    "slug": "salem-al-dawsari",
+    "name": "Salem Al-Dawsari",
+    "team": "Al Hilal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-salem-al-dawsari-0-053ebae4-9456-49a9-a2bc-d67063b7c96d.webp",
+    "generic": false
+  },
+  {
+    "slug": "florian-wirtz",
+    "name": "Florian Wirtz",
+    "team": "Liverpool",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-florian-wirtz-0-34b5afd8-cc2f-42f9-a1bb-728371d97b1d.webp",
+    "generic": false
+  },
+  {
+    "slug": "jobe-bellingham",
+    "name": "Jobe Bellingham",
+    "team": "Borussia Dortmund",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-generic-dortmund-midfielder-7-0-373aaa5a-6bf4-4e3f-97df-975a02b57a20.webp",
+    "generic": true
+  },
+  {
+    "slug": "estevao",
+    "name": "Estêvão",
+    "team": "Chelsea",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-generic-chelsea-winger-41-0-708d7598-b0fb-43f6-9b01-9c94b1f27b18.webp",
+    "generic": true
+  },
+  {
+    "slug": "ethan-nwaneri",
+    "name": "Ethan Nwaneri",
+    "team": "Arsenal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-ethan-nwaneri-0-6caa060b-fec4-4fc5-925b-5a3620c173b2.webp",
+    "generic": false
+  },
+  {
+    "slug": "myles-lewis-skelly",
+    "name": "Myles Lewis-Skelly",
+    "team": "Arsenal",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-myles-lewis-skelly-0-f0a23f9d-6c03-4a62-bfdb-ac9df7d37a15.webp",
+    "generic": false
+  },
+  {
+    "slug": "geovany-quenda",
+    "name": "Geovany Quenda",
+    "team": "Sporting CP",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-geovany-quenda-0-4eb93feb-bee4-46a9-b125-cff25870b16f.webp",
+    "generic": false
+  },
+  {
+    "slug": "gareth-bale",
+    "name": "Gareth Bale",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-gareth-bale-0-5aadafd3-edf9-4018-b20f-9f89797ebc99.webp",
+    "generic": false
+  },
+  {
+    "slug": "eden-hazard",
+    "name": "Eden Hazard",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-eden-hazard-0-f53e1212-ed03-4dd7-b25f-9f8185bf545f.webp",
+    "generic": false
+  },
+  {
+    "slug": "mesut-ozil",
+    "name": "Mesut Özil",
+    "team": "Arsenal",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-mesut-ozil-0-d89594cb-17c5-42e7-80ca-e763d8e8b4ce.webp",
+    "generic": false
+  },
+  {
+    "slug": "toni-kroos",
+    "name": "Toni Kroos",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-toni-kroos-0-d5f6f7dc-fd05-4fb4-a941-e5956bb560d9.webp",
+    "generic": false
+  },
+  {
+    "slug": "marcelo",
+    "name": "Marcelo",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-generic-real-madrid-leftback-1-0-613bd2be-e237-4259-ba0a-625b6ef2fa87.webp",
+    "generic": true
+  },
+  {
+    "slug": "pepe",
+    "name": "Pepe",
+    "team": "Porto",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-generic-porto-centreback-3-0-d42eed9d-48d2-4dac-9fc8-d83dac14279e.webp",
+    "generic": true
+  },
+  {
+    "slug": "gonzalo-higuain",
+    "name": "Gonzalo Higuaín",
+    "team": "Inter Miami",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-gonzalo-higuain-0-dd9e42b3-894b-468f-a08e-e3ca78c52aa9.webp",
+    "generic": false
+  },
+  {
+    "slug": "robin-van-persie",
+    "name": "Robin van Persie",
+    "team": "Feyenoord",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-robin-van-persie-0-32f586a7-5f75-4784-aa3a-ac7827e93c71.webp",
+    "generic": false
+  },
+  {
+    "slug": "arjen-robben",
+    "name": "Arjen Robben",
+    "team": "Bayern Munich",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-arjen-robben-0-b0879f90-cfd6-45a4-a1f5-93fe59224b1c.webp",
+    "generic": false
+  },
+  {
+    "slug": "wesley-sneijder",
+    "name": "Wesley Sneijder",
+    "team": "Galatasaray",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-wesley-sneijder-0-f3d74119-5050-4647-a7c5-ff778a513507.webp",
+    "generic": false
+  },
+  {
+    "slug": "rafael-van-der-vaart",
+    "name": "Rafael van der Vaart",
+    "team": "Real Madrid",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-rafael-van-der-vaart-0-65a159df-d1a2-4392-b200-03a11984829d.webp",
+    "generic": false
+  },
+  {
+    "slug": "klaas-jan-huntelaar",
+    "name": "Klaas-Jan Huntelaar",
+    "team": "Ajax",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-klaas-jan-huntelaar-0-b63d4912-c1c0-46d8-8df5-71afa5fd38ea.webp",
+    "generic": false
+  },
+  {
+    "slug": "edwin-van-der-sar",
+    "name": "Edwin van der Sar",
+    "team": "Manchester United",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-edwin-van-der-sar-0-8c0ad35e-7c34-403d-85d3-5f992f4fc7ce.webp",
+    "generic": false
+  },
+  {
+    "slug": "clarence-seedorf",
+    "name": "Clarence Seedorf",
+    "team": "AC Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-clarence-seedorf-0-c4cea30d-ae0f-4795-a709-1b2ab3d3e5c4.webp",
+    "generic": false
+  },
+  {
+    "slug": "edgar-davids",
+    "name": "Edgar Davids",
+    "team": "Juventus",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-edgar-davids-0-ed2b228f-460a-47bd-adab-d56487fe24aa.webp",
+    "generic": false
+  },
+  {
+    "slug": "patrick-kluivert",
+    "name": "Patrick Kluivert",
+    "team": "Barcelona",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-patrick-kluivert-0-ea3b30c2-359e-4554-83a7-e900ceea62fa.webp",
+    "generic": false
+  },
+  {
+    "slug": "marc-overmars",
+    "name": "Marc Overmars",
+    "team": "Arsenal",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-marc-overmars-0-81d10d82-b6f3-4ed7-a5f4-c3dfdcb4fbcb.webp",
+    "generic": false
+  },
+  {
+    "slug": "michael-ballack",
+    "name": "Michael Ballack",
+    "team": "Chelsea",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-michael-ballack-0-6b6c4f57-0428-42f7-8dda-f1da7eaeddc3.webp",
+    "generic": false
+  },
+  {
+    "slug": "miroslav-klose",
+    "name": "Miroslav Klose",
+    "team": "Lazio",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-miroslav-klose-0-5afd81f7-d2a2-42a6-aaa0-6d0384d6464e.webp",
+    "generic": false
+  },
+  {
+    "slug": "philipp-lahm",
+    "name": "Philipp Lahm",
+    "team": "Bayern Munich",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-philipp-lahm-0-e5513697-6669-4cb2-a622-879ed60c07c4.webp",
+    "generic": false
+  },
+  {
+    "slug": "bastian-schweinsteiger",
+    "name": "Bastian Schweinsteiger",
+    "team": "Chicago Fire",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-bastian-schweinsteiger-0-46c3fbe0-3855-4037-a0a9-1a0ed66f9514.webp",
+    "generic": false
+  },
+  {
+    "slug": "lukas-podolski",
+    "name": "Lukas Podolski",
+    "team": "Górnik Zabrze",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-lukas-podolski-0-01f907fc-0be4-4418-a765-b9b48a159e73.webp",
+    "generic": false
+  },
+  {
+    "slug": "mario-gomez",
+    "name": "Mario Gómez",
+    "team": "VfB Stuttgart",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-mario-gomez-0-143cc75f-5d82-4518-9933-dc55768ec55a.webp",
+    "generic": false
+  },
+  {
+    "slug": "sami-khedira",
+    "name": "Sami Khedira",
+    "team": "Juventus",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-sami-khedira-0-f3617fdb-e15f-445a-997b-8c3ac2ce0523.webp",
+    "generic": false
+  },
+  {
+    "slug": "mario-gotze",
+    "name": "Mario Götze",
+    "team": "Eintracht Frankfurt",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-mario-gotze-0-3db62a44-5c84-43c2-b19c-f5f2b88a4b17.webp",
+    "generic": false
+  },
+  {
+    "slug": "mats-hummels",
+    "name": "Mats Hummels",
+    "team": "Roma",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-mats-hummels-0-a348309d-8ffd-4dfc-aa29-cf83f5c513e9.webp",
+    "generic": false
+  },
+  {
+    "slug": "emre-can",
+    "name": "Emre Can",
+    "team": "Borussia Dortmund",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-generic-dortmund-midfielder-23-0-454aebf7-c6e5-499c-b1aa-a33692ef9582.webp",
+    "generic": true
+  },
+  {
+    "slug": "marco-reus",
+    "name": "Marco Reus",
+    "team": "LA Galaxy",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-marco-reus-0-4918e9c7-1498-4af2-88f7-1c3232b6a048.webp",
+    "generic": false
+  },
+  {
+    "slug": "mario-mandzukic",
+    "name": "Mario Mandžukić",
+    "team": "AC Milan",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-mario-mandzukic-0-ca1942d4-7f11-4a75-9672-cc4a3ec108a9.webp",
+    "generic": false
+  },
+  {
+    "slug": "ivan-rakitic",
+    "name": "Ivan Rakitić",
+    "team": "Hajduk Split",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-ivan-rakitic-0-93294db7-f7f5-4baa-a6ca-9900c29899c9.webp",
+    "generic": false
+  },
+  {
+    "slug": "ivan-perisic",
+    "name": "Ivan Perišić",
+    "team": "PSV",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-generic-croatia-winger-4-0-f5e9a9f3-53f9-445e-9dcb-25e345d1346e.webp",
+    "generic": true
+  },
+  {
+    "slug": "mateo-kovacic",
+    "name": "Mateo Kovačić",
+    "team": "Manchester City",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-mateo-kovacic-0-a6127874-5ae0-4e82-9908-9fc6ea484f81.webp",
+    "generic": false
+  },
+  {
+    "slug": "marcelo-brozovic",
+    "name": "Marcelo Brozović",
+    "team": "Al Nassr",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-marcelo-brozovic-0-4de213c9-9b7a-4100-9c41-33c964783c7c.webp",
+    "generic": false
+  },
+  {
+    "slug": "ante-rebic",
+    "name": "Ante Rebić",
+    "team": "Hajduk Split",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-ante-rebic-0-5963d7dd-6b9f-4432-8cdd-752742b7b9d9.webp",
+    "generic": false
+  },
+  {
+    "slug": "andrej-kramaric",
+    "name": "Andrej Kramarić",
+    "team": "Hoffenheim",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-andrej-kramaric-0-72530c5c-657b-4500-9971-26f55a13873f.webp",
+    "generic": false
+  },
+  {
+    "slug": "bruno-petkovic",
+    "name": "Bruno Petković",
+    "team": "Dinamo Zagreb",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-bruno-petkovic-0-abd91faa-ad85-4cb4-94fd-17d4abd2e010.webp",
+    "generic": false
+  },
+  {
+    "slug": "nikola-vlasic",
+    "name": "Nikola Vlašić",
+    "team": "Torino",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-nikola-vlasic-0-667f9679-b932-4c9e-93d8-b628457d21a3.webp",
+    "generic": false
+  },
+  {
+    "slug": "mario-pasalic",
+    "name": "Mario Pašalić",
+    "team": "Atalanta",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-mario-pasalic-0-214f7bae-276a-4589-89e7-ea41d85e08c7.webp",
+    "generic": false
+  },
+  {
+    "slug": "josip-brekalo",
+    "name": "Josip Brekalo",
+    "team": "Real Oviedo",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-josip-brekalo-0-551d07be-7762-443d-8e5d-044f093e38d0.webp",
+    "generic": false
+  },
+  {
+    "slug": "luka-sucic",
+    "name": "Luka Sučić",
+    "team": "Real Sociedad",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-luka-sucic-0-7abf5f48-3227-4de7-85a5-1d7fe0d18da0.webp",
+    "generic": false
+  },
+  {
+    "slug": "mbappe",
+    "name": "Kylian Mbappé",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-mbappe-0-321f2dfa-5e3e-44d7-93d9-b35fe307b2c9.webp",
+    "generic": false
+  },
+  {
+    "slug": "vinicius-jr",
+    "name": "Vinícius Júnior",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-vinicius-jr-0-40fff21f-d9ba-4048-a351-86953ce5a8ed.webp",
+    "generic": false
+  },
+  {
+    "slug": "bellingham",
+    "name": "Jude Bellingham",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-bellingham-0-24c7bb1d-4b1b-4c30-87b3-3c8b39c688d9.webp",
+    "generic": false
+  },
+  {
+    "slug": "rodrygo",
+    "name": "Rodrygo",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-rodrygo-0-0bc954a9-6ad2-42d6-a5c1-e9e6f97dde90.webp",
+    "generic": false
+  },
+  {
+    "slug": "valverde",
+    "name": "Federico Valverde",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-valverde-0-e2ae6f55-f377-417a-be97-8b03f349df3b.webp",
+    "generic": false
+  },
+  {
+    "slug": "courtois",
+    "name": "Thibaut Courtois",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-courtois-0-c49f5029-99e3-4598-b37f-d50ddfd144cd.webp",
+    "generic": false
+  },
+  {
+    "slug": "rudiger",
+    "name": "Antonio Rüdiger",
+    "team": "Real Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-rudiger-0-8a317292-89a8-490b-b3f5-e17f9aead565.webp",
+    "generic": false
+  },
+  {
+    "slug": "yamal",
+    "name": "Lamine Yamal",
+    "team": "Barcelona",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-yamal-0-ad5f031a-67ed-4f16-a985-e5f5843d8ca8.webp",
+    "generic": false
+  },
+  {
+    "slug": "lewandowski",
+    "name": "Robert Lewandowski",
+    "team": "Barcelona",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-lewandowski-0-f30a68cd-5d18-4e9e-9e76-540eea454a70.webp",
+    "generic": false
+  },
+  {
+    "slug": "pedri",
+    "name": "Pedri",
+    "team": "Barcelona",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-pedri-0-29bb9b47-d5db-47e5-83d4-aaf43de1b8e6.webp",
+    "generic": false
+  },
+  {
+    "slug": "barcelona-winger-11",
+    "name": "Raphinha",
+    "team": "Barcelona",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-barcelona-winger-11-0-5911352f-632a-478a-be51-74033c9179fb.webp",
+    "generic": true
+  },
+  {
+    "slug": "gavi",
+    "name": "Gavi",
+    "team": "Barcelona",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-gavi-0-83f70722-e2bf-4390-a4c1-a73c5ee3d2ea.webp",
+    "generic": false
+  },
+  {
+    "slug": "ter-stegen",
+    "name": "Marc-André ter Stegen",
+    "team": "Barcelona",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-ter-stegen-0-d0f1ebfb-0a8d-49f8-a745-29ea2882f928.webp",
+    "generic": false
+  },
+  {
+    "slug": "kounde",
+    "name": "Jules Koundé",
+    "team": "Barcelona",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-kounde-0-a3a5e5ee-69a0-4d45-8eac-4c4c136683dd.webp",
+    "generic": false
+  },
+  {
+    "slug": "dembele",
+    "name": "Ousmane Dembélé",
+    "team": "PSG",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-dembele-0-78f3be64-d3e5-41a1-9600-34da4346e4e6.webp",
+    "generic": false
+  },
+  {
+    "slug": "hakimi",
+    "name": "Achraf Hakimi",
+    "team": "PSG",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-hakimi-0-84fb2b10-b714-4354-a890-9acc2a975195.webp",
+    "generic": false
+  },
+  {
+    "slug": "vitinha",
+    "name": "Vitinha",
+    "team": "PSG",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-vitinha-0-cf03a038-9ad2-4360-b60a-fdbc92e69ed6.webp",
+    "generic": false
+  },
+  {
+    "slug": "donnarumma",
+    "name": "Gianluigi Donnarumma",
+    "team": "PSG",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-donnarumma-0-02f86850-892c-47d3-94b4-9f87a08ca0a4.webp",
+    "generic": false
+  },
+  {
+    "slug": "barcola",
+    "name": "Bradley Barcola",
+    "team": "PSG",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-barcola-0-8f2fc10b-328f-4f9a-92f1-15ccf5941c64.webp",
+    "generic": false
+  },
+  {
+    "slug": "nuno-mendes",
+    "name": "Nuno Mendes",
+    "team": "PSG",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-nuno-mendes-0-8c71b8a8-4cba-48b9-8270-9af308e4f1b8.webp",
+    "generic": false
+  },
+  {
+    "slug": "joao-neves",
+    "name": "João Neves",
+    "team": "PSG",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-joao-neves-0-733ed2b4-6a0a-4d5c-ad0d-7e4f5285e548.webp",
+    "generic": false
+  },
+  {
+    "slug": "griezmann",
+    "name": "Antoine Griezmann",
+    "team": "Atlético Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-griezmann-0-314383c8-b670-4f76-9709-c8b7c774162a.webp",
+    "generic": false
+  },
+  {
+    "slug": "atletico-striker-19",
+    "name": "Julián Álvarez",
+    "team": "Atlético Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-atletico-striker-19-0-8a02a6ba-97dd-4f96-98d8-959524c37446.webp",
+    "generic": true
+  },
+  {
+    "slug": "oblak",
+    "name": "Jan Oblak",
+    "team": "Atlético Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-oblak-0-de26f3ba-4b66-4dcc-a7c1-1aadc229f335.webp",
+    "generic": false
+  },
+  {
+    "slug": "sorloth",
+    "name": "Alexander Sørloth",
+    "team": "Atlético Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-sorloth-0-0f2f9685-6998-4288-8ff7-33af172d12ed.webp",
+    "generic": false
+  },
+  {
+    "slug": "de-paul",
+    "name": "Rodrigo De Paul",
+    "team": "Atlético Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-de-paul-0-5b3b5443-bf13-47b7-9db6-fd32b444a0e3.webp",
+    "generic": false
+  },
+  {
+    "slug": "llorente",
+    "name": "Marcos Llorente",
+    "team": "Atlético Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-llorente-0-9e0e7b2b-898e-4845-8337-781466ebb9a8.webp",
+    "generic": false
+  },
+  {
+    "slug": "gallagher",
+    "name": "Conor Gallagher",
+    "team": "Atlético Madrid",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-gallagher-0-5e1c37f8-bb03-4e35-baea-d7b72fc6911b.webp",
+    "generic": false
+  },
+  {
+    "slug": "kane",
+    "name": "Harry Kane",
+    "team": "England",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-kane-0-250141af-b676-46db-98eb-2ebe99e8a0de.webp",
+    "generic": false
+  },
+  {
+    "slug": "saka",
+    "name": "Bukayo Saka",
+    "team": "England",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-saka-0-7427d6e7-5bbc-4e88-bf24-b68a45d08f9b.webp",
+    "generic": false
+  },
+  {
+    "slug": "foden",
+    "name": "Phil Foden",
+    "team": "England",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-foden-0-b350f507-7e0a-4879-ba7c-6bf8a8e86665.webp",
+    "generic": false
+  },
+  {
+    "slug": "rice",
+    "name": "Declan Rice",
+    "team": "England",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-rice-0-af1c20c9-ecdf-4b3a-b7bb-d63eb9bbef02.webp",
+    "generic": false
+  },
+  {
+    "slug": "palmer",
+    "name": "Cole Palmer",
+    "team": "England",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-palmer-0-ba1d6e3e-9139-4537-95de-17e319c7b6de.webp",
+    "generic": false
+  },
+  {
+    "slug": "alexander-arnold",
+    "name": "Trent Alexander-Arnold",
+    "team": "England",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-alexander-arnold-0-9de49cfa-7b45-47b2-89bb-f0b2b1a7b0ac.webp",
+    "generic": false
+  },
+  {
+    "slug": "stones",
+    "name": "John Stones",
+    "team": "England",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-stones-0-b2ea4feb-86c1-4f26-8096-6d52f4ef2a83.webp",
+    "generic": false
+  },
+  {
+    "slug": "saliba",
+    "name": "William Saliba",
+    "team": "France",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-saliba-0-d1c0df44-7d2e-427f-a400-45c24324559b.webp",
+    "generic": false
+  },
+  {
+    "slug": "tchouameni",
+    "name": "Aurélien Tchouaméni",
+    "team": "France",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-tchouameni-0-a69367cb-7fae-43a4-a6b6-41ea334c3fb8.webp",
+    "generic": false
+  },
+  {
+    "slug": "kante",
+    "name": "N'Golo Kanté",
+    "team": "France",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-kante-0-ce0fe1fe-cd52-450d-858b-f22ad4952188.webp",
+    "generic": false
+  },
+  {
+    "slug": "maignan",
+    "name": "Mike Maignan",
+    "team": "France",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-maignan-0-42feef0f-ff24-4c3f-bb7e-f0fb81dce005.webp",
+    "generic": false
+  },
+  {
+    "slug": "thuram",
+    "name": "Marcus Thuram",
+    "team": "France",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-thuram-0-be3a54c4-11e9-4879-b934-6559845140eb.webp",
+    "generic": false
+  },
+  {
+    "slug": "france-winger-12",
+    "name": "Michael Olise",
+    "team": "France",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-france-winger-12-0-dc476429-6b9f-4d14-8667-f3943977e303.webp",
+    "generic": true
+  },
+  {
+    "slug": "camavinga",
+    "name": "Eduardo Camavinga",
+    "team": "France",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-camavinga-0-0b0d284d-5e08-4738-8404-ce0958f28720.webp",
+    "generic": false
+  },
+  {
+    "slug": "spain-midfielder-16",
+    "name": "Rodri",
+    "team": "Spain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-spain-midfielder-16-0-ca0a1529-01bf-4edb-a8b0-68fcb9cb1ede.webp",
+    "generic": true
+  },
+  {
+    "slug": "olmo",
+    "name": "Dani Olmo",
+    "team": "Spain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-olmo-0-587efdc1-175e-4d17-a63d-2602f124c9a9.webp",
+    "generic": false
+  },
+  {
+    "slug": "nico-williams",
+    "name": "Nico Williams",
+    "team": "Spain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-nico-williams-0-92762fc3-8dd7-4fe6-a5d9-0e445058dc95.webp",
+    "generic": false
+  },
+  {
+    "slug": "morata",
+    "name": "Álvaro Morata",
+    "team": "Spain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-morata-0-1c793f42-bf60-4c81-a3b3-c6b8776acf28.webp",
+    "generic": false
+  },
+  {
+    "slug": "merino",
+    "name": "Mikel Merino",
+    "team": "Spain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-merino-0-60c571d1-ed16-4571-882e-6427bfda1ba4.webp",
+    "generic": false
+  },
+  {
+    "slug": "unai-simon",
+    "name": "Unai Simón",
+    "team": "Spain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-unai-simon-0-241405a6-5ad4-442f-8d0f-e4cb2d8105dd.webp",
+    "generic": false
+  },
+  {
+    "slug": "carvajal",
+    "name": "Dani Carvajal",
+    "team": "Spain",
+    "era": "Current",
+    "image": "/football-pokemon/media-generation-carvajal-0-f8d2607c-7922-4197-a790-954fbab41016.webp",
+    "generic": false
+  },
+  {
+    "slug": "ronaldo",
+    "name": "Cristiano Ronaldo",
+    "team": "Portugal",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-ronaldo-0-1b8e4d45-655d-4d54-bcfa-78f86b53a923.webp",
+    "generic": false
+  },
+  {
+    "slug": "messi",
+    "name": "Lionel Messi",
+    "team": "Argentina",
+    "era": "Legend",
+    "image": "/football-pokemon/media-generation-messi-0-7cbc4ba8-3326-49c2-944c-403f7a447cac.webp",
+    "generic": false
+  }
+]
