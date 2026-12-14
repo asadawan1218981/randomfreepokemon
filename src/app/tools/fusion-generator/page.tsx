@@ -7,13 +7,14 @@ import ToolShell from "@/components/tools/ToolShell";
 import FusionGeneratorClient from "./FusionGeneratorClient";
 
 export const metadata: Metadata = {
-  title: "Pokémon Fusion Generator | Fuse Two Pokémon",
+  title: "Pokémon Fusion Generator – Fuse Two Pokémon Free Online",
   description:
-    "Fuse any two Pokémon with the Pokémon Fusion Generator and see their combined design, types and stats. Try classic pairs or random fusions — free, no sign-up.",
+    "Fuse any two of 1,351 Pokémon and forms free online. See the new hybrid's name, types, abilities and stats instantly — no sign-up, no download.",
   alternates: { canonical: "/tools/fusion-generator" },
   openGraph: {
-    title: "Pokémon Fusion Generator | Fuse Two Pokémon",
-    description: "Fuse any two Pokémon with the Pokémon Fusion Generator and see their combined design, types and stats. Try classic pairs or random fusions — free, no sign-up.",
+    title: "Pokémon Fusion Generator – Fuse Two Pokémon Free Online",
+    description:
+      "Fuse any two of 1,351 Pokémon and forms free online. See the new hybrid's name, types, abilities and stats instantly — no sign-up, no download.",
     type: "website",
     url: "/tools/fusion-generator",
     siteName: "Random Pokémon Picker",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/fusion-generator.jpg`,
         width: 1200,
         height: 630,
-        alt: "Pokémon Fusion Generator | Fuse Two Pokémon",
+        alt: "Pokémon Fusion Generator – Fuse Two Pokémon Free Online",
       },
     ],
   },
@@ -33,11 +34,12 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/fusion-generator.jpg`,
         width: 1200,
         height: 630,
-        alt: "Pokémon Fusion Generator | Fuse Two Pokémon",
+        alt: "Pokémon Fusion Generator – Fuse Two Pokémon Free Online",
       },
     ],
-    title: "Pokémon Fusion Generator | Fuse Two Pokémon",
-    description: "Fuse any two Pokémon with the Pokémon Fusion Generator and see their combined design, types and stats. Try classic pairs or random fusions — free, no sign-up.",
+    title: "Pokémon Fusion Generator – Fuse Two Pokémon Free Online",
+    description:
+      "Fuse any two of 1,351 Pokémon and forms free online. See the new hybrid's name, types, abilities and stats instantly — no sign-up, no download.",
   },
   robots: { index: true, follow: true },
 };
@@ -46,36 +48,40 @@ const base = siteUrl.replace(/\/+$/, "");
 
 const FUSION_FAQS: { q: string; a: string }[] = [
   {
-    q: "How do I use the Fusion Generator?",
-    a: "Choose a Base Pokémon and a Secondary Pokémon, or press Random Fusion to pick both at once. The fusion appears in the middle with its name, types, abilities, height, weight and stats. The shuffle button above either side re-rolls just that Pokémon, and Swap switches the two.",
+    q: "What is a Pokemon fusion generator?",
+    a: "It is a free online tool that fuses any two Pokémon into one imaginary hybrid. Pick a Base Pokémon and a Secondary Pokémon, and the card displays both parents' official artwork side by side along with a mixed name, combined primary types, abilities, and weighted-average stats.",
   },
   {
-    q: "How do Pokémon fusions work?",
-    a: "A fusion blends two Pokémon into one imaginary hybrid. It takes its name from both parents, its types from their primary types, its abilities from both of them, and its size and stats from the average of the two. None of this exists in the games — it is pure fan fun.",
+    q: "How do I make a Pokemon fusion?",
+    a: "Pick a Base Pokémon and a Secondary Pokémon using the parent pickers, and the fusion updates immediately. Press Swap to switch their order for a different hybrid, or click Random Fusion for a surprise pairing.",
   },
   {
-    q: "How are a fusion's stats calculated?",
-    a: "Each stat is a weighted average of the two parents, leaning toward the base Pokémon (about 60/40), rounded to the nearest whole number. The three numbers beside each bar are the base parent's stat, the fusion's stat, and the secondary parent's stat.",
+    q: "Is this Pokemon fusion maker free?",
+    a: "Yes. Every fusion is free, with no sign-up and no download. It works in your browser on phone, tablet and computer.",
   },
   {
-    q: "Does the order of the two Pokémon matter?",
-    a: "Yes. The base Pokémon contributes the first half of the name, its hidden ability, and most of the stats; the secondary contributes the second half of the name and its primary type. Swap them and you get a different fusion.",
+    q: "What is the difference between a Pokemon combiner, merger and mixer?",
+    a: "Nothing — they are different names for the same idea. Whether you call it a combiner, merger, mixer or fuser, the tool merges two Pokémon into one hybrid with a new name, combined types, abilities, and blended stats.",
   },
   {
-    q: "Does it draw a fused picture?",
-    a: "No. The fusion card shows both parents' official artwork side by side — no new picture is drawn. The fusion itself is imaginary, so use the two artworks as a starting point for your own fan art.",
+    q: "Which generations can I fuse?",
+    a: "All 1,351 Pokémon and forms from Gen 1 to Gen 9, including Mega Evolutions, Gigantamax forms, and regional variants — giving you over a million possible combinations to try.",
   },
   {
-    q: "What does a fusion sound like?",
-    a: "Press Play Cry to hear the base Pokémon's cry. There is no mixed cry — a fusion's voice is left to your imagination.",
+    q: "Is this a Pokemon sprite splice generator too?",
+    a: "No — instead of splicing or recolouring sprites into a single image, the fusion card places both parents' official artwork side by side and calculates the hybrid's name, types, abilities, size, and stats in your browser. You can use the two artworks together as a starting point for fan art.",
   },
   {
-    q: "Which Pokémon can I fuse?",
-    a: "Any two Pokémon in the Pokédex, including alternate forms like Mega Evolutions, Gigantamax forms and regional variants. Pick any two and the fusion is made on the spot.",
+    q: "Where can I find more Pokemon fusions?",
+    a: "Press the Random Fusion button (or the re-roll button above either parent) to generate endless Pokémon fusions, or pick your own pair with the fusion generator. Every combination is free to try, as many times as you like.",
   },
   {
-    q: "How do I share a fusion?",
-    a: "Press Share to copy a link to your fusion. The link carries both Pokémon in the address (?pokemon-1= and ?pokemon-2=), so anyone opening it sees exactly the same fusion.",
+    q: "Is this a Pokemon fusion game?",
+    a: "It works like an interactive fusion game in your browser: choose two Pokémon, fuse them, then try to build a stronger or funnier hybrid than your friends. No download is needed to play.",
+  },
+  {
+    q: "Can I share my fusion?",
+    a: "Yes. Press Share to copy a direct link containing both Pokémon (?pokemon-1= and ?pokemon-2= in the URL), so anyone opening it sees the exact same hybrid.",
   },
 ];
 
@@ -111,7 +117,7 @@ const appJsonLd = {
     },
     {
       "@type": "WebPage",
-      name: "Pokémon Fusion Generator | Fuse Two Pokémon",
+      name: "Pokémon Fusion Generator – Fuse Two Pokémon Free Online",
       url: `${base}/tools/fusion-generator`,
     },
   ],
@@ -145,7 +151,7 @@ export default function FusionGeneratorPage({
 }) {
   return (
     <ToolShell
-      name="pokémon fusion generator"
+      name="pokemon fusion generator"
       description="Mix any two Pokémon into a brand-new hybrid — its own name, types, abilities and stats. Fan fun, not an official Pokémon."
     >
       <script
@@ -170,15 +176,61 @@ export default function FusionGeneratorPage({
         <FusionSection searchParams={searchParams} />
       </Suspense>
 
+      <section className="mx-auto mt-14 max-w-3xl space-y-10">
+        <div>
+          <h2 className="text-center text-2xl font-bold text-slate-900 sm:text-3xl dark:text-white">
+            How to Fuse Two Pokemon
+          </h2>
+          <p className="mt-2 text-center text-slate-600 dark:text-slate-300">
+            Select a Base Pokémon and a Secondary Pokémon from the two parent
+            pickers, and the hybrid updates instantly in the center card. Use
+            Swap to reverse which Pokémon leads the name and stats.
+          </p>
+        </div>
+
+        <div>
+          <h2 className="text-center text-2xl font-bold text-slate-900 sm:text-3xl dark:text-white">
+            Random Fusion — Surprise Pairings
+          </h2>
+          <p className="mt-2 text-center text-slate-600 dark:text-slate-300">
+            Click Random Fusion to roll two random entries from all 1,351
+            Pokémon and forms across Gen 1 to Gen 9, or use the re-roll button
+            above either slot to shuffle just one parent at a time.
+          </p>
+        </div>
+
+        <div>
+          <h2 className="text-center text-2xl font-bold text-slate-900 sm:text-3xl dark:text-white">
+            Fusion Pokemon Maker: Name, Types and Blended Stats
+          </h2>
+          <p className="mt-2 text-center text-slate-600 dark:text-slate-300">
+            Every fusion combines the first part of the Base Pokémon&apos;s
+            name with the second part of the Secondary Pokémon&apos;s name,
+            pairs their primary types, gathers their abilities, averages height
+            and weight, and blends stats with a 60/40 weighting toward the Base
+            Pokémon while showing both official artworks side by side.
+          </p>
+        </div>
+
+        <div>
+          <h2 className="text-center text-2xl font-bold text-slate-900 sm:text-3xl dark:text-white">
+            Pokemon Combiner and Merger — Same Tool, Every Name
+          </h2>
+          <p className="mt-2 text-center text-slate-600 dark:text-slate-300">
+            Whether you call it a Pokémon combiner, merger, mixer, or fuser,
+            everything runs right in your browser with instant Share links
+            (?pokemon-1= and ?pokemon-2=) and no sign-up required.
+          </p>
+        </div>
+      </section>
+
       <section className="mx-auto mt-14 max-w-3xl">
         <h2 className="text-center text-2xl font-bold text-slate-900 sm:text-3xl dark:text-white">
-          Fusion Generator: How It Works
+          Frequently Asked Questions
         </h2>
         <p className="mt-2 text-center text-slate-600 dark:text-slate-300">
           Mix any two Pokémon into a new one with its own name, types,
-          abilities and stats. Think of it as a Pokémon combiner: pick the
-          two parents, and the fusion takes its name, types and look from
-          both.
+          abilities and stats.
         </p>
         <div className="mt-6">
           <FaqAccordion faqs={FUSION_FAQS} />
@@ -194,19 +246,55 @@ export default function FusionGeneratorPage({
         </p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           <Link
-            href="/"
+            href="/tools/team-planner"
             className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-700 dark:bg-slate-900"
           >
             <div className="flex items-start gap-4">
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-xl dark:bg-blue-950">
-                🎲
+                🧩
               </span>
               <span>
                 <span className="block text-lg font-bold text-slate-900 dark:text-white">
-                  Random Pokémon Picker
+                  Team Planner
                 </span>
                 <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
-                  Roll a random team with the filters you choose.
+                  Build a team of six and check type coverage, weaknesses, and move synergy.
+                </span>
+              </span>
+            </div>
+          </Link>
+          <Link
+            href="/type-chart"
+            className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-700 dark:bg-slate-900"
+          >
+            <div className="flex items-start gap-4">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-xl dark:bg-blue-950">
+                📊
+              </span>
+              <span>
+                <span className="block text-lg font-bold text-slate-900 dark:text-white">
+                  Type Chart
+                </span>
+                <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
+                  Check strengths, weaknesses, resistances, and dual-type matchups.
+                </span>
+              </span>
+            </div>
+          </Link>
+          <Link
+            href="/games/smash-or-pass"
+            className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-700 dark:bg-slate-900"
+          >
+            <div className="flex items-start gap-4">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-xl dark:bg-blue-950">
+                💙
+              </span>
+              <span>
+                <span className="block text-lg font-bold text-slate-900 dark:text-white">
+                  Pokémon Smash or Pass
+                </span>
+                <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
+                  Swipe through Pokémon one card at a time and track your smash rate.
                 </span>
               </span>
             </div>

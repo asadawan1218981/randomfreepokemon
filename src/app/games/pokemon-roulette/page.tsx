@@ -8,13 +8,14 @@ import RouletteJourney from "./RouletteJourney";
 import { getPokemonBySlug } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Pokémon Roulette | Random Pokémon Picker",
+  title: "Pokemon Roulette – Spin the Wheel | Play Poke Roulette Game Free Online",
   description:
-    "Spin the Pokémon Roulette wheel to draw random Pokémon and battle them. Free, no sign-up — a quick game of pure chance in your browser.",
+    "Spin the Pokemon Roulette wheel free online and land on a random Pokemon from all 1,351. The classic poke roulette challenge — every spin is a surprise, no sign-up, no download.",
   alternates: { canonical: "/games/pokemon-roulette" },
   openGraph: {
-    title: "Pokémon Roulette | Random Pokémon Picker",
-    description: "Spin the Pokémon Roulette wheel to draw random Pokémon and battle them. Free, no sign-up — a quick game of pure chance in your browser.",
+    title: "Pokemon Roulette – Spin the Wheel | Play Poke Roulette Game Free Online",
+    description:
+      "Spin the Pokemon Roulette wheel free online and land on a random Pokemon from all 1,351. The classic poke roulette challenge — every spin is a surprise, no sign-up, no download.",
     type: "website",
     url: "/games/pokemon-roulette",
     siteName: "Random Pokémon Picker",
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/pokemon-roulette.jpg`,
         width: 1200,
         height: 630,
-        alt: "Pokémon Roulette | Random Pokémon Picker",
+        alt: "Pokemon Roulette – Spin the Wheel | Play Poke Roulette Game Free Online",
       },
     ],
   },
@@ -34,11 +35,12 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/pokemon-roulette.jpg`,
         width: 1200,
         height: 630,
-        alt: "Pokémon Roulette | Random Pokémon Picker",
+        alt: "Pokemon Roulette – Spin the Wheel | Play Poke Roulette Game Free Online",
       },
     ],
-    title: "Pokémon Roulette | Random Pokémon Picker",
-    description: "Spin the Pokémon Roulette wheel to draw random Pokémon and battle them. Free, no sign-up — a quick game of pure chance in your browser.",
+    title: "Pokemon Roulette – Spin the Wheel | Play Poke Roulette Game Free Online",
+    description:
+      "Spin the Pokemon Roulette wheel free online and land on a random Pokemon from all 1,351. The classic poke roulette challenge — every spin is a surprise, no sign-up, no download.",
   },
   robots: { index: true, follow: true },
 };
@@ -47,40 +49,24 @@ const base = siteUrl.replace(/\/+$/, "");
 
 const FAQS: { q: string; a: string }[] = [
   {
-    q: "How do you play Pokémon Roulette?",
-    a: "Pick a region and a trainer. A wheel picks your starter from the region's three starters, then every step of the journey is a spin: catching Pokémon, finding items, running into Team Rocket, and evolving your team. Between adventures you battle that region's eight gym leaders in order, then the Elite Four and the Champion. Win them all to become Champion — and your first adventure spin always finds a wild Pokémon, so you never face the first gym alone.",
+    q: "What is Pokemon Roulette?",
+    a: "A free online wheel game where every step of your Pokémon journey is decided by a spin. Pick a region and trainer, spin for your starter and wild catches, collect items, and battle gyms, the Elite Four, and the Champion — or use it for challenges and team runs.",
   },
   {
-    q: "How are battles decided?",
-    a: "Your team's power is compared with the opponent's power, with a small luck swing on top. If your effective power meets or beats theirs, you win. An X Attack adds 20% to your side and an X Defense takes 15% off theirs. Both powers are shown before every battle, so you always know the odds before you commit.",
+    q: "How many Pokemon are on the wheel?",
+    a: "The game draws from all 1,025 default-form Pokémon across Gen 1 to Gen 9 plus Alolan, Galarian, and Paldean regional forms in their matching regions (part of the 1,351-entry Pokédex), with a 1-in-128 chance for any catch to be shiny.",
   },
   {
-    q: "What is power?",
-    a: "Each team member's power is its base-stat total divided by 10, rounded, plus its level — so a Garchomp is worth more than a Magikarp, and a level 40 Pokémon is worth more than the same one at level 5. Add up all six team members for your team power. Catch strong Pokémon, level them up with adventure spins and Rare Candies, and evolve them to raise it.",
+    q: "Is this poke roulette free?",
+    a: "Yes, completely free with no sign-up and no download. Whether you call it poke roulette or pokeroulette, it runs in your browser on phone, tablet and computer.",
   },
   {
-    q: "What do the items do?",
-    a: "A Revive lets you retry a battle you just lost. A Rare Candy gives your lowest-level team member 5 levels. An X Attack makes your team power 20% higher in the next battle, and an X Defense makes the next opponent's power 15% lower. A Lucky Egg doubles the levels your team gains from the next 3 spins.",
+    q: "What can I use a random Pokemon wheel for?",
+    a: "Nuzlocke-style runs, team building, drawing challenges, or taking on each region's gym leaders, Elite Four, and Champion. Play a fresh random journey or test your luck on today's seeded Daily Run.",
   },
   {
-    q: "Can I choose anything, or is it all luck?",
-    a: "You make the big calls: which region to travel, which trainer to be, when to use your items, and which six Pokémon sit in your team — you can swap members with the PC box any time. The spins themselves, and the small luck swing inside battles, are pure roulette.",
-  },
-  {
-    q: "What happens after I become Champion?",
-    a: "A Champion screen celebrates your team, the win is recorded in your Stats tab, and you can start a fresh run in the same region or pick a new one. Every region has its own gym leaders, Elite Four and Champion to beat.",
-  },
-  {
-    q: "Are there regional forms and shinies?",
-    a: "Yes. Regional forms show up in their own region's catches — Alolan forms in Alola, Galarian forms in Galar, Paldean forms in Paldea. Shinies can appear on any catch, about 1 in 128 on this site (much kinder than the games), and are marked with a star.",
-  },
-  {
-    q: "Can I play the same run as other people?",
-    a: "The Daily Run is seeded by the calendar date, so everyone who plays it on the same day gets the same region and the same wheels. But there is no server and no shared leaderboard here, so your progress and statistics are yours alone — the Stats tab only ever shows your own runs.",
-  },
-  {
-    q: "Is my progress saved?",
-    a: "Yes — your run is saved in your browser's local storage, so you can close the page and pick up where you left off. Clearing your browser data erases it, and nothing about your run ever leaves your device.",
+    q: "Can I spin for a Pokemon type instead?",
+    a: "Pokémon Roulette spins for starters, catches, items, and battles across a full region journey. If you want to spin for a random Pokémon type instead, try the Pokémon Wheel tool's Type wheel tab, then build a team around whatever type it lands on.",
   },
 ];
 
@@ -117,7 +103,7 @@ const gameJsonLd = {
     },
     {
       "@type": "WebPage",
-      name: "Pokémon Roulette | Random Pokémon Picker",
+      name: "Pokemon Roulette – Spin the Wheel | Play Poke Roulette Game Free Online",
       url: `${base}/games/pokemon-roulette`,
     },
   ],
@@ -155,7 +141,7 @@ export default function RoulettePage() {
             ]}
           />
           <h1 className="mt-6 text-4xl font-extrabold lowercase tracking-tight text-slate-900 sm:text-5xl dark:text-white">
-            pokémon <span className="text-blue-600">roulette</span>
+            pokemon <span className="text-blue-600">roulette</span>
           </h1>
           <p className="mt-3 max-w-xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
             Spin for your starter, your catches and your luck — then take on 8 gyms, the Elite
@@ -194,9 +180,48 @@ export default function RoulettePage() {
         </Suspense>
       </div>
 
+      <section className="mx-auto mt-16 max-w-3xl space-y-10">
+        <div>
+          <h2 className="text-center text-3xl font-extrabold text-slate-900 dark:text-white">
+            How to Spin the Pokemon Wheel
+          </h2>
+          <p className="mt-3 text-center leading-relaxed text-slate-600 dark:text-slate-300">
+            Pick a region and trainer, then spin the wheel to claim your starter Pokémon. Every
+            adventure spin decides what happens next — wild catches, Rare Candies, X Attack and
+            X Defense items, Team Rocket encounters, or evolutions — before you battle each
+            region&apos;s Gym Leaders (or Island Kahunas), Elite Four (or Champion Cup), and
+            Champion.
+          </p>
+        </div>
+
+        <div>
+          <h2 className="text-center text-3xl font-extrabold text-slate-900 dark:text-white">
+            Random Pokemon Roulette — All Generations
+          </h2>
+          <p className="mt-3 text-center leading-relaxed text-slate-600 dark:text-slate-300">
+            Travel through every mainline region from Gen 1 Kanto to Gen 9 Paldea. Catches draw
+            from all 1,025 default-form species plus Alolan, Galarian, and Paldean regional forms
+            in their home regions (from the 1,351-entry Pokédex), with a 1-in-128 chance for any
+            catch to sparkle as a shiny.
+          </p>
+        </div>
+
+        <div>
+          <h2 className="text-center text-3xl font-extrabold text-slate-900 dark:text-white">
+            Pokemon Roulette Game Challenges to Try
+          </h2>
+          <p className="mt-3 text-center leading-relaxed text-slate-600 dark:text-slate-300">
+            Turn on Regional-only catches for an authentic single-region run, race the Daily Run
+            where everyone shares the same calendar-seeded region and wheels, or build Nuzlocke-style
+            teams across every generation without losing progress — your run saves automatically in
+            your browser.
+          </p>
+        </div>
+      </section>
+
       <section className="mt-16">
         <h2 className="text-center text-3xl font-extrabold text-slate-900 dark:text-white">
-          Pokémon Roulette: How to Play
+          Frequently Asked Questions
         </h2>
         <p className="mt-2 text-center text-slate-600 dark:text-slate-300">
           A whole Pokémon journey, decided one spin at a time.
@@ -247,18 +272,18 @@ export default function RoulettePage() {
             </span>
           </Link>
           <Link
-            href="/tools/pokemon-wheel"
+            href="/tools/fusion-generator"
             className="flex items-start gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
           >
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-2xl dark:bg-blue-950/50">
-              🎡
+              🧬
             </span>
             <span>
               <span className="block text-lg font-bold text-slate-900 dark:text-white">
-                Pokémon Wheel
+                Pokémon Fusion Generator
               </span>
               <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
-                Spin for one random Pokémon, a full team of six, or a random type.
+                Fuse any two Pokémon into one hybrid with a blended name, types, abilities and stats.
               </span>
             </span>
           </Link>

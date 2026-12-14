@@ -7,13 +7,14 @@ import SmashOrPassClient from "./SmashOrPassClient";
 import { getPokemonBySlug } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Pokémon Smash or Pass | Random Pokémon Picker",
+  title: "Smash or Pass – Play Free Online Pokemon Game | Rate All 1,351 Pokémon",
   description:
-    "Play Pokémon Smash or Pass — see a Pokémon, decide smash or pass, and keep swiping through all 1,351. Free, no sign-up, just for fun.",
+    "Play Pokemon Smash or Pass free online. Swipe through 1,351 Pokémon from every generation, tap Smash or Pass on each card, and see your smash rate and full lists at the end. No sign-up needed.",
   alternates: { canonical: "/games/smash-or-pass" },
   openGraph: {
-    title: "Pokémon Smash or Pass | Random Pokémon Picker",
-    description: "Play Pokémon Smash or Pass — see a Pokémon, decide smash or pass, and keep swiping through all 1,351. Free, no sign-up, just for fun.",
+    title: "Smash or Pass – Play Free Online Pokemon Game | Rate All 1,351 Pokémon",
+    description:
+      "Play Pokemon Smash or Pass free online. Swipe through 1,351 Pokémon from every generation, tap Smash or Pass on each card, and see your smash rate and full lists at the end. No sign-up needed.",
     type: "website",
     url: "/games/smash-or-pass",
     siteName: "Random Pokémon Picker",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/smash-or-pass.jpg`,
         width: 1200,
         height: 630,
-        alt: "Pokémon Smash or Pass | Random Pokémon Picker",
+        alt: "Smash or Pass – Play Free Online Pokemon Game | Rate All 1,351 Pokémon",
       },
     ],
   },
@@ -33,11 +34,12 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/smash-or-pass.jpg`,
         width: 1200,
         height: 630,
-        alt: "Pokémon Smash or Pass | Random Pokémon Picker",
+        alt: "Smash or Pass – Play Free Online Pokemon Game | Rate All 1,351 Pokémon",
       },
     ],
-    title: "Pokémon Smash or Pass | Random Pokémon Picker",
-    description: "Play Pokémon Smash or Pass — see a Pokémon, decide smash or pass, and keep swiping through all 1,351. Free, no sign-up, just for fun.",
+    title: "Smash or Pass – Play Free Online Pokemon Game | Rate All 1,351 Pokémon",
+    description:
+      "Play Pokemon Smash or Pass free online. Swipe through 1,351 Pokémon from every generation, tap Smash or Pass on each card, and see your smash rate and full lists at the end. No sign-up needed.",
   },
   robots: { index: true, follow: true },
 };
@@ -46,28 +48,32 @@ const base = siteUrl.replace(/\/+$/, "");
 
 const FAQS: { q: string; a: string }[] = [
   {
-    q: "How do you play Pokémon Smash or Pass?",
-    a: "Each card shows a Pokémon with its types and a dating-profile style bio. Swipe right, press Smash or tap the right arrow key to smash; swipe left, press Pass or tap the left arrow key to pass. Then the next card comes up.",
+    q: "What is Pokemon Smash or Pass?",
+    a: "A free online game where one Pokémon appears at a time with its types and dating-profile style bio, and you decide: Smash if you like it, Pass if you don't. Check the Stats tab any time to see your smash rate and both of your lists.",
   },
   {
-    q: "How do the community votes work?",
-    a: "Honestly, they don't exist on this site — there is no server here, so there are no shared vote totals to show. Every vote you cast is stored only in your own browser, and the percentages and leaderboards you see are built from your own votes. The original site shows community totals from all its players; this replica can't, because it has no backend.",
+    q: "How many Pokemon are in this smash or pass game?",
+    a: "All 1,025 default-form Pokémon species from Gen 1 to Gen 9, including Legendaries and Mythicals (Mega Evolutions, Gigantamax forms, and regional forms are excluded so each card shows the standard species). You can also filter the deck by generation and type in the Settings tab.",
   },
   {
-    q: "Which Pokémon are included?",
-    a: "Every default-form species from Generations 1–9 — all 1,025 of them, including Legendaries and Mythicals. Mega Evolutions, Gigantamax forms and regional forms are not in the deck; the card always shows the species' standard form.",
+    q: "Is this smash or pass website free?",
+    a: "Yes, completely free with no sign-up and no download. It works in your browser on phone, tablet and computer.",
   },
   {
-    q: "Can I play only certain generations or types?",
-    a: "Yes. Open the Settings tab and pick the generations and types you want — the deck reshuffles with only matching Pokémon. A Pokémon joins the deck when at least one of its types is picked, and you can reset to all generations and types any time.",
+    q: "Can I play with friends?",
+    a: "Yes. Take turns swiping on the same screen, or share your smash rate and compare lists to see whose taste is better.",
   },
   {
-    q: "What's on the leaderboard?",
-    a: "Your own leaderboards, on the Stats tab: your most smashed and most passed Pokémon, your most-smashed types, and your totals. They are built only from the votes on this device, so they grow as you play.",
+    q: "Does the game save my picks?",
+    a: "Your votes, smash rate, and full Smashed and Passed lists stay in your own browser's local storage, so you can come back and beat or review your previous picks any time.",
   },
   {
-    q: "Can I see every Pokémon I've smashed or passed?",
-    a: "Yes. The Stats tab lists every Pokémon you've smashed and every one you've passed, each with its vote count, and you can erase all your votes there with the Clear my votes button.",
+    q: "Can I build a Pokemon Smash or Pass tier list?",
+    a: "Yes. Your Smashed and Passed lists, top smashed types, and personal leaderboards in the Stats tab work as your own tier list — screenshot or share them and compare with friends to see who agrees with your picks.",
+  },
+  {
+    q: "Who made Pokemon Smash or Pass famous?",
+    a: "The game went viral after Markiplier played Smash or Pass with all Pokémon in a 2022 video. This free website lets you play the same challenge yourself, one card at a time.",
   },
 ];
 
@@ -104,7 +110,7 @@ const gameJsonLd = {
     },
     {
       "@type": "WebPage",
-      name: "Pokémon Smash or Pass | Random Pokémon Picker",
+      name: "Smash or Pass – Play Free Online Pokemon Game | Rate All 1,351 Pokémon",
       url: `${base}/games/smash-or-pass`,
     },
   ],
@@ -143,7 +149,7 @@ export default function SmashOrPassPage() {
             ]}
           />
           <h1 className="mt-6 text-4xl font-extrabold lowercase tracking-tight text-slate-900 sm:text-5xl dark:text-white">
-            <span className="text-blue-600">smash</span> or pass
+            pokemon <span className="text-blue-600">smash</span> or pass
           </h1>
           <p className="mt-3 max-w-xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
             Play the smash or pass game with Pokémon: swipe right to smash,
@@ -174,9 +180,44 @@ export default function SmashOrPassPage() {
         <SmashOrPassClient />
       </div>
 
+      <section className="mx-auto mt-16 max-w-3xl space-y-10">
+        <div>
+          <h2 className="text-center text-3xl font-extrabold text-slate-900 dark:text-white">
+            How to Play Smash or Pass Pokemon
+          </h2>
+          <p className="mt-3 text-center leading-relaxed text-slate-600 dark:text-slate-300">
+            Each card shows a Pokémon with its types, handle, and dating-profile style bio. Swipe
+            right, tap Smash, or press the right arrow key to smash; swipe left, tap Pass, or press
+            the left arrow key to pass and move straight to the next Pokémon.
+          </p>
+        </div>
+
+        <div>
+          <h2 className="text-center text-3xl font-extrabold text-slate-900 dark:text-white">
+            Every Generation in One Game — Gen 1 to Gen 9
+          </h2>
+          <p className="mt-3 text-center leading-relaxed text-slate-600 dark:text-slate-300">
+            The full deck covers all 1,025 default-form Pokémon species from Gen 1 to Gen 9,
+            including Legendaries and Mythicals. Want a themed challenge? Open the Settings tab to
+            filter the deck by generation or type and reshuffle on the spot.
+          </p>
+        </div>
+
+        <div>
+          <h2 className="text-center text-3xl font-extrabold text-slate-900 dark:text-white">
+            Your Smash Rate and Lists
+          </h2>
+          <p className="mt-3 text-center leading-relaxed text-slate-600 dark:text-slate-300">
+            Every vote saves in your browser so you can open the Stats tab at any time to see your
+            smash rate, your most-smashed types, personal leaderboards, and complete Smashed and
+            Passed lists.
+          </p>
+        </div>
+      </section>
+
       <section className="mt-16">
         <h2 className="text-center text-3xl font-extrabold text-slate-900 dark:text-white">
-          Pokémon Smash or Pass: How to Play
+          Frequently Asked Questions
         </h2>
         <p className="mt-2 text-center text-slate-600 dark:text-slate-300">
           Smash or pass Pokémon one swipe at a time, then see how your own
@@ -215,19 +256,19 @@ export default function SmashOrPassPage() {
             </div>
           </Link>
           <Link
-            href="/tools/pokemon-wheel"
+            href="/tools/fusion-generator"
             className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-700 dark:bg-slate-900"
           >
             <div className="flex items-start gap-4">
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-xl dark:bg-blue-950">
-                🎡
+                🧬
               </span>
               <span>
                 <span className="block text-lg font-bold text-slate-900 dark:text-white">
-                  Pokémon Wheel
+                  Pokémon Fusion Generator
                 </span>
                 <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
-                  Spin for one random Pokémon, a full team of six, or a random type.
+                  Try the Fusion Generator next — combine any two Pokémon into a hybrid with new stats and types.
                 </span>
               </span>
             </div>
