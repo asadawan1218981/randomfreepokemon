@@ -5,6 +5,9 @@ import type { PokemonEntry } from "./pokemon-types";
 export interface BlogPost {
   slug: string;
   title: string;
+  metaTitle?: string;
+  metaDescription?: string;
+  ogImage?: string;
   category: string;
   date: string; // YYYY-MM-DD
   readingMinutes: number;

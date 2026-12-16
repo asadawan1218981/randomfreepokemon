@@ -22,22 +22,26 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getPostBySlug(slug);
   if (!post) return { title: "Post not found — Blog" };
+  const metaTitle = post.metaTitle ?? `${post.title} — Blog`;
+  const ogTitle = post.metaTitle ?? post.title;
+  const description = post.metaDescription ?? post.excerpt;
+  const imageUrl = `${siteUrl.replace(/\/+$/, "")}${post.ogImage ?? `/og-images/${post.slug}.jpg`}`;
   return {
-    title: `${post.title} — Blog`,
-    description: post.excerpt,
+    title: metaTitle,
+    description,
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
-      title: post.title,
-      description: post.excerpt,
+      title: ogTitle,
+      description,
       type: "article",
       publishedTime: `${post.date}T00:00:00.000Z`,
       authors: [post.author],
       images: [
         {
-          url: `${siteUrl.replace(/\/+$/, "")}/og-images/${post.slug}.jpg`,
+          url: imageUrl,
           width: 1200,
           height: 630,
-          alt: post.title,
+          alt: ogTitle,
         },
       ],
     },
@@ -45,14 +49,14 @@ export async function generateMetadata({
       card: "summary_large_image",
       images: [
         {
-          url: `${siteUrl.replace(/\/+$/, "")}/og-images/${post.slug}.jpg`,
+          url: imageUrl,
           width: 1200,
           height: 630,
-          alt: post.title,
+          alt: ogTitle,
         },
       ],
-      title: post.title,
-      description: post.excerpt,
+      title: ogTitle,
+      description,
     },
     robots: { index: true, follow: true },
   };
@@ -101,8 +105,8 @@ export default async function BlogPostPage({
         "@type": "WebPage",
         "@id": `${base}/blog/${post.slug}`,
         url: `${base}/blog/${post.slug}`,
-        name: `${post.title} — Blog`,
-        description: post.excerpt,
+        name: post.metaTitle ?? `${post.title} — Blog`,
+        description: post.metaDescription ?? post.excerpt,
         datePublished: post.date,
         isPartOf: {
           "@type": "WebSite",

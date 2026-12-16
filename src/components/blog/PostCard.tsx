@@ -48,6 +48,20 @@ function styleFor(post: BlogPost) {
 }
 
 export function PostCover({ post }: { post: BlogPost }) {
+  if (post.ogImage) {
+    return (
+      <div className="aspect-[1200/630] w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
+        <img
+          src={post.ogImage}
+          alt={post.title}
+          width={1200}
+          height={630}
+          loading="lazy"
+          className="h-full w-full object-cover"
+        />
+      </div>
+    );
+  }
   const entries = coverEntries(post);
   const style = styleFor(post);
   return (
