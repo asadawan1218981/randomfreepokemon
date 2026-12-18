@@ -6,13 +6,13 @@ import FaqAccordion from "@/components/FaqAccordion";
 import RandomTypeGeneratorClient from "./RandomTypeGeneratorClient";
 
 export const metadata: Metadata = {
-  title: "Random Pokémon Type Generator | Random Pokémon Picker",
+  title: "Pokemon Random Type Generator – Spin a Type Free",
   description:
-    "Generate a random Pokémon type or dual-type combination with the Random Type Generator — for challenges, teams and playthroughs. Free, no sign-up.",
+    "Spin a random Pokemon type, or a pair of types, for your next team, challenge run or drawing prompt. Free random type generator, no sign-up.",
   alternates: { canonical: "/tools/random-type-generator" },
   openGraph: {
-    title: "Random Pokémon Type Generator | Random Pokémon Picker",
-    description: "Generate a random Pokémon type or dual-type combination with the Random Type Generator — for challenges, teams and playthroughs. Free, no sign-up.",
+    title: "Pokemon Random Type Generator – Spin a Type Free",
+    description: "Spin a random Pokemon type, or a pair of types, for your next team, challenge run or drawing prompt. Free random type generator, no sign-up.",
     type: "website",
     url: "/tools/random-type-generator",
     siteName: "Random Pokémon Picker",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/random-type-generator.jpg`,
         width: 1200,
         height: 630,
-        alt: "Random Pokémon Type Generator | Random Pokémon Picker",
+        alt: "Pokemon Random Type Generator – Spin a Type Free",
       },
     ],
   },
@@ -32,11 +32,11 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/random-type-generator.jpg`,
         width: 1200,
         height: 630,
-        alt: "Random Pokémon Type Generator | Random Pokémon Picker",
+        alt: "Pokemon Random Type Generator – Spin a Type Free",
       },
     ],
-    title: "Random Pokémon Type Generator | Random Pokémon Picker",
-    description: "Generate a random Pokémon type or dual-type combination with the Random Type Generator — for challenges, teams and playthroughs. Free, no sign-up.",
+    title: "Pokemon Random Type Generator – Spin a Type Free",
+    description: "Spin a random Pokemon type, or a pair of types, for your next team, challenge run or drawing prompt. Free random type generator, no sign-up.",
   },
   robots: { index: true, follow: true },
 };
@@ -102,7 +102,7 @@ const appJsonLd = {
     },
     {
       "@type": "WebPage",
-      name: "Random Pokémon Type Generator | Random Pokémon Picker",
+      name: "Pokemon Random Type Generator – Spin a Type Free",
       url: `${base}/tools/random-type-generator`,
     },
   ],
@@ -180,6 +180,24 @@ export default function RandomTypeGeneratorPage() {
                 </span>
                 <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
                   Draw random Pokémon with the filters you choose — type, generation, stats and more.
+                </span>
+              </span>
+            </div>
+          </Link>
+          <Link
+            href="/blog/random-pokemon-type-challenge-ideas"
+            className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-700 dark:bg-slate-900"
+          >
+            <div className="flex items-start gap-4">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-xl dark:bg-blue-950">
+                📖
+              </span>
+              <span>
+                <span className="block text-lg font-bold text-slate-900 dark:text-white">
+                  Random Type Challenge Ideas
+                </span>
+                <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
+                  One-type runs, gym leader challenges and drawing prompts.
                 </span>
               </span>
             </div>

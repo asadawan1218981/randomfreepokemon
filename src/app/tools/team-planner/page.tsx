@@ -5,13 +5,13 @@ import FaqAccordion from "@/components/FaqAccordion";
 import TeamPlannerClient from "./TeamPlannerClient";
 
 export const metadata: Metadata = {
-  title: "Pokémon Team Planner — Build & Analyze Your Team | Team Builder",
+  title: "Pokemon Team Planner – Check Coverage and Weaknesses Free",
   description:
-    "Build a Pokémon team of six with moves, abilities, items, EVs, IVs, nature and Tera Type. Check type defense and coverage, then export to Pokémon Showdown.",
+    "Build your team of six and check type coverage, weaknesses and balance before you battle. Free Pokemon team planner with Showdown export, no sign-up.",
   alternates: { canonical: "/tools/team-planner" },
   openGraph: {
-    title: "Pokémon Team Planner — Build & Analyze Your Team | Team Builder",
-    description: "Build a Pokémon team of six with moves, abilities, items, EVs, IVs, nature and Tera Type. Check type defense and coverage, then export to Pokémon Showdown.",
+    title: "Pokemon Team Planner – Check Coverage and Weaknesses Free",
+    description: "Build your team of six and check type coverage, weaknesses and balance before you battle. Free Pokemon team planner with Showdown export, no sign-up.",
     type: "website",
     url: "/tools/team-planner",
     siteName: "Random Pokémon Picker",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/team-planner.jpg`,
         width: 1200,
         height: 630,
-        alt: "Pokémon Team Planner — Build & Analyze Your Team | Team Builder",
+        alt: "Pokemon Team Planner – Check Coverage and Weaknesses Free",
       },
     ],
   },
@@ -31,11 +31,11 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/team-planner.jpg`,
         width: 1200,
         height: 630,
-        alt: "Pokémon Team Planner — Build & Analyze Your Team | Team Builder",
+        alt: "Pokemon Team Planner – Check Coverage and Weaknesses Free",
       },
     ],
-    title: "Pokémon Team Planner — Build & Analyze Your Team | Team Builder",
-    description: "Build a Pokémon team of six with moves, abilities, items, EVs, IVs, nature and Tera Type. Check type defense and coverage, then export to Pokémon Showdown.",
+    title: "Pokemon Team Planner – Check Coverage and Weaknesses Free",
+    description: "Build your team of six and check type coverage, weaknesses and balance before you battle. Free Pokemon team planner with Showdown export, no sign-up.",
   },
   robots: { index: true, follow: true },
 };
@@ -113,7 +113,7 @@ const appJsonLd = {
     },
     {
       "@type": "WebPage",
-      name: "Pokémon Team Planner — Build & Analyze Your Team | Team Builder",
+      name: "Pokemon Team Planner – Check Coverage and Weaknesses Free",
       url: `${base}/tools/team-planner`,
     },
   ],
@@ -235,6 +235,24 @@ export default function TeamPlannerPage() {
                 </span>
                 <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
                   Spin for one random Pokémon, a full team of six, or a random type.
+                </span>
+              </span>
+            </div>
+          </Link>
+          <Link
+            href="/blog/how-to-build-a-balanced-pokemon-team"
+            className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-700 dark:bg-slate-900"
+          >
+            <div className="flex items-start gap-4">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-xl dark:bg-blue-950">
+                📖
+              </span>
+              <span>
+                <span className="block text-lg font-bold text-slate-900 dark:text-white">
+                  How to Build a Balanced Team
+                </span>
+                <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
+                  Cores, coverage, roles and shared weaknesses explained.
                 </span>
               </span>
             </div>
