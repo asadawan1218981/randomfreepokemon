@@ -7,13 +7,13 @@ import ToolShell from "@/components/tools/ToolShell";
 import BreedingCalculatorClient from "./BreedingCalculatorClient";
 
 export const metadata: Metadata = {
-  title: "Pokémon Breeding Calculator | Random Pokémon Picker",
+  title: "Pokemon Breeding Calculator – Check Egg Group Compatibility",
   description:
-    "Work out egg groups and breeding pairs with the Pokémon Breeding Calculator. Pick two Pokémon and see if they can breed and what hatches — free, no sign-up.",
+    "Pick two parents and see if they can breed, which egg groups they share and what baby you will get. Free Pokemon breeding tool, no sign-up.",
   alternates: { canonical: "/tools/breeding-calculator" },
   openGraph: {
-    title: "Pokémon Breeding Calculator | Random Pokémon Picker",
-    description: "Work out egg groups and breeding pairs with the Pokémon Breeding Calculator. Pick two Pokémon and see if they can breed and what hatches — free, no sign-up.",
+    title: "Pokemon Breeding Calculator – Check Egg Group Compatibility",
+    description: "Pick two parents and see if they can breed, which egg groups they share and what baby you will get. Free Pokemon breeding tool, no sign-up.",
     type: "website",
     url: "/tools/breeding-calculator",
     siteName: "Random Pokémon Picker",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/breeding-calculator.jpg`,
         width: 1200,
         height: 630,
-        alt: "Pokémon Breeding Calculator | Random Pokémon Picker",
+        alt: "Pokemon Breeding Calculator – Check Egg Group Compatibility",
       },
     ],
   },
@@ -33,11 +33,11 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/breeding-calculator.jpg`,
         width: 1200,
         height: 630,
-        alt: "Pokémon Breeding Calculator | Random Pokémon Picker",
+        alt: "Pokemon Breeding Calculator – Check Egg Group Compatibility",
       },
     ],
-    title: "Pokémon Breeding Calculator | Random Pokémon Picker",
-    description: "Work out egg groups and breeding pairs with the Pokémon Breeding Calculator. Pick two Pokémon and see if they can breed and what hatches — free, no sign-up.",
+    title: "Pokemon Breeding Calculator – Check Egg Group Compatibility",
+    description: "Pick two parents and see if they can breed, which egg groups they share and what baby you will get. Free Pokemon breeding tool, no sign-up.",
   },
   robots: { index: true, follow: true },
 };
@@ -119,7 +119,7 @@ const appJsonLd = {
     },
     {
       "@type": "WebPage",
-      name: "Pokémon Breeding Calculator | Random Pokémon Picker",
+      name: "Pokemon Breeding Calculator – Check Egg Group Compatibility",
       url: `${base}/tools/breeding-calculator`,
     },
   ],
@@ -216,6 +216,24 @@ export default function BreedingCalculatorPage() {
                 <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
                   Work out your Pokémon&apos;s hidden IVs from the stats you
                   see in game.
+                </span>
+              </span>
+            </div>
+          </Link>
+          <Link
+            href="/blog/pokemon-breeding-guide"
+            className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-700 dark:bg-slate-900"
+          >
+            <div className="flex items-start gap-4">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-xl dark:bg-blue-950">
+                📖
+              </span>
+              <span>
+                <span className="block text-lg font-bold text-slate-900 dark:text-white">
+                  Pokemon Breeding Guide
+                </span>
+                <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
+                  Read the guide: egg groups, hatching and common fixes.
                 </span>
               </span>
             </div>

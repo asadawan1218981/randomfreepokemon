@@ -6,13 +6,13 @@ import FaqAccordion from "@/components/FaqAccordion";
 import FavoritePickerClient from "./FavoritePickerClient";
 
 export const metadata: Metadata = {
-  title: "Favorite Pokémon Picker | Find Your Favorite Pokémon",
+  title: "Favorite Pokemon Picker – Find Your Number One, Free",
   description:
-    "Pick your favorite Pokémon through head-to-head rounds until one winner remains. All 1,351 Pokémon included — free, no sign-up, works in your browser.",
+    "Can't choose a favorite Pokemon? Fill your favorite chart by type and generation, or run a tournament until your number one is left. Free, no sign-up.",
   alternates: { canonical: "/tools/favorite-picker" },
   openGraph: {
-    title: "Favorite Pokémon Picker | Find Your Favorite Pokémon",
-    description: "Pick your favorite Pokémon through head-to-head rounds until one winner remains. All 1,351 Pokémon included — free, no sign-up, works in your browser.",
+    title: "Favorite Pokemon Picker – Find Your Number One, Free",
+    description: "Can't choose a favorite Pokemon? Fill your favorite chart by type and generation, or run a tournament until your number one is left. Free, no sign-up.",
     type: "website",
     url: "/tools/favorite-picker",
     siteName: "Random Pokémon Picker",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/favorite-picker.jpg`,
         width: 1200,
         height: 630,
-        alt: "Favorite Pokémon Picker | Find Your Favorite Pokémon",
+        alt: "Favorite Pokemon Picker – Find Your Number One, Free",
       },
     ],
   },
@@ -32,11 +32,11 @@ export const metadata: Metadata = {
         url: `${siteUrl.replace(/\/+$/, "")}/og-images/favorite-picker.jpg`,
         width: 1200,
         height: 630,
-        alt: "Favorite Pokémon Picker | Find Your Favorite Pokémon",
+        alt: "Favorite Pokemon Picker – Find Your Number One, Free",
       },
     ],
-    title: "Favorite Pokémon Picker | Find Your Favorite Pokémon",
-    description: "Pick your favorite Pokémon through head-to-head rounds until one winner remains. All 1,351 Pokémon included — free, no sign-up, works in your browser.",
+    title: "Favorite Pokemon Picker – Find Your Number One, Free",
+    description: "Can't choose a favorite Pokemon? Fill your favorite chart by type and generation, or run a tournament until your number one is left. Free, no sign-up.",
   },
   robots: { index: true, follow: true },
 };
@@ -110,7 +110,7 @@ const appJsonLd = {
     },
     {
       "@type": "WebPage",
-      name: "Favorite Pokémon Picker | Find Your Favorite Pokémon",
+      name: "Favorite Pokemon Picker – Find Your Number One, Free",
       url: `${base}/tools/favorite-picker`,
     },
   ],
@@ -189,6 +189,24 @@ export default function FavoritePickerPage() {
                 </span>
                 <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
                   Spin for one random Pokémon, a full team of six, or a random type.
+                </span>
+              </span>
+            </div>
+          </Link>
+          <Link
+            href="/blog/favorite-pokemon-of-each-type"
+            className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-700 dark:bg-slate-900"
+          >
+            <div className="flex items-start gap-4">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-xl dark:bg-blue-950">
+                📖
+              </span>
+              <span>
+                <span className="block text-lg font-bold text-slate-900 dark:text-white">
+                  Favorite Pokemon of Each Type
+                </span>
+                <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
+                  Read the guide: pick all 18 types and share your chart.
                 </span>
               </span>
             </div>
