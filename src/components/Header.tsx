@@ -324,6 +324,18 @@ export default function Header() {
           </a>
         </div>
       )}
+      {/* Festive banner — remove after New Year */}
+      <div className="border-t border-emerald-200 bg-emerald-50 px-4 py-2 text-center text-sm font-semibold text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950 dark:text-emerald-200">
+        <span aria-hidden="true">🎉 </span>
+        Merry Christmas &amp; Happy New Year! Start the new year with a lucky spin —{" "}
+        <Link
+          href="/games/pokemon-roulette"
+          className="underline decoration-2 underline-offset-2 hover:text-emerald-600"
+        >
+          play today&apos;s run
+        </Link>
+        <span aria-hidden="true"> ❄️</span>
+      </div>
     </header>
   );
 }

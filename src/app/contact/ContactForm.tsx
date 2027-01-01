@@ -6,7 +6,7 @@ import type { FormEvent } from "react";
 // TODO: site owner — replace this with the email address where you want to
 // receive contact messages. The form opens the visitor's own mail client;
 // nothing is sent to a server.
-const CONTACT_EMAIL = "hello@example.com";
+const CONTACT_EMAIL = "itxasad98@gmail.com";
 
 /** Client-only contact form, split out so the page itself can stay a
  * server component with its own metadata. */

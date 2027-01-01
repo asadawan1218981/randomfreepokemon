@@ -131,7 +131,7 @@ export default function RoulettePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(gameJsonLd) }}
       />
 
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-b from-sky-100 via-sky-50 to-white dark:from-sky-950 dark:via-slate-900 dark:to-slate-900">
+      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-b from-emerald-100 via-teal-50 to-white dark:from-emerald-950 dark:via-slate-900 dark:to-slate-900">
         <div className="px-6 pb-16 pt-10 sm:px-10">
           <Breadcrumb
             items={[
@@ -140,14 +140,21 @@ export default function RoulettePage() {
               { label: "Pokémon Roulette" },
             ]}
           />
-          <h1 className="mt-6 text-4xl font-extrabold lowercase tracking-tight text-slate-900 sm:text-5xl dark:text-white">
-            pokemon <span className="text-blue-600">roulette</span>
+          <span className="mt-6 inline-block rounded-full bg-emerald-600/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-300">
+            Your journey, one spin at a time
+          </span>
+          <h1 className="mt-4 text-4xl font-extrabold lowercase tracking-tight text-slate-900 sm:text-5xl dark:text-white">
+            pokemon <span className="text-emerald-600">roulette</span>
           </h1>
           <p className="mt-3 max-w-xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
             Spin for your starter, your catches and your luck — then take on 8 gyms, the Elite
             Four and the Champion.
           </p>
         </div>
+        <span aria-hidden="true" className="pointer-events-none absolute left-8 top-16 text-xl text-teal-300/70">❄</span>
+        <span aria-hidden="true" className="pointer-events-none absolute left-1/3 top-10 text-sm text-teal-300/60">❄</span>
+        <span aria-hidden="true" className="pointer-events-none absolute right-1/3 top-20 text-lg text-teal-300/50">❄</span>
+        <span aria-hidden="true" className="pointer-events-none absolute bottom-16 left-1/4 text-base text-teal-300/50">❄</span>
         <img
           src={mimikyuArt}
           alt="Mimikyu"
@@ -168,7 +175,7 @@ export default function RoulettePage() {
         </svg>
       </div>
 
-      <div className="mt-8">
+      <div className="mt-8" id="play">
         <Suspense
           fallback={
             <div className="mx-auto w-full max-w-5xl rounded-xl border border-slate-200 bg-white p-8 text-center text-slate-600 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
