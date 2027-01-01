@@ -8,11 +8,11 @@ import RandomTypeGeneratorClient from "./RandomTypeGeneratorClient";
 export const metadata: Metadata = {
   title: "Pokemon Random Type Generator – Spin a Type Free",
   description:
-    "Spin a random Pokemon type, or a pair of types, for your next team, challenge run or drawing prompt. Free random type generator, no sign-up.",
+    "Spin a random Pokemon type for your next team, challenge run or drawing prompt. Spin twice for a type pair. Free, no sign-up.",
   alternates: { canonical: "/tools/random-type-generator" },
   openGraph: {
     title: "Pokemon Random Type Generator – Spin a Type Free",
-    description: "Spin a random Pokemon type, or a pair of types, for your next team, challenge run or drawing prompt. Free random type generator, no sign-up.",
+    description: "Spin a random Pokemon type for your next team, challenge run or drawing prompt. Spin twice for a type pair. Free, no sign-up.",
     type: "website",
     url: "/tools/random-type-generator",
     siteName: "Random Pokémon Picker",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
       },
     ],
     title: "Pokemon Random Type Generator – Spin a Type Free",
-    description: "Spin a random Pokemon type, or a pair of types, for your next team, challenge run or drawing prompt. Free random type generator, no sign-up.",
+    description: "Spin a random Pokemon type for your next team, challenge run or drawing prompt. Spin twice for a type pair. Free, no sign-up.",
   },
   robots: { index: true, follow: true },
 };
