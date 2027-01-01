@@ -210,8 +210,12 @@ function buildQuestions(todayKey: string): Question[] {
 type Phase = "loading" | "ready" | "playing" | "finished" | "already-played";
 
 export default function DailyChallengeGame() {
-  const todayKey = useMemo(() => dateKey(new Date()), []);
-  const questions = useMemo(() => buildQuestions(todayKey), [todayKey]);
+  const [todayKey, setTodayKey] = useState<string>("");
+  const [hoursLeft, setHoursLeft] = useState(0);
+  const questions = useMemo(
+    () => (todayKey ? buildQuestions(todayKey) : []),
+    [todayKey],
+  );
 
   const [phase, setPhase] = useState<Phase>("loading");
   const [save, setSave] = useState<SavedState>(EMPTY_SAVE);
@@ -225,6 +229,9 @@ export default function DailyChallengeGame() {
 
   // Load saved streak/result once, on the client.
   useEffect(() => {
+    const key = dateKey(new Date());
+    setTodayKey(key);
+    setHoursLeft(hoursUntilMidnight(new Date()));
     let loaded = EMPTY_SAVE;
     try {
       const raw = window.localStorage.getItem(STORAGE_KEY);
@@ -233,8 +240,8 @@ export default function DailyChallengeGame() {
       loaded = EMPTY_SAVE;
     }
     setSave(loaded);
-    setPhase(loaded.lastPlayed === todayKey ? "already-played" : "ready");
-  }, [todayKey]);
+    setPhase(loaded.lastPlayed === key ? "already-played" : "ready");
+  }, []);
 
   // Tick the per-question timer while a question is open.
   useEffect(() => {
@@ -245,12 +252,11 @@ export default function DailyChallengeGame() {
     return () => window.clearInterval(id);
   }, [phase, picked, index]);
 
-  const yesterdayKey = shiftKey(todayKey, -1);
+  const yesterdayKey = todayKey ? shiftKey(todayKey, -1) : "";
   const playedToday = save.lastPlayed === todayKey;
   const streakAlive = save.lastPlayed === todayKey || save.lastPlayed === yesterdayKey;
   const displayStreak = streakAlive ? save.streak : 0;
   const streakAtRisk = !playedToday && save.lastPlayed === yesterdayKey && save.streak > 0;
-  const hoursLeft = hoursUntilMidnight(new Date());
 
   function persist(next: SavedState) {
     setSave(next);
