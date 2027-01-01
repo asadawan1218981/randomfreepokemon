@@ -65,6 +65,7 @@ const itemListJsonLd = {
     { "@type": "ListItem", position: 9, name: "School Girl Matching Game", url: `${base}/games/school-girl-game` },
     { "@type": "ListItem", position: 10, name: "Pokémon Picture Puzzle", url: `${base}/games/pokemon-picture-puzzle` },
     { "@type": "ListItem", position: 11, name: "Animal Pokémon Game", url: `${base}/games/animal-pokemon-game` },
+    { "@type": "ListItem", position: 12, name: "Daily Pokémon Challenge", url: `${base}/games/daily-pokemon-challenge` },
   ],
 };
 
@@ -175,6 +176,14 @@ const GAMES = [
       "A cute animal picture is cut into pieces. Rebuild it in 90 seconds — a brand-new animal on every level, a harder puzzle as you climb, fresh colors each level, and 100 animals to meet.",
     cta: "Meet the animals",
   },
+  {
+    slug: "daily-pokemon-challenge",
+    title: "daily pokémon challenge",
+    emoji: "🔥",
+    description:
+      "Five questions, one streak, a brand-new challenge every day. Pick the Pokémon that fits each condition, answer fast for bonus points, and keep your flame alive.",
+    cta: "Play today's challenge",
+  },
 ];
 
 export default function GamesPage() {
@@ -194,7 +203,7 @@ export default function GamesPage() {
       />
       <GameHeader
         title="pokémon games"
-        description="Eleven free mini-games to play with the full Pokédex — no sign-up, no ads, no downloads. Everything runs instantly on your device."
+        description="Twelve free mini-games to play with the full Pokédex — no sign-up, no ads, no downloads. Everything runs instantly on your device."
         breadcrumb={[{ label: "Home", href: "/" }, { label: "Games" }]}
       />
       <div className="grid gap-6 sm:grid-cols-2">

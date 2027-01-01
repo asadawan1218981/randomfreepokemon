@@ -34,6 +34,7 @@ export const GAME_LINKS: NavLink[] = [
   { label: "School Girl Matching Game", href: "/games/school-girl-game" },
   { label: "Pokémon Picture Puzzle", href: "/games/pokemon-picture-puzzle" },
   { label: "Animal Pokémon Game", href: "/games/animal-pokemon-game" },
+  { label: "Daily Pokémon Challenge", href: "/games/daily-pokemon-challenge" },
 ];
 
 export const MORE_LINKS: NavLink[] = [

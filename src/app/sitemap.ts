@@ -41,6 +41,7 @@ const GAME_SLUGS = [
   "school-girl-game",
   "pokemon-picture-puzzle",
   "animal-pokemon-game",
+  "daily-pokemon-challenge",
 ] as const;
 
 const CONTENT_PATHS = [

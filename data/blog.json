@@ -166,5 +166,23 @@
       "eevee",
       "snorlax"
     ]
+  },
+  {
+    "author": "Random Pokémon Picker Team",
+    "category": "Guides",
+    "content": "<p>Starting a daily streak takes one good day. Keeping it takes a routine. Whether you play our <a href=\"/games/daily-pokemon-challenge\">Daily Pokémon Challenge</a> with breakfast or on the bus, these seven tips make the difference between a three-day flame and a thirty-day one.</p><h2>1. Play at the same time every day</h2><p>Habits stick when they are attached to something you already do. Pick one anchor — morning tea, lunch break, the ride home — and always play then. A fixed time means you never reach the evening wondering whether you played today.</p><h2>2. Treat the grey flame as an alarm</h2><p>When you have not played yet, the flame at the top of the game turns grey and counts down the hours until midnight. That warning is your last chance: five questions take about a minute, so there is rarely a reason to let the timer run out.</p><h2>3. Learn the 18 types first</h2><p>Most daily questions come back to types. If you can name the type of the Pokémon in front of you without thinking, the first question of the day is nearly free points. Our <a href=\"/type-chart\">type chart</a> is a quick refresher.</p><h2>4. Know which generation introduced what</h2><p>Generation and region questions reward players who remember the games in order: Kanto, Johto, Hoenn, Sinnoh, Unova, Kalos, Alola, Galar and Paldea. Even a rough sense of each region's starters helps you eliminate three wrong answers fast.</p><h2>5. Answer fast, but not first</h2><p>Correct answers earn a speed bonus, yet a rushed wrong pick earns nothing. Read all four names before tapping — the bonus shrinks slowly, so two extra seconds of thought cost far less than a mistake.</p><h2>6. Expect harder weekends</h2><p>Saturday and Sunday challenges end with a dual-type question, the toughest of the week. If your streak matters to you, do not leave weekend play until the last hour of the night.</p><h2>7. Share your result</h2><p>Sending your score and streak to a friend turns a solo habit into a friendly contest. People protect streaks they have bragged about — and a friend chasing your score will remind you on the day you forget.</p><p>Ready to start? Play <a href=\"/games/daily-pokemon-challenge\">today's five questions</a>, light the flame, and come back tomorrow to grow it.</p>",
+    "coverPokemon": [
+      "pikachu",
+      "charizard",
+      "bulbasaur"
+    ],
+    "date": "2027-01-01",
+    "excerpt": "A daily streak is easy to start and easy to lose. These seven small habits — a fixed time, a reminder, and knowing your types — keep the flame burning.",
+    "metaDescription": "Seven simple habits to protect a daily Pokémon streak: play at a fixed time, learn types and generations, and never let midnight catch you out.",
+    "metaTitle": "Pokémon Streak Tips – Keep Your Daily Flame Alive",
+    "ogImage": "/og-images/daily-pokemon-challenge.jpg",
+    "readingMinutes": 4,
+    "slug": "pokemon-streak-tips",
+    "title": "How to Keep a Daily Pokémon Streak Alive: 7 Simple Tips"
   }
 ]
